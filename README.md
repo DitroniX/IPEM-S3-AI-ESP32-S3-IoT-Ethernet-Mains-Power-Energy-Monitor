@@ -249,6 +249,7 @@ Home Assistant is fully supported via ESPHome Firmware.
 This is a worldwide community project and is able to be integrated in so many systems.
 
 ## Updates
+-   26-11-12 - First production released.  More boards on order to fulfil increased orders
 -   26-09-12 - Finalising board in preparation for full production this month. 
 -   26-08-16 - Pre-Production Boards in test, in preperation for full production
 -   26-07-31 - Pre-Production Boards ordered
@@ -262,8 +263,6 @@ This is a worldwide community project and is able to be integrated in so many sy
 ------------
 
 ## **Purchase**
-
-Availability for purchase (Pre-Order), in Shop.  Delivery scheduled late August 2026
 
 * DitroniX Shop - You may also pre-order, and order, via the http://ditronix.net 
 
