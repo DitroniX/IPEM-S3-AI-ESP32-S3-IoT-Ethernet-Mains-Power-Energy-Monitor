@@ -251,7 +251,7 @@ This is a worldwide community project and is able to be integrated in so many sy
 ## Updates
 -   26-11-12 - First production released.  More boards on order to fulfil increased orders
 -   26-09-12 - Finalising board in preparation for full production this month. 
--   26-08-16 - Pre-Production Boards in test, in preperation for full production
+-   26-08-16 - Pre-Production Boards in test, in preparation for full production
 -   26-07-31 - Pre-Production Boards ordered
 -   26-06-28 - IPEM S3-AI Available for Pre-Ordering (Shipping August 2026)
 -   26-06-28 - IPEM S3-AI Proto board in Production
@@ -273,7 +273,7 @@ This is a worldwide community project and is able to be integrated in so many sy
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
