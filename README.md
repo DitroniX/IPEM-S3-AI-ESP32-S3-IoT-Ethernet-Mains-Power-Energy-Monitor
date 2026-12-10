@@ -6,7 +6,9 @@ IPEM S3-AI is a STEM development board for monitoring mains power and energy. It
 
 ![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-AI%20-%20Overview.png)
 
-[Firmware and examples](Code/) · [Project updates](#updates) · [Purchase](#purchase)
+[Firmware and examples](Code/) · [Project updates](#updates)
+
+<p align="center"><a href="#purchase"><img src="https://img.shields.io/badge/Purchase-IPEM%20S3--AI-176B3A?style=for-the-badge" alt="Purchase IPEM S3-AI"></a></p>
 
 <p align="center"><a href="https://ditronix.net/pages/compare-mains-power-energy-monitors"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png" alt="Compare DitroniX Mains Power IoT Energy Monitor Options" width="32%"></a> <a href="https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki"><img src="https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true" alt="DitroniX WiKi Pages" width="32%"></a> <a href="https://github.com/DitroniX/Home-Assistant-Dev"><img src="https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true" alt="ESPHome - Home Assistant Integrations" width="32%"></a></p>
 
@@ -201,11 +203,9 @@ This is a worldwide community project and is able to be integrated in so many sy
 
 ## Purchase
 
-* DitroniX Shop - You may also pre-order, and order, via the http://ditronix.net
+Order or pre-order boards directly from DitroniX, or browse the STEM SDK boards and accessories in the DitroniX eBay store.
 
-* eBay - Our STEM SDK boards and accessories are available from our online shops on [eBay](https://www.ebay.co.uk/usr/ditronixuk)
-
-[![Display-Type-B](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX.net%20STEM%20IoT%20eBay.jpg?raw=true)](https://www.ebay.co.uk/usr/ditronixuk)
+<p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
 
 ## Further information
 
