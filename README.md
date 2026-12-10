@@ -185,6 +185,12 @@ Home Assistant is fully supported via ESPHome Firmware.
 
 This is a worldwide community project and is able to be integrated in so many systems.
 
+## Purchase
+
+Buy IPEM S3-AI boards and complete kits directly from the DitroniX website. The kit includes a DIN enclosure, and accessories are also available separately. Check the eBay store for current listings.
+
+<p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
+
 ## Updates
 
 - **2026-12-10** · Released [IPEM S3-AI Bring-Up Test firmware v1.2612.01](Code/PlatformIO/IPEM%20S3-AI%20ESP32-S3%20Bring%20Up%20Test/) for pre-shipment testing of rev 104 boards. It reports PASS, FAIL and SKIP and shows live three-phase voltage and current on an optional OLED.
@@ -200,12 +206,6 @@ This is a worldwide community project and is able to be integrated in so many sy
 - **2026-06-17** · Preliminary Launch Information
 
 ------------
-
-## Purchase
-
-Buy IPEM S3-AI boards and complete kits directly from the DitroniX website. The kit includes a DIN enclosure, and accessories are also available separately. Check the eBay store for current listings.
-
-<p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
 
 ## Further information
 
