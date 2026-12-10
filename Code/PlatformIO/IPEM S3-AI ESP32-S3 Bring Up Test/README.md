@@ -1,0 +1,35 @@
+# IPEM S3-AI Bring-Up Test
+
+Firmware v1.0.0 is used to bring up and test assembled IPEM S3-AI rev 104 boards before packaging and shipping. It runs one test cycle per reset, reports PASS, FAIL or SKIP for each automated check, then runs the GPIO2 and dim-blue RGB LED heartbeat.
+
+## Run the test
+
+1. Open this folder in PlatformIO and select `esp32s3`.
+2. Review `include/BoardConfig.h` for board and fixture settings. PlatformIO detects the serial port automatically. If it finds multiple ports, select the board port for upload and monitoring.
+3. Upload, open the serial monitor at **115200 baud**, and reset the board to capture the full report.
+
+When a compatible 0.9-inch I²C OLED is connected and enabled, it shows the startup message, then the overall PASS/FAIL and real-time RMS voltage and current for phases L1, L2 and L3. The readings refresh once per second while the board-test result stays visible.
+
+## What the firmware checks
+
+- **ATM90E36A.** SPI configuration reads back correctly and the reported checksum flags are clear. The report shows the configured wiring mode, S0/S1 and E0/E1, RMS voltage V1–V3 and its average, RMS current CT1–CT3 and CTN, CT1–CT3 total, frequency, and die temperature.
+- **ADS1115.** Reads 50 samples per channel and reports raw and scaled VIN and ADC1–ADC3.
+- **TMP102.** Returns a valid PCB temperature in °C and °F.
+- **24LC64 EEPROM.** Reads eight bytes without modifying stored data.
+- **DS3231SN.** The seconds advance. The report flags an oscillator stop so the stored time can be checked.
+- **W5500 Ethernet.** Gets a DHCP lease and receives both replies from the gateway.
+- **OneWire DS18B20.** Validates the probe ROM and scratchpad CRCs and reports a temperature.
+- **Onboard microSD.** Writes, reopens, verifies and removes a unique 512-byte test file.
+- **VG-GR35 rev 103 microSD.** Runs the same read/write check through the display-panel slot when enabled.
+
+`SKIP` results are excluded from the overall verdict. Meter readings can be zero on a USB-only bench. Use known AC and CT inputs to verify measurement accuracy. The bring-up calibration mode leaves automatic checksum enforcement disabled.
+
+## Fixture setup
+
+- **OneWire:** Set **OPTO GND OFF** (JP35 open), **JP3 1+2** (3V3 to OUT2 for VDD), and **JP2 1+2** (GP39/OPTO_PWM to OUT1 for DQ). Fit a **1 kΩ to 2.2 kΩ pull-up between 3V3 and GP39 data**. Connect the probe ground separately to board GND. On rev 104, check the R37 pull-down and verify GP39 idles high. Disconnect the probe and set TestOneWire to false before exercising opto/PWM.
+- **microSD:** Use FAT-formatted cards. The onboard slot uses GPIO21. Connect IPEM J5 to panel J3 for the optional VG-GR35 slot on GPIO3. Set `TestMicroSd = false` to skip the onboard slot. The panel has no wired card-detect signal, so its slot is skipped by default without a mount attempt. Set `RequirePanelMicroSd = true` with the panel and a fixture card fitted. A mount failure then reports FAIL.
+- **Manual checks:** Confirm the OLED verdict and live voltage/current readings, LED heartbeat, USER and RESET buttons, and RS-485 reception. Use fixtures for PoE and other power inputs, RTC battery retention, USB, Wi-Fi/BLE, and expansion connectors. These checks are outside the automated verdict.
+
+See the [IPEM S3-AI project](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) and [board jumper configurations](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations).
+
+Dave Williams, DitroniX, 2019–2026. The meter implementation draws on Tisham Dhar’s ATM90E36 energy monitor work. This firmware is provided as is, without warranty.
