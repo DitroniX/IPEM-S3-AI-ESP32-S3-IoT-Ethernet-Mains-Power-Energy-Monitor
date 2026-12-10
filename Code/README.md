@@ -1,20 +1,10 @@
-** IPEM S3-AI ESP32-S3 IoT Ethernet Mains Power Energy Monitor **
+# IPEM S3-AI firmware and examples
 
-------------
+- [Arduino](Arduino/) contains standalone Arduino IDE sketches for checking individual interfaces and devices, including Ethernet, I²C, the OLED, microSD, RS-485, and GPIO. Open the sketch folder for the device you want to test and select **ESP32S3 Dev Module** or the equivalent for your setup.
+- [PlatformIO](PlatformIO/) contains three complete projects for the IPEM S3-AI. Basic is the development starting point, Test exercises the main GPIOs and energy meter, and Bring-Up Test runs the production checks before packaging and shipping. Open each project at its own `platformio.ini`.
 
-This folder contains Example Source Code.
+USB can power the ESP32-S3 during flashing. Use the firmware's fixture instructions when verifying board functions that need external signals or peripherals.
 
-  The purpose of the test code is to cycle through the various main functions of the board, as shown below, as part of board bring up testing.
-
-  PlatformIO code will automatically load required libraries and configure board.   See platformio.ini for information,
-
-  Remember!  If ESP32-S3 based:
-  - Set the BOARD to ESP32-S3 DEV MODULE (or similar).
-  - You may set the BAUD rate to 921600 to speed up flashing.
-  - The SDK does NOT need external power to flash and will take Power from the USB 5V.
-  
-  This test code is OPEN SOURCE and formatted for easier viewing.  Although is is not intended for real world use, it may be freely used, or modified as needed.
-  It is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 
 ## **Further Information**
 
@@ -22,7 +12,7 @@ Additional information, and other technical details on this project, may be foun
 
 **Repository Folders**
 
- - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
+ - **Code** *(Code examples for Arduino IDE and PlatformIO)*
  -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
  - **Certification** *(Related Repository Project or Part, Certification Information)*
 

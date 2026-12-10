@@ -19,7 +19,7 @@
   - You can also set the BAUD rate up to 921600 to speed up flashing.
   - The SDK does NOT need external power to flash.  It will take Power from the USB 5V.
   - The Serial Monitor is configured for BAUD 115200
- 
+
   The purpose of this test code is to cycle through the various main functions of the board as part of bring up testing.
 
   This test code is OPEN SOURCE and formatted for easier viewing.  Although is is not intended for real world use, it may be freely used, or modified as needed.
