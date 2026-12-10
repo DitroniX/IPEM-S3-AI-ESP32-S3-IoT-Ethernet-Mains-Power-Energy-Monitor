@@ -1,6 +1,6 @@
 # IPEM S3-AI Bring-Up Test
 
-Firmware v1.0.0 is used to bring up and test assembled IPEM S3-AI rev 104 boards before packaging and shipping. It runs one test cycle per reset, reports PASS, FAIL or SKIP for each automated check, then runs the GPIO2 and dim-blue RGB LED heartbeat.
+Firmware v1.2612.01 is used to bring up and test assembled IPEM S3-AI rev 104 boards before packaging and shipping. It runs one test cycle per reset, reports PASS, FAIL or SKIP for each automated check, then runs the GPIO2 and dim-blue RGB LED heartbeat.
 
 ## Run the test
 

@@ -1,226 +1,122 @@
 /*
   Dave Williams, DitroniX 2019-2026 (ditronix.net)
-  IPEM S3-AI - ESP32-S3 | ATM90E36A | WiFi 2.4 | Ethernet (W5500 with PoE) | RS-485 | DS3231SN RTC | IoT Mains Power Energy Monitor
+  IPEM S3-AI standalone OLED test.
 
-  August 2026: Example Code, to demonstrate and test the IPEM S3-AI
- 
-  Remember!
-  - Set the BOARD to Use ESP32S3 Dev Module (or similar).
-  - You can also set the BAUD rate up to 921600 to speed up flashing.
-  - The SDK does NOT need external power to flash.  It will take Power from the USB 5V.
-  - The Serial Monitor is configured for BAUD 115200
- 
-  The purpose of this test code is to cycle through the various main functions of the board as part of bring up testing.
+  Select ESP32S3 Dev Module and open the Serial Monitor at 115200 baud.
+  Connect the 3.3 V I2C OLED to SDA GP8, SCL GP9 and board ground.
+  At reset, all pixels should light for four seconds, followed by test text.
 
-  This test code is OPEN SOURCE and formatted for easier viewing.  Although is is not intended for real world use, it may be freely used, or modified as needed.
-  It is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-
-  For board configuration, see https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Arduino-IDE
-
-  Further information, details and examples can be found on our website or github.com/DitroniX
-
-  * ditronix.net
-  * github.com/DitroniX
-  * github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor
-  * github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki
-  * hackster.io/DitroniX/ipem-s3-ai-esp32-s3-atm90e36a-iot-ethernet-mains-pwr-monitor-698f14
+  Distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
 */
 
-// Libraries
+#include <Arduino.h>
+#include <Wire.h>
 #include <GyverOLED.h>
-#include <Adafruit_NeoPixel.h>
 
-// **************** USER VARIABLES / DEFINES / STATIC / STRUCTURES / CONSTANTS ****************
+namespace
+{
+constexpr uint8_t OledSda = 8;
+constexpr uint8_t OledScl = 9;
+constexpr uint32_t I2cClockHz = 100000;
+constexpr unsigned long OledPowerUpMs = 1200;
+constexpr uint8_t OledAddresses[] = {0x3C, 0x3D};
 
-// Define I2C (Expansion Port)
-#define I2C_SDA 8
-#define I2C_SCL 9
-#define I2C_CLOCK 4000000UL
-
-// RGB
-#define PIN_WS2812B 48  // The ESP32-S3 connected to WS2812B
-Adafruit_NeoPixel ws2812b(1, PIN_WS2812B, NEO_GRB + NEO_KHZ800);
-
-// **************** OUTPUTS ****************
-#define LED_Red 2  // Red LED
-
-// OLED Instance. You will need to select your OLED Display. 
-// Uncomment/Comment as needed.
-GyverOLED<SSD1306_128x32, OLED_BUFFER> oled;  //0.6"
-//GyverOLED<SSD1306_128x32, OLED_NO_BUFFER> oled;
-//GyverOLED<SSD1306_128x64, OLED_BUFFER> oled;
-//GyverOLED<SSD1306_128x64, OLED_NO_BUFFER> oled;
-// GyverOLED<SSH1106_128x64> oled; //1.1"
-
-// Draw Battery
-void drawBattery(byte percent) {
-  oled.drawByte(0b00111100);
-  oled.drawByte(0b00111100);
-  oled.drawByte(0b11111111);
-  for (byte i = 0; i < 100 / 8; i++) {
-    if (i < (100 - percent) / 8) oled.drawByte(0b10000001);
-    else oled.drawByte(0b11111111);
+// Use a command-stream control byte and verify each I2C transaction.
+bool sendCommands(uint8_t address, const uint8_t *commands, size_t size)
+{
+  for (unsigned attempt = 0; attempt < 3; ++attempt)
+  {
+    Wire.beginTransmission(address);
+    Wire.write(0x00);
+    const size_t queued = Wire.write(commands, size);
+    const uint8_t result = Wire.endTransmission();
+    if (queued == size && result == 0)
+      return true;
+    delay(2);
   }
-  oled.drawByte(0b11111111);
+  return false;
 }
 
-// **************** SETUP ****************
-void setup() {
-  // Stabalise
-  delay(250);
+bool oledResponds(uint8_t address)
+{
+  for (unsigned attempt = 0; attempt < 3; ++attempt)
+  {
+    Wire.beginTransmission(address);
+    if (Wire.endTransmission() == 0)
+      return true;
+    delay(2);
+  }
+  return false;
+}
+}
 
-  // Initialise UART
+void setup()
+{
   Serial.begin(115200);
-  while (!Serial)
-    ;  // Wait for serial port to connect
-  Serial.println("");
+  delay(OledPowerUpMs); // Allow the OLED supply to settle before sending commands.
 
-  // Initialise RED LED on GP22
-  pinMode(LED_Red, OUTPUT);
+  if (!Wire.begin(OledSda, OledScl, I2cClockHz))
+  {
+    Serial.println("FAIL - could not initialize I2C on GP8/GP9");
+    return;
+  }
 
-  // Initialize I2C
-  Wire.begin(I2C_SDA, I2C_SCL);
+  for (const uint8_t address : OledAddresses)
+  {
+    if (!oledResponds(address))
+      continue;
 
-  ws2812b.begin();  // Initialize WS2812B
-  ws2812b.clear();  // Turn off RGB
+    // Configure panel geometry with the display off. Use vertical addressing
+    // to match the buffered GyverOLED renderer that sends the text below.
+    const uint8_t init[] = {
+        0xAE,             // Display off while programming the panel.
+        0xD5, 0x80,       // Display clock.
+        0xA8, 0x1F,       // 32-row multiplex.
+        0xD3, 0x00, 0x40, // Zero offset and start line.
+        0x8D, 0x14,       // Enable the internal charge pump.
+        0x20, 0x01,       // Vertical display-RAM addressing.
+        0xA1, 0xC8,       // Segment remap and COM scan direction.
+        0xDA, 0x02,       // COM configuration for 128x32.
+        0x81, 0x20,       // Low contrast for the all-pixels test.
+        0xD9, 0xF1,       // Precharge for the internal charge pump.
+        0xDB, 0x40,       // VCOMH deselect level.
+        0x2E, 0xA6        // Disable scroll and select normal polarity.
+    };
+    const uint8_t allPixelsOn[] = {0xA5, 0xAF};
+    if (!sendCommands(address, init, sizeof(init)) ||
+        !sendCommands(address, allPixelsOn, sizeof(allPixelsOn)))
+    {
+      Serial.println("FAIL - SSD1306 initialization or display-on command rejected");
+      return;
+    }
 
-  Serial.println("IPEM S3-AI - Example Code");
+    Serial.printf("OLED 0x%02X acknowledged. All pixels on for 4 seconds.\n",
+                  static_cast<unsigned>(address));
+    delay(4000);
+
+    // Keep the panel on and switch to RAM only after the text has been sent.
+    static GyverOLED<SSD1306_128x32, OLED_BUFFER> oled(address);
+    oled.clear();
+    oled.setScale(2);
+    oled.setCursor(0, 0);
+    oled.print("IPEM S3AI");
+    oled.setCursor(0, 2);
+    oled.print("OLED Test");
+    oled.update(0, 0, 126, 31);
+
+    const uint8_t showText[] = {0x81, 0x7F, 0xA4, 0xAF};
+    if (sendCommands(address, showText, sizeof(showText)))
+      Serial.println("Text mode command acknowledged. Verify text stays visible.");
+    else
+      Serial.println("FAIL - OLED rejected the text mode command");
+    return;
+  }
+
+  Serial.println("FAIL - no OLED response at 0x3C or 0x3D");
 }
 
-// **************** LOOP ****************
-void loop() {
-
-  // Turn off RGB
-  ws2812b.clear();
-  ws2812b.show();
-
-  // GREEN
-  ws2812b.setPixelColor(0, ws2812b.Color(0, 50, 0));
-  ws2812b.show();
-  delay(500);
-
-
-  // OLED
-  oled.init();
-  oled.clear();
-  oled.setCursor(8, 0);
-  oled.setScale(2);
-  oled.print("IPEM S3-AI");
-  oled.update();
-  delay(500);
-
-  // Turn off RGB
-  ws2812b.clear();
-  ws2812b.show();  // update to the WS2812B Led Strip
-
-  // BLUE
-  ws2812b.setPixelColor(0, ws2812b.Color(0, 0, 50));
-  ws2812b.show();
-  delay(500);
-
-  // OLED
-  oled.init();
-  oled.clear();
-  oled.setCursor(8, 1);
-  oled.setScale(2);
-  oled.print("IPEM S3-AI");
-  oled.update();
-  delay(500);
-
-  // OLED
-  oled.init();
-  oled.clear();
-  oled.setCursor(8, 2);
-  oled.setScale(2);
-  oled.print("IPEM S3-AI");
-  oled.update();
-  delay(500);
-
-  // RED
-  ws2812b.setPixelColor(0, ws2812b.Color(50, 0, 0));
-  ws2812b.show();
-  delay(500);
-
-  // OLED
-  oled.init();
-  oled.clear();
-  oled.setCursor(8, 1);
-  oled.setScale(3);
-  oled.print("LAN POE");
-  oled.update();
-
-  // Turn off RGB
-  ws2812b.clear();
-  ws2812b.show();  // update to the WS2812B Led Strip
-
-  // BLUE
-  ws2812b.setPixelColor(0, ws2812b.Color(0, 0, 50));
-  ws2812b.show();
-  delay(500);
-
-  // OLED
-  oled.init();
-  oled.clear();
-  oled.setCursor(27, 1);
-  oled.setScale(3);
-  oled.print("RS485");
-  oled.update();
-
-  // Turn off RGB
-  ws2812b.clear();
-  ws2812b.show();
-
-  // GREEN
-  ws2812b.setPixelColor(0, ws2812b.Color(0, 50, 0));
-  ws2812b.show();
-  delay(500);
-
-  // Turn off RGB
-  ws2812b.clear();
-  ws2812b.show();
-
-  // OLED
-  oled.init();
-  oled.clear();
-  oled.setCursor(8, 2);
-  oled.setScale(2);
-  oled.print("IPEM S3-AI");
-  oled.update();
-
-  delay(500);
-
-  // OLED
-  oled.init();
-  oled.clear();
-  oled.setCursor(24, 1);
-  oled.setScale(3);
-  oled.print("RTC");
-  oled.update();
-
-  delay(500);
-
-  // OLED
-  oled.init();
-  oled.clear();
-  oled.setCursor(19, 1);
-  oled.setScale(3);
-  oled.print("5-20V");
-  oled.update();
-
-  delay(500);
-
-  // OLED
-  oled.init();
-  oled.clear();
-  oled.setCursor(13, 1);
-  oled.setScale(2);
-  oled.print("ESP32-S3");
-  oled.update();
-
-  delay(500);
-
-  // Heatbeat LED
-  digitalWrite(LED_Red, HIGH);
-  delay(100);
-  digitalWrite(LED_Red, LOW);
+void loop()
+{
+  // The OLED retains its frame. Do not clear, reinitialize or power-cycle it.
+  delay(1000);
 }

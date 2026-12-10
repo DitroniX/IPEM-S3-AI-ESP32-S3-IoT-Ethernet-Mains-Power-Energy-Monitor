@@ -20,7 +20,7 @@
 
 namespace
 {
-constexpr char FirmwareVersion[] = "1.0.0";
+constexpr char FirmwareVersion[] = "1.2612.01";
 ATM90E36A meter;
 BoardOled *testDisplay = nullptr;
 uint8_t detectedOledAddress = 0;
