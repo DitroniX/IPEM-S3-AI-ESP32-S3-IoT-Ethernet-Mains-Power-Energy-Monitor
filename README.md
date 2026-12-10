@@ -1,24 +1,20 @@
-## IPEM S3-AI ESP32-S3 ATM90E36A IoT Ethernet Mains Power Energy Monitor
+# IPEM S3-AI ESP32-S3 ATM90E36A IoT Ethernet Mains Power Energy Monitor
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-## Welcome to IPEM S3-AI
+IPEM S3-AI is a STEM development board for monitoring mains power and energy. It pairs an ESP32-S3 with an ATM90E36A poly-phase energy meter and a dedicated Ethernet interface with isolated PoE.
 
 ![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-AI%20-%20Overview.png)
 
-![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-AI%20-%20DIN%20Enclosure.png)
+[Firmware and examples](Code/) · [Project updates](#updates) · [Purchase](#purchase)
 
-
-![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-A3%20PreProduction%20Top.jpg)  
-![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-A3%20PreProduction%20Bottom.jpg)
-
-[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki)
-[![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions)
-[![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://github.com/DitroniX/Home-Assistant-Dev)
-[![DitroniX FAQ Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true)](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/FAQ)
 [![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
+[![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://github.com/DitroniX/Home-Assistant-Dev)
+[![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki)
+[![DitroniX FAQ Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true)](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/FAQ)
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor#updates)
+## Board at a glance
 
 -   Espressif ESP32-S3-WROOM-1U-N16R8
 -   Microchip (ATMEL) ATM90E36A
@@ -33,33 +29,30 @@
 -   DIN Mountable with Interface Connectors
 
 ### ATM90E32 Variant
-An ATM90E32AS version of **IPEM S3-AI** could be provided, if required.   
 
-## Additions to the IPEM family 
+An ATM90E32AS version of **IPEM S3-AI** could be provided, if required.
+
+## Additions to the IPEM family
+
 -   The IPEM S3-Ai Expands the popular IPEM Mains Energy Monitors even further by including the powerful ESP32-S3.
 -   For Home Assistant (ESPHome), users, the Ethernet W5500 interface and ATM90E36A are now on separate SPI ports.
--   For Power Analysis users, by incorporating the powerful Espressif S3 MCU, with it's Dual-core Tensilica Xtensa LX7 processor (up to 240 MHz), you are able to take advantage of it's built-in vector instruction sets to accelerate machine-learning math operations. LLM and AI -   -   Integration TinyML & Offline AI capability by running quantized, lightweight models locally (e.g., TensorFlow Lite Micro) for offline tasks.
+-   For Power Analysis users, by incorporating the powerful Espressif S3 MCU, with it's Dual-core Tensilica Xtensa LX7 processor (up to 240 MHz), you are able to take advantage of it's built-in vector instruction sets to accelerate machine-learning math operations.
+-   LLM, AI and TinyML integration includes the option to run quantized, lightweight models locally, such as TensorFlow Lite Micro.
 -   For remote users, the Ethernet with PoE enables the board to be powered separately from the local supply.
 -   The DS3231SN Real-Time-Clock, with optional battery backup, ensures any timestamps are accurate.
 -   A MicroSD card interface is included (under-board), for any special configurations and logging, where needed.
-  
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki)
+## Board and enclosure
 
-[![DitroniX FAQ Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true)](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/FAQ)
+![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-AI%20-%20DIN%20Enclosure.png)
 
-[![ESPHome - Home Assistant Integrations](https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true)](https://github.com/DitroniX/Home-Assistant-Dev)
+![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-A3%20PreProduction%20Top.jpg)
 
-[![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions)
+![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-A3%20PreProduction%20Bottom.jpg)
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main#updates)
+## About IPEM S3-AI
 
-[![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
-
-
-![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-AI%20-%20Overview.png)
-
-### **What is IPEM S3-AI?**
+### What is IPEM S3-AI?
 
 **IPEM S3-AI**  is an acronym for  **IoT Power Energy Monitor**
 
@@ -73,7 +66,7 @@ LLM and AI Integration TinyML & Offline AI capability by running quantized, ligh
 
 **IPEM S3-AI** Also features a separate dedicated SPI port for the Ethernet.
 
-### **What is a Power Energy Monitor?**
+### What is a Power Energy Monitor?
 
 A power energy monitor is a device that safely samples the AC voltage and current flow, from one, or more, electrical phases, and from this, derives a range of accurate mains power measurements which can then be used for smart metering, or energy monitoring purposes.
 
@@ -83,7 +76,7 @@ The purpose of extracting the power energy data within Solar Inverter installati
 
 All this data is far more extended information than the basic electric meter functionality, allowing for smart IoT systems and greater efficient use of our own energy. It may sound complicated but it does not need to be and all depends on your setup, use-case and what you want to achieve.
 
-### **Where can IPEM S3-AI be used?**
+### Where can IPEM S3-AI be used?
 
 The  **IPEM S3-AI**  board can be used in a number of projects and installations such as:
 
@@ -96,13 +89,12 @@ The  **IPEM S3-AI**  board can be used in a number of projects and installations
 -   EV Charging
 -   Smart Metering
 -   Greenhouses
--   Factories
 -   Industry
 -   Solar Farms
 -   Wind Farms
 -   Off Grid Systems
 
-## Top Level Features
+## Hardware specifications
 
  - **Espressif ESP32-S3-WROOM-1U-N16R8**
 	 - Xtensa® dual-core 32-bit LX7 microprocessor (Clock frequency up to 240 MHz)
@@ -114,17 +106,17 @@ The  **IPEM S3-AI**  board can be used in a number of projects and installations
 	 - 2.4 GHz Wi-Fi (802.11 b/g/n up to 150 Mbps), Bluetooth®  and Bluetooth 5 Low Energy (LE), with long-range support
 	 - AI Acceleration vector instructions that accelerate neural network computing and signal processing workloads
 	 - Ultra-Low Power (ULP) Co-processor allows the module to remain in deep sleep while performing simple tasks, preserving battery life
-	   
- - **Microchip ATM90E36A** 
+
+ - **Microchip ATM90E36A**
 	 - High-performance poly-phase energy metering
 	 - Wide Dynamic Range 6000:1
 	 - Supports 3-phase 4-wire, 3-phase 3-wire, 2-phase, split-phase systems and singles phases
 	 - High Accuracy Measuring active energy to within ±0.1% and reactive energy to ±0.2%
-	
+
  - **Ethernet (on Dedicated SPI Port)**
 	 -   W5500 - Ethernet Controller with Full TCP/IP Stack
 	 -   SI3402 - Power over Ethernet (PoE+ Isolated)
-    
+
  - **RS-485 / DMX / MODBUS**
 	 - CS48520AD - High-speed, half-duplex RS-485
 	 - For local data gathering and interfacing
@@ -132,7 +124,7 @@ The  **IPEM S3-AI**  board can be used in a number of projects and installations
 
  - **Real Time Clock**
 	 - DS3231SN - Accurate RTC (with optional Battery Backup)
-	 
+
  - **MicroSD**
 	 - On-board MicroSD Holder (Board Underside)
 
@@ -148,24 +140,24 @@ The  **IPEM S3-AI**  board can be used in a number of projects and installations
 	 - DC Input 5-20V
 	 - AC Input 8-20V
 	 - PoE 37 to 57V
-	   
+
  - **DIN Mountable**
 	 - External Interface (12W)
 	 - SPI Interface (6W)
 
-## Overview
+## Interfaces and measurements
 
-### **RS-485**
+### RS-485
 
 To interfacing to other Smart Meters, Devices and Smart Batteries which have an RS-485 MODBUS interface, the  **IPEM S3-AI**  includes a standard industry interface which allows you to collect, or control, other devices on the RS-485 bus.
 
 This RS-485 interface could also be used to control local CCTV on remote installations, or even send data from the  **IPEM S3-AI**  board over a single twisted pair, up to around 1,200 meters (4,000 feet), in distance. Ideal for farms and remote installations.
 
-### **Calibration**
+### Calibration
 
 The ATM90 series of monitor devices are proven for accuracy. The  **IPEM S3-AI**  core is the  [**ATM90E36A**](https://www.microchip.com/en-us/product/atm90e36a)  which is used around the world in power monitoring instruments that also need to measure voltage, current, THD, DFT and mean power.
 
-The  **IPEM S3-AI**  board requires little, to no, calibration and is easy to setup. 
+The  **IPEM S3-AI**  board requires little, to no, calibration and is easy to setup.
 
 As the  **IPEM S3-AI**  board only safely sample the AC via a low voltage transformer, you are able to monitor varying AC (RMS) voltage mains around the World, such as:
 
@@ -177,19 +169,19 @@ As the  **IPEM S3-AI**  board only safely sample the AC via a low voltage transf
     -   Eastern Japan is 50 Hz, and Western Japan is 60 Hz
 -   Should you wish to know more, see this  [Wiki](https://en.wikipedia.org/wiki/Mains_electricity_by_country)
 
-### **CT Clamps and Rogowski Current Transformer**
+### CT Clamps and Rogowski Current Transformer
 
 **IPEM S3-AI**  was designed primarily for the standard CT clamp such as the YHDC SCT-013 100A-50mA. Inputs for each channel 1, 2, 3, plus N are via Terminal Block Connectors.
 
 You can also use Rogowski Current Transformers on any inputs. Each input is configurable using a jumper.
 
-### **Mains Monitoring**
+### Mains Monitoring
 
 All my boards are designed to be safe and easy to use - with NO live working, mains electricity parts or dangerous exposed high voltages.
 
 The  **IPEM S3-AI**  uses only low voltage 12 V AC such as from a bell transformer and clip on CT Clamps.
 
-#### **Electrical Circuit Types**
+#### Electrical Circuit Types
 
 The  **IPEM S3-AI**  is capable of monitoring a number of variations in energy monitoring systems such as:
 
@@ -200,7 +192,7 @@ The  **IPEM S3-AI**  is capable of monitoring a number of variations in energy m
 -   Three Phase Star (3 x Live and 1 x Neutral)
 -   Three Phase Delta (3 x Live)
 
-### **Data Output**
+### Data Output
 
 Data provided from the  **IPEM S3-AI**  can be extrapolated through your code in any way you wish, in order to easily integrate with your IoT Home Automation system, or Solar Installation monitor.
 
@@ -228,7 +220,7 @@ The main process typically used for publishing data (internally or externally), 
     -   Power Factor
     -   Phase Angle
 
-### **Programming and Development**
+### Programming and Development
 
 Development is primarily supported through Visual Studio Code (VSCode) and Arduino IDE. This also includes platforms like ESPHome.
 
@@ -249,45 +241,46 @@ Home Assistant is fully supported via ESPHome Firmware.
 This is a worldwide community project and is able to be integrated in so many systems.
 
 ## Updates
--   26-11-12 - First production released.  More boards on order to fulfil increased orders
--   26-09-12 - Finalising board in preparation for full production this month. 
--   26-08-16 - Pre-Production Boards in test, in preparation for full production
--   26-07-31 - Pre-Production Boards ordered
--   26-06-28 - IPEM S3-AI Available for Pre-Ordering (Shipping August 2026)
--   26-06-28 - IPEM S3-AI Proto board in Production
--   26-06-27 - Schematics and Board Layout Complete
--   26-07-20 - Feature set and Design Complete
--   26-07-10 - BOM Component Selection 
--   26-06-17 - Preliminary Launch Information
+
+- **2026-12-10** · Released [IPEM S3-AI Bring-Up Test firmware v1.2612.01](Code/PlatformIO/IPEM%20S3-AI%20ESP32-S3%20Bring%20Up%20Test/) for pre-shipment testing of rev 104 boards. It reports PASS, FAIL and SKIP and shows live three-phase voltage and current on an optional OLED.
+- **2026-11-12** · First production released.  More boards on order to fulfil increased orders
+- **2026-09-12** · Finalising board in preparation for full production this month.
+- **2026-08-16** · Pre-Production Boards in test, in preparation for full production
+- **2026-07-31** · Pre-Production Boards ordered
+- **2026-06-28** · IPEM S3-AI Available for Pre-Ordering (Shipping August 2026)
+- **2026-06-28** · IPEM S3-AI Proto board in Production
+- **2026-06-27** · Schematics and Board Layout Complete
+- **2026-07-20** · Feature set and Design Complete
+- **2026-07-10** · BOM Component Selection
+- **2026-06-17** · Preliminary Launch Information
 
 ------------
 
-## **Purchase**
+## Purchase
 
-* DitroniX Shop - You may also pre-order, and order, via the http://ditronix.net 
+* DitroniX Shop - You may also pre-order, and order, via the http://ditronix.net
 
-* eBay - Our STEM SDK boards and accessories are available from our online shops on [eBay](https://www.ebay.co.uk/usr/ditronixuk) 
+* eBay - Our STEM SDK boards and accessories are available from our online shops on [eBay](https://www.ebay.co.uk/usr/ditronixuk)
 
 [![Display-Type-B](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX.net%20STEM%20IoT%20eBay.jpg?raw=true)](https://www.ebay.co.uk/usr/ditronixuk)
 
-
-## **Further Information**
+## Further information
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
 
-**Repository Folders**
+### Repository folders
 
  - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
  -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
  - **Certification** *(Related Repository Project or Part, Certification Information)*
 
-**Repository Tabs**
+### Repository tabs
 
  - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
  - **Discussions** *(Related Repository User Discussion Forum)*
  - **Issues** *(Related Repository Technical Issues and Fixes)*
 
-***
+### Community and support
 
 We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
 
