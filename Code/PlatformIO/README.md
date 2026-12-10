@@ -1,20 +1,6 @@
-** IPEM S3-AI ESP32-S3 IoT Ethernet Mains Power Energy Monitor **
+# IPEM S3-AI PlatformIO Examples
 
-------------
-
-This folder contains Example Source Code.
-
-  The purpose of the test code is to cycle through the various main functions of the board, as shown below, as part of board bring up testing.
-
-  PlatformIO code will automatically load required libraries and configure board.   See platformio.ini for information,
-
-  Remember!  If ESP32-S3 based:
-  - Set the BOARD to ESP32-S3 DEV MODULE (or similar).
-  - You may set the BAUD rate to 921600 to speed up flashing.
-  - The SDK does NOT need external power to flash and will take Power from the USB 5V.
-
-  This test code is OPEN SOURCE and formatted for easier viewing.  Although is is not intended for real world use, it may be freely used, or modified as needed.
-  It is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+This folder contains example code for the IPEM S3-AI ESP32-S3 IoT Ethernet Mains Power Energy Monitor.
 
 ## PlatformIO projects
 
@@ -27,27 +13,40 @@ This folder contains Example Source Code.
 - [Basic](IPEM%20S3-AI%20ESP32-S3%20Basic/) provides a starting point for IPEM S3-AI development.
 - [Test](IPEM%20S3-AI%20ESP32-S3%20Test/) exercises the main GPIOs and reads measurements from the ATM90E36 energy meter.
 
+## Getting started
+
 Open the individual project folder in PlatformIO. Its `platformio.ini` selects the board and declares the library dependencies. The bring-up project README lists the fixture setup and pass criteria.
+
+- For ESP32-S3, use the ESP32-S3 Dev Module board profile or the equivalent for your setup.
+- Set the upload speed to 921600 baud if your connection supports it.
+- USB 5 V can power the board during flashing.
 
 [Back to code examples](../README.md)
 
-## **Further Information**
+## About the example code
+
+The test code exercises the main board functions during bring-up.
+
+This test code is OPEN SOURCE and formatted for easier viewing.  Although is is not intended for real world use, it may be freely used, or modified as needed.
+It is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+
+## Further information
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
 
-**Repository Folders**
+### Repository folders
 
  - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
  -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
  - **Certification** *(Related Repository Project or Part, Certification Information)*
 
-**Repository Tabs**
+### Repository tabs
 
  - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
  - **Discussions** *(Related Repository User Discussion Forum)*
  - **Issues** *(Related Repository Technical Issues and Fixes)*
 
-***
+### Community and support
 
 We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
 
