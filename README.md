@@ -203,7 +203,7 @@ This is a worldwide community project and is able to be integrated in so many sy
 
 ## Purchase
 
-Order or pre-order boards directly from DitroniX, or browse the STEM SDK boards and accessories in the DitroniX eBay store.
+Buy IPEM S3-AI boards directly from the DitroniX website, along with the DIN enclosure and other accessories. You can also browse boards and accessories in the DitroniX eBay store.
 
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
 
