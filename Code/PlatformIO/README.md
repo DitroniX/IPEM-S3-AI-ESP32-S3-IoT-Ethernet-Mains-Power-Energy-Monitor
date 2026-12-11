@@ -5,11 +5,18 @@
 
 Open the individual example folder containing `platformio.ini`. Read that file for the board, dependencies and serial settings. Build with `pio run`, upload with `pio run -t upload`, and open the monitor with `pio device monitor`. Select the correct port if auto-detection fails.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [IPEM S3-AI ESP32-S3 Basic](IPEM%20S3-AI%20ESP32-S3%20Basic/) | PlatformIO project files and examples. |
-| [IPEM S3-AI ESP32-S3 Bring Up Test](IPEM%20S3-AI%20ESP32-S3%20Bring%20Up%20Test/) | PlatformIO project files and examples. |
-| [IPEM S3-AI ESP32-S3 Test](IPEM%20S3-AI%20ESP32-S3%20Test/) | PlatformIO project files and examples. |
+| [IPEM S3-AI ESP32-S3 Basic](IPEM%20S3-AI%20ESP32-S3%20Basic/) | Check basic board initialization, pin assignments and serial output before testing individual peripherals. |
+| [IPEM S3-AI ESP32-S3 Bring Up Test](IPEM%20S3-AI%20ESP32-S3%20Bring%20Up%20Test/) | Check basic board initialization, pin assignments and serial output before testing individual peripherals. |
+
+### Firmware and reference
+
+| Example or folder | What it provides |
+| --- | --- |
+| [IPEM S3-AI ESP32-S3 Test](IPEM%20S3-AI%20ESP32-S3%20Test/) | Board-specific firmware source and setup files. |
 <!-- /ditronix-code-index -->
 
 This folder contains example code for the IPEM S3-AI ESP32-S3 IoT Ethernet Mains Power Energy Monitor.
