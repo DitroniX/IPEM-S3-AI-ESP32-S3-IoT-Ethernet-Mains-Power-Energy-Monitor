@@ -162,7 +162,7 @@ See the [Interfaces and measurements wiki](https://ditronix.github.io/projects/i
 
 - **Board setup** · [Expansion ports and pinouts](https://ditronix.github.io/projects/ipem-s3-ai/Expansion-Ports-and-Pinouts.html), [GPIO pin matrix](https://ditronix.github.io/projects/ipem-s3-ai/GPIO-Pin-Matrix.html), [jumper configurations](https://ditronix.github.io/projects/ipem-s3-ai/Jumper-Configurations.html) and [schematic information](https://ditronix.github.io/projects/ipem-s3-ai/Schematic-Diagrams.html)
 - **Metering** · [AC mains voltage sense input](https://ditronix.github.io/projects/ipem-s3-ai/AC-Mains-Voltage-Sense-Input.html), [AC current and power monitoring](https://ditronix.github.io/projects/ipem-s3-ai/AC-Current-and-Power-Monitoring.html) and [ATM90E36A registers](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers.html)
-- **Power and peripherals** · [AC or DC powering](https://ditronix.github.io/projects/ipem-s3-ai/AC-or-DC-Powering.html), [PoE](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/PoE-(Power-over-Ethernet)) and [I²C](https://ditronix.github.io/projects/ipem-s3-ai/I2C.html)
+- **Power and peripherals** · [AC or DC powering](https://ditronix.github.io/projects/ipem-s3-ai/AC-or-DC-Powering.html), [PoE](https://ditronix.github.io/projects/ipem-s3-ai/PoE-(Power-over-Ethernet).html) and [I²C](https://ditronix.github.io/projects/ipem-s3-ai/I2C.html)
 
 ## Programming and development
 
