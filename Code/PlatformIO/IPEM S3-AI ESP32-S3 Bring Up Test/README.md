@@ -30,6 +30,6 @@ When a compatible 0.9-inch I²C OLED is connected and enabled, it shows the star
 - **microSD:** Use FAT-formatted cards. The onboard slot uses GPIO21. Connect IPEM J5 to panel J3 for the optional VG-GR35 slot on GPIO3. Set `TestMicroSd = false` to skip the onboard slot. The panel has no wired card-detect signal, so its slot is skipped by default without a mount attempt. Set `RequirePanelMicroSd = true` with the panel and a fixture card fitted. A mount failure then reports FAIL.
 - **Manual checks:** Confirm the OLED verdict and live voltage/current readings, LED heartbeat, USER and RESET buttons, and RS-485 reception. Use fixtures for PoE and other power inputs, RTC battery retention, USB, Wi-Fi/BLE, and expansion connectors. These checks are outside the automated verdict.
 
-See the [IPEM S3-AI project](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) and [board jumper configurations](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations).
+See the [IPEM S3-AI project](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) and [board jumper configurations](https://ditronix.github.io/projects/ipem-s3-ai/Jumper-Configurations.html).
 
 Dave Williams, DitroniX, 2019–2026. The meter implementation draws on Tisham Dhar’s ATM90E36 energy monitor work. This firmware is provided as is, without warranty.

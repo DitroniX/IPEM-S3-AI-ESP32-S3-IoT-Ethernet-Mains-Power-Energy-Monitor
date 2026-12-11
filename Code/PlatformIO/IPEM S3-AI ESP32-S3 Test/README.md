@@ -27,7 +27,7 @@ This code remains in Development as a means of Test and Bring-up Code. This acco
 
 The test setup is an **IPEM S3-AI** board, either with, or without an OLED display plugged in.
 
-The board jumpers are configured for single phase.  [Please see this information.](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations)
+The board jumpers are configured for single phase.  [Please see this information.](https://ditronix.github.io/projects/ipem-s3-ai/Jumper-Configurations.html)
 
 Connect three CT Clamps, Input 1-3. Placed on a single phase. known resistive load live connection. The test baseline is using the YHDC SCT013000 100A / 50mA
 
@@ -42,7 +42,7 @@ The Single Phase jumpers are inserted, so the 12V AC RMS voltage on input one, i
 
 It is important to ensure the 2mm jumpers are inserted as shown below.
 
-[Jumper Configurations](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations)
+[Jumper Configurations](https://ditronix.github.io/projects/ipem-s3-ai/Jumper-Configurations.html)
   
 
 ## **The Code**
@@ -85,9 +85,9 @@ If you connect an OLED Display, the firmware should automatically detect this in
 
 By Default the IPEM S3-AI is setup for standard YHDC SCT013000 100A / 50mA
 
-https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power-Monitoring 
+https://ditronix.github.io/projects/ipem-s3-ai/AC-Current-and-Power-Monitoring.html 
 
-https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Mains-Voltage-Sense-Input 
+https://ditronix.github.io/projects/ipem-s3-ai/AC-Mains-Voltage-Sense-Input.html 
 
 ## SDK Boards
 
