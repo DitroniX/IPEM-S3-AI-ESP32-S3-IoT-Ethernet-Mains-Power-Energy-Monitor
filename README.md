@@ -10,9 +10,9 @@ IPEM S3-AI is a STEM development board for monitoring mains power and energy. It
 
 <p align="center"><a href="#purchase"><img src="https://img.shields.io/badge/Purchase-IPEM%20S3--AI-176B3A?style=for-the-badge" alt="Purchase IPEM S3-AI"></a></p>
 
-<p align="center"><a href="https://ditronix.net/pages/compare-mains-power-energy-monitors"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png" alt="Compare DitroniX Mains Power IoT Energy Monitor Options" width="32%"></a> <a href="https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki"><img src="https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true" alt="DitroniX WiKi Pages" width="32%"></a> <a href="https://github.com/DitroniX/Home-Assistant-Dev"><img src="https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true" alt="ESPHome - Home Assistant Integrations" width="32%"></a></p>
+<p align="center"><a href="https://ditronix.net/pages/compare-mains-power-energy-monitors"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png" alt="Compare DitroniX Mains Power IoT Energy Monitor Options" width="32%"></a> <a href="https://ditronix.github.io/projects/ipem-s3-ai/"><img src="https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true" alt="DitroniX WiKi Pages" width="32%"></a> <a href="https://github.com/DitroniX/Home-Assistant-Dev"><img src="https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true" alt="ESPHome - Home Assistant Integrations" width="32%"></a></p>
 
-<p align="center"><a href="https://ditronix.net/pages/contact"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Customised%20Boards.png" alt="Customised Boards and R&amp;D Support" width="32%"></a> <a href="https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/FAQ"><img src="https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true" alt="DitroniX FAQ Pages" width="32%"></a> <a href="https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions"><img src="https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true" alt="DitroniX Discussions" width="32%"></a></p>
+<p align="center"><a href="https://ditronix.net/pages/contact"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Customised%20Boards.png" alt="Customised Boards and R&amp;D Support" width="32%"></a> <a href="https://ditronix.github.io/projects/ipem-s3-ai/FAQ.html"><img src="https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true" alt="DitroniX FAQ Pages" width="32%"></a> <a href="https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions"><img src="https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true" alt="DitroniX Discussions" width="32%"></a></p>
 
 ## Board at a glance
 
@@ -136,7 +136,7 @@ Production board revision 1.2611.104.
 
  - **OneWire**
    - Powered DS18B20 support on GPIO39 (OPTO_PWM) with jumper selection and an external pull-up.
-   - See the [OneWire setup](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Interfaces-and-Measurements#onewire-and-the-optopwm-connector) for wiring and jumper settings.
+   - See the [OneWire setup](https://ditronix.github.io/projects/ipem-s3-ai/Interfaces-and-Measurements.html#onewire-and-the-optopwm-connector) for wiring and jumper settings.
 
  - **I²C peripherals**
    - TMP102 board temperature sensor and 24C64 EEPROM, alongside the ADS1115 and DS3231SN.
@@ -158,11 +158,11 @@ Production board revision 1.2611.104.
 
 ## Interfaces and measurements
 
-See the [Interfaces and measurements wiki](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Interfaces-and-Measurements) for OneWire setup, RS-485, calibration, CT and Rogowski inputs, supported mains configurations and the ATM90E36A measurement list.
+See the [Interfaces and measurements wiki](https://ditronix.github.io/projects/ipem-s3-ai/Interfaces-and-Measurements.html) for OneWire setup, RS-485, calibration, CT and Rogowski inputs, supported mains configurations and the ATM90E36A measurement list.
 
-- **Board setup** · [Expansion ports and pinouts](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Expansion-Ports-and-Pinouts), [GPIO pin matrix](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/GPIO-Pin-Matrix), [jumper configurations](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations) and [schematic information](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Schematic-Diagrams)
-- **Metering** · [AC mains voltage sense input](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Mains-Voltage-Sense-Input), [AC current and power monitoring](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power-Monitoring) and [ATM90E36A registers](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-Registers)
-- **Power and peripherals** · [AC or DC powering](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-or-DC-Powering), [PoE](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/PoE-(Power-over-Ethernet)) and [I²C](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/I2C)
+- **Board setup** · [Expansion ports and pinouts](https://ditronix.github.io/projects/ipem-s3-ai/Expansion-Ports-and-Pinouts.html), [GPIO pin matrix](https://ditronix.github.io/projects/ipem-s3-ai/GPIO-Pin-Matrix.html), [jumper configurations](https://ditronix.github.io/projects/ipem-s3-ai/Jumper-Configurations.html) and [schematic information](https://ditronix.github.io/projects/ipem-s3-ai/Schematic-Diagrams.html)
+- **Metering** · [AC mains voltage sense input](https://ditronix.github.io/projects/ipem-s3-ai/AC-Mains-Voltage-Sense-Input.html), [AC current and power monitoring](https://ditronix.github.io/projects/ipem-s3-ai/AC-Current-and-Power-Monitoring.html) and [ATM90E36A registers](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers.html)
+- **Power and peripherals** · [AC or DC powering](https://ditronix.github.io/projects/ipem-s3-ai/AC-or-DC-Powering.html), [PoE](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/PoE-(Power-over-Ethernet)) and [I²C](https://ditronix.github.io/projects/ipem-s3-ai/I2C.html)
 
 ## Programming and development
 
@@ -214,7 +214,7 @@ Buy IPEM S3-AI boards and complete kits directly from the DitroniX website. The 
 | [Code examples](Code/) for Arduino IDE and PlatformIO | [Discussions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions) for questions and feedback |
 | [Datasheets and information](Datasheets%20and%20Information/) for schematics, layouts, photos and technical documents | [Issues](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/issues) for bug reports and fixes |
 | [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
-| [Project wiki](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+| [Project wiki](https://ditronix.github.io/projects/ipem-s3-ai/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
