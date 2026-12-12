@@ -6,7 +6,7 @@ IPEM S3-AI is a STEM development board for monitoring mains power and energy. It
 
 ![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-AI%20-%20Overview.png)
 
-[Firmware and examples](Code/) · [Project updates](#updates)
+[Firmware and examples](Code/) · [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values) · [Project updates](#updates)
 
 <p align="center"><a href="#purchase"><img src="https://img.shields.io/badge/Purchase-IPEM%20S3--AI-176B3A?style=for-the-badge" alt="Purchase IPEM S3-AI"></a></p>
 
@@ -161,7 +161,7 @@ Production board revision 1.2611.104.
 See the [Interfaces and measurements wiki](https://ditronix.github.io/projects/ipem-s3-ai/Interfaces-and-Measurements.html) for OneWire setup, RS-485, calibration, CT and Rogowski inputs, supported mains configurations and the ATM90E36A measurement list.
 
 - **Board setup** · [Expansion ports and pinouts](https://ditronix.github.io/projects/ipem-s3-ai/Expansion-Ports-and-Pinouts.html), [GPIO pin matrix](https://ditronix.github.io/projects/ipem-s3-ai/GPIO-Pin-Matrix.html), [jumper configurations](https://ditronix.github.io/projects/ipem-s3-ai/Jumper-Configurations.html) and [schematic information](https://ditronix.github.io/projects/ipem-s3-ai/Schematic-Diagrams.html)
-- **Metering** · [AC mains voltage sense input](https://ditronix.github.io/projects/ipem-s3-ai/AC-Mains-Voltage-Sense-Input.html), [AC current and power monitoring](https://ditronix.github.io/projects/ipem-s3-ai/AC-Current-and-Power-Monitoring.html), [ATM90E36A registers](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers.html), and [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
+- **Metering** · [AC mains voltage sense input](https://ditronix.github.io/projects/ipem-s3-ai/AC-Mains-Voltage-Sense-Input.html), [AC current and power monitoring](https://ditronix.github.io/projects/ipem-s3-ai/AC-Current-and-Power-Monitoring.html) and [ATM90E36A registers](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers.html)
 - **Power and peripherals** · [AC or DC powering](https://ditronix.github.io/projects/ipem-s3-ai/AC-or-DC-Powering.html), [PoE](https://ditronix.github.io/projects/ipem-s3-ai/PoE-(Power-over-Ethernet).html) and [I²C](https://ditronix.github.io/projects/ipem-s3-ai/I2C.html)
 
 ## Programming and development
