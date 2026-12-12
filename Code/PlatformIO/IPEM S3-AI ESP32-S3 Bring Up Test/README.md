@@ -1,5 +1,7 @@
 # IPEM S3-AI Bring-Up Test
 
+For calibration defaults, gain settings and bench-test examples, see [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values).
+
 Firmware v1.2612.01 is used to bring up and test assembled IPEM S3-AI rev 104 boards before packaging and shipping. It runs one test cycle per reset, reports PASS, FAIL or SKIP for each automated check, then runs the GPIO2 and dim-blue RGB LED heartbeat.
 
 ## Run the test
@@ -33,5 +35,3 @@ When a compatible 0.9-inch I²C OLED is connected and enabled, it shows the star
 See the [IPEM S3-AI project](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) and [board jumper configurations](https://ditronix.github.io/projects/ipem-s3-ai/Jumper-Configurations.html).
 
 Dave Williams, DitroniX, 2019–2026. The meter implementation draws on Tisham Dhar’s ATM90E36 energy monitor work. This firmware is provided as is, without warranty.
-
-For calibration defaults, gain settings and bench-test examples, see [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values).
