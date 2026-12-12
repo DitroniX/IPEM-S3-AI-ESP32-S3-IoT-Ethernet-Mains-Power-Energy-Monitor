@@ -1,45 +1,40 @@
+# IPEM S3-AI certification documents
+
+<!-- ditronix-resource-guide -->
+
+Certification and compliance reference documents. Each PDF identifies the equipment and scope it covers.
+
+[IPEM S3-AI documentation](https://ditronix.github.io/projects/ipem-s3-ai/) · [Datasheets and Information](../Datasheets%20and%20Information/README.md)
+
+## Europe (CE)
+
+- [ESP32-S3-WROOM-1U CE Certification](ESP32-S3-WROOM-1U%20CE%20Certification.pdf)
+
+## United States (FCC)
+
+- [ESP32-S3-WROOM-1U FCC Certification](ESP32-S3-WROOM-1U%20FCC%20Certification.pdf)
+
+## Canada (IC / ISED)
+
+- [ESP32-S3-WROOM-1U IC Certification](ESP32-S3-WROOM-1U%20IC%20Certification.pdf)
+
+## Other regional documents
+
+- [ESP32-S3-WROOM-1U SRRC](ESP32-S3-WROOM-1U%20SRRC.pdf)
+
+## Wireless programme and interoperability records
+
+- [ESP32-S3 Module BQB Certification](ESP32-S3%20Module%20BQB%20Certification.pdf)
+- [ESP32-S3-WROOM-1U WFA Certification](ESP32-S3-WROOM-1U%20WFA%20Certification.pdf)
+
+## Repository notes
+
 **Certification Documentation - External**
 
 These Certification Documents pertain to the related Manufacturer MCU, covering both Wireless and Bluetooth RF Testing.
 
 [Documents](https://www.espressif.com/en/support/documents/certificates?keys=&field_certificate_product_tid%5B%5D=2235&field_certificate_product_tid%5B%5D=2233)
 
-## **Further Information**
+---
 
-Additional information, and other technical details on this project, may be found in the related repository pages.
-
-**Repository Folders**
-
- - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
-
-**Repository Tabs**
-
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
-
-***
-
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · IPEM S3-AI
