@@ -1,5 +1,9 @@
 # IPEM S3-AI ESP32-S3 ATM90E36A IoT Ethernet Mains Power Energy Monitor
 
+## Reference documents
+
+- [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)
+
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
 IPEM S3-AI is a STEM development board for monitoring mains power and energy. It pairs an ESP32-S3 with an ATM90E36A poly-phase energy meter and a dedicated Ethernet interface with isolated PoE.
