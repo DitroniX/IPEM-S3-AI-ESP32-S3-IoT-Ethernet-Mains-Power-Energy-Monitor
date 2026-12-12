@@ -6,7 +6,7 @@ IPEM S3-AI is a STEM development board for monitoring mains power and energy. It
 
 ![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20S3-AI%20-%20Overview.png)
 
-[Firmware and examples](Code/) · [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values) · [Project updates](#updates)
+[Firmware and examples](Code/) · [CT Clamps](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps) · [Rogowski Coils](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils) · [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values) · [Project updates](#updates)
 
 <p align="center"><a href="#purchase"><img src="https://img.shields.io/badge/Purchase-IPEM%20S3--AI-176B3A?style=for-the-badge" alt="Purchase IPEM S3-AI"></a></p>
 
