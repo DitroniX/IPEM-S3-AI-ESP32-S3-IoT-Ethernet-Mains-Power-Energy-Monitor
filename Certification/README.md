@@ -55,6 +55,12 @@ Record the finished board's safety and EMC evidence for the Ethernet and PoE con
 
 ## Product certification
 
+### Product declarations of conformity
+
+- [IPEM S3-AI declaration of conformity (signed, 2026)](https://docs.ditronix.net/declarations-of-conformity/IPEM%20S3-AI%20DoC%202026%20-%20Signed.pdf)
+
+See the [Compliance index](https://docs.ditronix.net/compliance/) for supporting supplier documents.
+
 ### Safety
 
 Before placing a board or finished product on the market, check the safety requirements for the country or market where it will be sold. If safety assessment or approval is required, include the applicable test reports, declaration of conformity and any required approvals in the product certification records for that board or finished product.
