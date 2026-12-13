@@ -28,7 +28,13 @@ These reports cover the named radio modules and the tests identified in each rep
 
 - [ESP32-S3-WROOM-1U SRRC](ESP32-S3-WROOM-1U%20SRRC.pdf)
 
-## Wireless programme and interoperability records
+### RF test tools
+
+[RF test tools in Code Docs](https://docs.ditronix.net/code/rf-test-tools/) explains the vendor firmware and reference examples.
+
+- [ESP32-S3 RF test guide](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32s3/development_stage/rf_test_guide/rf_test_guide.html)
+
+## Wireless programme and interoperability records (includes Bluetooth / BLE)
 
 - [ESP32-S3 Module BQB Certification](ESP32-S3%20Module%20BQB%20Certification.pdf)
 - [ESP32-S3-WROOM-1U WFA Certification](ESP32-S3-WROOM-1U%20WFA%20Certification.pdf)
