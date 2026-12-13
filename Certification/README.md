@@ -39,6 +39,20 @@ These reports cover the named radio modules and the tests identified in each rep
 - [ESP32-S3 Module BQB Certification](ESP32-S3%20Module%20BQB%20Certification.pdf)
 - [ESP32-S3-WROOM-1U WFA Certification](ESP32-S3-WROOM-1U%20WFA%20Certification.pdf)
 
+## Ethernet and Power over Ethernet (PoE)
+
+These component and board references support the technical documentation for the wired Ethernet and isolated PoE circuits on IPEM S3-AI board revision 1.2611.104.
+
+- [IPEM S3-AI PoE guide](https://docs.ditronix.net/projects/ipem-s3-ai/PoE-%28Power-over-Ethernet%29) — board configuration and PoE operation.
+- [WIZnet W5500 Ethernet controller datasheet](https://docs.wiznet.io/Product/Chip/Ethernet/W5500/datasheet) — Ethernet MAC, PHY and controller specifications.
+- [WIZnet W5500 supplier downloads](https://shop.wiznet.eu/chips/w5500.html) — WIZnet RoHS declaration and REACH statement for IC products under Downloads.
+- [HanRun HR873168AE Ethernet jack](https://www.hanrun.com/rj45_100/189.html) — documentation for the fitted RJ45 connector and magnetics.
+- [Skyworks Si3402-B PoE powered-device datasheet](https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si3402-B.pdf) — PoE input interface and power-converter specifications.
+- [Coilcraft FA2732-AL PoE transformer datasheet](https://www.coilcraft.com/getmedia/0653199f-e264-42e7-ad1b-d05e6ae56939/fa2671.pdf) — specifications for the transformer in the isolated PoE supply.
+
+Record the finished board's safety and EMC evidence for the Ethernet and PoE configurations in the product technical file.
+
+
 ## Product certification
 
 ### Safety
