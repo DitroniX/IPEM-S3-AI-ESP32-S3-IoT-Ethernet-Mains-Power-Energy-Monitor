@@ -6,21 +6,25 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 
 [IPEM S3-AI documentation](https://ditronix.github.io/projects/ipem-s3-ai/) · [Datasheets and Information](../Datasheets%20and%20Information/README.md)
 
-## Europe (CE)
+## RF Module Certification
+
+These reports cover the named radio modules and the tests identified in each report.
+
+### Europe (CE)
 
 **United Kingdom.** Great Britain recognises CE marking for products covered by the applicable regulations. In Northern Ireland, CE marking applies under the relevant rules, with UKNI added where a UK conformity assessment body carries out a required third-party assessment. See [UK government guidance for Great Britain](https://www.gov.uk/guidance/placing-ukca-or-ce-marked-products-on-the-market-in-great-britain) and [Northern Ireland radio equipment guidance](https://www.gov.uk/government/publications/radio-equipment-regulations-2017/radio-equipment-regulations-2017-northern-ireland).
 
 - [ESP32-S3-WROOM-1U CE Certification](ESP32-S3-WROOM-1U%20CE%20Certification.pdf)
 
-## United States (FCC)
+### United States (FCC)
 
 - [ESP32-S3-WROOM-1U FCC Certification](ESP32-S3-WROOM-1U%20FCC%20Certification.pdf)
 
-## Canada (IC / ISED)
+### Canada (IC / ISED)
 
 - [ESP32-S3-WROOM-1U IC Certification](ESP32-S3-WROOM-1U%20IC%20Certification.pdf)
 
-## Other regional documents
+### Other regional documents
 
 - [ESP32-S3-WROOM-1U SRRC](ESP32-S3-WROOM-1U%20SRRC.pdf)
 
