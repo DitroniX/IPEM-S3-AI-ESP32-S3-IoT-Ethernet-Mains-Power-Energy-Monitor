@@ -1,5 +1,7 @@
 # IPEM S3-AI Bring-Up Test
 
+**PlatformIO environment** · `esp32s3` (board `esp32-s3-devkitc-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32s3`, then add `-t upload` to upload.
+
 ## Reference documents
 
 - [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)

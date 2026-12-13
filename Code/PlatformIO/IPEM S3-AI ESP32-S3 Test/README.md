@@ -1,3 +1,5 @@
+**PlatformIO environment** · `esp32s3` (board `esp32-s3-devkitc-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32s3`, then add `-t upload` to upload.
+
   
 
 # IPEM S3-AI - DitroniX Power Energy Monitor Firmware

@@ -11,7 +11,7 @@ For calibration defaults, gain settings and bench-test examples, see [ATM90E36A 
 <!-- ditronix-code-index -->
 ## Example index
 
-Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
+**Arduino IDE board** · Select **ESP32S3 Dev Module** under **Tools → Board → ESP32 Arduino**. Open the example sketch and select the connected port.
 
 ### Getting started
 
@@ -67,7 +67,6 @@ This folder contains Example Source Code.
   PlatformIO code will automatically load required libraries and configure board.   See platformio.ini for information,
 
   Remember!  If ESP32-S3 based:
-  - Set the BOARD to ESP32-S3 DEV MODULE (or similar).
   - You may set the BAUD rate to 921600 to speed up flashing.
   - The SDK does NOT need external power to flash and will take Power from the USB 5V.
   
