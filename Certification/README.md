@@ -57,9 +57,9 @@ Record the finished board's safety and EMC evidence for the Ethernet and PoE con
 
 ### Product declarations of conformity
 
-- [IPEM S3-AI declaration of conformity (signed, 2026)](https://docs.ditronix.net/declarations-of-conformity/IPEM%20S3-AI%20DoC%202026.pdf)
+- [IPEM S3-AI declaration of conformity (2026)](https://docs.ditronix.net/declarations-of-conformity/IPEM%20S3-AI%20DoC%202026.pdf)
 
-See the [Compliance index](https://docs.ditronix.net/compliance/) for supporting supplier documents.
+See the [Compliance index](https://docs.ditronix.net/compliance/) for related records.
 
 ### Safety
 
