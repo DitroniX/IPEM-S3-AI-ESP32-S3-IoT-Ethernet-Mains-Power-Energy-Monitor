@@ -56,6 +56,17 @@ For calibration defaults, gain settings and bench-test examples, see [ATM90E36A 
 | [Panel Test](Panel_Test/) | Check the display panel and its controls. |
 <!-- /ditronix-code-index -->
 
+## Complete firmware tree
+
+```text
+Code/
+├── Arduino/      23 standalone peripheral and interface sketches
+└── PlatformIO/
+    ├── IPEM S3-AI ESP32-S3 Basic/
+    ├── IPEM S3-AI ESP32-S3 Test/
+    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.02
+```
+
 ** IPEM S3-AI ESP32-S3 IoT Ethernet Mains Power Energy Monitor **
 
 ------------
