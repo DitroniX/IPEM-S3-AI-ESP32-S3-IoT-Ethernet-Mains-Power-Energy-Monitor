@@ -4,6 +4,17 @@
 
 # IPEM S3-AI - DitroniX Power Energy Monitor Firmware
 
+## Firmware tree
+
+```text
+Code/
+├── Arduino/      23 standalone peripheral and interface sketches
+└── PlatformIO/
+    ├── IPEM S3-AI ESP32-S3 Basic/
+    ├── IPEM S3-AI ESP32-S3 Test/       this project
+    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.02
+```
+
 ## Reference documents
 
 - [CT clamps](https://ditronix.github.io/projects/ipem-s3-ai/AC-Current-and-Power---CT-Clamps)
