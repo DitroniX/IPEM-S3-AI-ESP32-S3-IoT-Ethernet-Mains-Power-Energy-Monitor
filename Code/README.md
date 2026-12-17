@@ -26,7 +26,28 @@ Read the chosen example’s README, configuration and source header before build
 ```text
 Code/
 ├── Arduino/
-│   └── OneWire_Temperature_Test/       DS18B20 OneWire example
+│   ├── ADS1115_ADC_Test/               ADS1115 ADC
+│   ├── DS3231SN_Test/                  RTC
+│   ├── EEPROM_ReadOnly_Test/           EEPROM read
+│   ├── EEPROM_WriteRead_Test/          EEPROM read/write
+│   ├── Ethernet_Basic_LAN_DHCP_Ping/   Ethernet DHCP and ping
+│   ├── Ethernet_Basic_LAN_Test/        Ethernet LAN
+│   ├── Ethernet_Basic_Test/            Ethernet basic
+│   ├── GetMAC_Serial_Test/             MAC address
+│   ├── I2C_Port_Scanner_Test/          I²C scanner
+│   ├── MicroSD_External_Test/          External microSD
+│   ├── MicroSD_OnBoard_Test/           On-board microSD
+│   ├── OLED_Test/                      OLED
+│   ├── OneWire_Temperature_Test/       DS18B20 OneWire
+│   ├── OPTO_PWM_Test/                  Opto PWM
+│   ├── Panel_Test/                     Panel interface
+│   ├── RGB_LED_Test/                   RGB LED
+│   ├── RS_485_Comms_Bi-Directional/    RS-485 bidirectional
+│   ├── RS_485_Comms_RX_Test/           RS-485 receive
+│   ├── RS_485_Comms_TX_Test/           RS-485 transmit
+│   ├── RS-485_EN_Toggle_Test/          RS-485 enable
+│   ├── SPI_Port/                       SPI port
+│   └── TMP102_Test/                    TMP102 temperature
 └── PlatformIO/
     ├── IPEM S3-AI ESP32-S3 Basic/      Development starting point
     ├── IPEM S3-AI ESP32-S3 Test/       GPIO and energy-meter tests
