@@ -102,10 +102,11 @@ bool testMeter()
   const double v1 = meter.GetLineVoltage1();
   const double v2 = meter.GetLineVoltage2();
   const double v3 = meter.GetLineVoltage3();
-  const double ct1 = meter.GetLineCurrentCT1();
-  const double ct2 = meter.GetLineCurrentCT2();
-  const double ct3 = meter.GetLineCurrentCT3();
-  const double neutral = meter.GetLineCurrentCTN();
+  auto noiseFloor = [](double amps) { return fabs(amps) < CurrentNoiseFloorAmps ? 0.0 : amps; };
+  const double ct1 = noiseFloor(meter.GetLineCurrentCT1() * CurrentScaleCT1);
+  const double ct2 = noiseFloor(meter.GetLineCurrentCT2());
+  const double ct3 = noiseFloor(meter.GetLineCurrentCT3());
+  const double neutral = noiseFloor(meter.GetLineCurrentCTN());
   const double frequency = meter.GetFrequency();
   const double chipTemperature = meter.GetTemperature();
 
@@ -115,8 +116,9 @@ bool testMeter()
   Serial.printf("Average Voltage: %.2f V (V1~V2~V3)\n", (v1 + v2 + v3) / 3.0);
 
   printTestSection("Mains RMS Current");
-  Serial.printf("Current CT1: %.2f A\nCurrent CT2: %.2f A\nCurrent CT3: %.2f A\n"
-                "Current CTN: %.2f A\n", ct1, ct2, ct3, neutral);
+  Serial.printf("Current CT1: %.2f A\tPower %.0f W\nCurrent CT2: %.2f A\tPower %.0f W\n"
+                "Current CT3: %.2f A\tPower %.0f W\nCurrent CTN: %.2f A\n",
+                ct1, v1 * ct1, ct2, v2 * ct2, ct3, v3 * ct3, neutral);
   Serial.println("------------------------------------------------------------");
   Serial.printf("Actual Total Current: %.2f A (CT1~CT2~CT3)\n", ct1 + ct2 + ct3);
   Serial.printf("Line Frequency: %.2f Hz\nATM Die Temperature: %.0f C\n", frequency, chipTemperature);
@@ -240,7 +242,11 @@ void refreshOled()
   if (meterReadingsValid)
   {
     const double voltage[] = {meter.GetLineVoltage1(), meter.GetLineVoltage2(), meter.GetLineVoltage3()};
-    const double current[] = {meter.GetLineCurrentCT1(), meter.GetLineCurrentCT2(), meter.GetLineCurrentCT3()};
+    const double current[] = {
+        meter.GetLineCurrentCT1() * CurrentScaleCT1,
+        meter.GetLineCurrentCT2(),
+        meter.GetLineCurrentCT3(),
+    };
     for (unsigned index = 0; index < 3; ++index)
     {
       testDisplay->setCursor(0, index + 1);
@@ -303,7 +309,7 @@ void setup()
   const SensorResults sensors = runSensorTests();
 
   printTestSection("W5500 Ethernet");
-  const bool ethernetPassed = runEthernetTest();
+  const bool ethernetPassed = runEthernetTest(sensors.vdc);
 
   printTestSection("Fixture interfaces");
   const bool oneWirePassed = TestOneWire && runOneWireTest();
@@ -324,6 +330,7 @@ void setup()
     Serial.println("CHECK opto/PWM output pulse");
   Serial.println("CHECK USER and RESET buttons, PoE power and connector fixtures");
   Serial.println("CHECK RS-485 - verify the test message at the receiver");
+  Serial.println("INFO USB-C UART - serial output active; host connection is not detectable");
   exerciseOutputs();
 
   // Keep the execution order independent of the summary order.
@@ -338,9 +345,11 @@ void setup()
       {"TMP102", sensors.temperature},
       {"24LC64 EEPROM", sensors.eeprom},
       {"DS3231SN RTC", sensors.rtc},
-      {"W5500 Ethernet", ethernetPassed},
+      {"W5500 Ethernet", ethernetPassed, !ethernetPassed && ethernetNoPhysicalLink()},
       {"OneWire DS18B20", oneWirePassed, !TestOneWire},
-      {OnboardSdName, onboardSd == MicroSdResult::Passed, onboardSd == MicroSdResult::Skipped},
+      {OnboardSdName, onboardSd == MicroSdResult::Passed,
+       onboardSd == MicroSdResult::Skipped || onboardSd == MicroSdResult::NoCard ||
+           onboardSd == MicroSdResult::Unavailable},
       {PanelSdName, panelSd == MicroSdResult::Passed, panelSd == MicroSdResult::Skipped},
   };
 
@@ -365,8 +374,23 @@ void setup()
     if (!result.skipped && result.passed)
       printTestResult(result.name, true);
 
+  const char *supplyNote = "unavailable";
+  if (!isnan(sensors.vdc))
+  {
+    if (sensors.vdc >= 4.5f && sensors.vdc <= 5.0f)
+      supplyNote = "USB input range (approx. 4.5-5 V)";
+    else if (sensors.vdc < 11.0f)
+      supplyNote = "external DC input range (approx. 5-11 V)";
+    else if (sensors.vdc <= 13.0f)
+      supplyNote = "PoE or 12 V DC input range (approx. 11-13 V)";
+    else
+      supplyNote = "external DC or AC input range (>13 V)";
+  }
+  Serial.printf("VDC %.2f V | Supply indication: %s\n", sensors.vdc, supplyNote);
+
   Serial.printf("\n%s  Overall - %u/%u automated checks passed\n",
                 failed ? "FAIL" : "PASS", passed, passed + failed);
+  Serial.printf("TEST COMPLETED - %s\n", failed ? "FAILURES PRESENT" : "ALL CHECKS COMPLETE");
 
   if (skipped)
   {

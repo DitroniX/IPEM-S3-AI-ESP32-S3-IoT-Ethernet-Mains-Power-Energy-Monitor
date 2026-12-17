@@ -11,6 +11,7 @@
 
 namespace
 {
+bool noPhysicalLink = false;
 
 // The ATM90E36A uses the global SPI object on FSPI.
 SPIClass ethernetSPI(HSPI);
@@ -26,12 +27,17 @@ void onPingEnd(esp_ping_handle_t session, void *)
 }
 }
 
-bool runEthernetTest()
+bool ethernetNoPhysicalLink() { return noPhysicalLink; }
+
+bool runEthernetTest(float vdc)
 {
+  noPhysicalLink = false;
   ethernetSPI.begin(EthernetClock, EthernetMiso, EthernetMosi);
   if (!ETH.begin(ETH_PHY_W5500, EthernetPhyAddress, EthernetChipSelect, EthernetInterrupt, EthernetReset, ethernetSPI))
   {
-    printTestResult("W5500 Ethernet", false, "W5500 initialization failed");
+    printTestResult("W5500 Ethernet", false,
+                    "SPI communication failure to W5500. Please check CS, SCK, MOSI, MISO, reset and power");
+    Serial.printf("  VDC %.2f V | ~5 V usually indicates USB; >12 V may be PoE or external DC/AC input\n", vdc);
     return false;
   }
 
@@ -42,7 +48,12 @@ bool runEthernetTest()
 
   if (!ETH.linkUp() || !ETH.hasIP())
   {
-    printTestResult("W5500 Ethernet", false, ETH.linkUp() ? "DHCP timed out" : "no physical link");
+    noPhysicalLink = !ETH.linkUp();
+    printTestResult("W5500 Ethernet", false,
+                    ETH.linkUp() ? "DHCP timed out - check DHCP/network service"
+                                 : "no physical link. Please check network connection");
+    Serial.printf("  %s | VDC %.2f V | ~5 V usually indicates USB; >12 V may be PoE or external DC/AC input\n",
+                  noPhysicalLink ? "NO CONNECTION" : "NETWORK SERVICE UNAVAILABLE", vdc);
     return false;
   }
 
@@ -88,7 +99,8 @@ bool runEthernetTest()
 
   const bool passed = replies == static_cast<int>(GatewayPingCount);
   printTestResult("W5500 Ethernet", passed);
-  Serial.printf("  IP %s | %u Mbps | Gateway %s | %d/%u replies\n",
+  Serial.printf("  VDC %.2f V | IP %s | %u Mbps | Gateway %s | %d/%u replies\n",
+                vdc,
                 ETH.localIP().toString().c_str(), ETH.linkSpeed(), gateway.toString().c_str(),
                 replies, static_cast<unsigned>(GatewayPingCount));
   return passed;

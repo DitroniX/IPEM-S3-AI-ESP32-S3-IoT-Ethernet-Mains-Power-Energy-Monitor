@@ -4,6 +4,7 @@
 struct SensorResults
 {
   bool adc;
+  float vdc;
   bool temperature;
   bool eeprom;
   bool rtc;

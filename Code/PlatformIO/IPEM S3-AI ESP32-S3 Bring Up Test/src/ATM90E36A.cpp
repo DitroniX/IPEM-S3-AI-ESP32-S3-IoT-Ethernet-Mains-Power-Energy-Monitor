@@ -680,7 +680,7 @@ unsigned short ATM90E36A::GetCalibrationRegisters()
 
 // #endif
 
-// Single, Split or Three Phase
+// Single, Split or Three Phase  
 LineVoltage = GetLineVoltage1();
   Address = 0x61;
   Serial.println("AC Mains Extrapolated Voltage: " + String(LineVoltage) + " V\n");
@@ -709,7 +709,7 @@ LineVoltage = GetLineVoltage1();
   Serial.println(" V");
 #endif
 
-// Split or Three Phase
+// Split or Three Phase  
 #if (ATM_SINGLE_PHASE == false && ATM_SPLIT_PHASE == true) || (ATM_SINGLE_PHASE == false && ATM_SPLIT_PHASE == false)
   LineVoltage = GetLineVoltage3();
   Address = 0x69;

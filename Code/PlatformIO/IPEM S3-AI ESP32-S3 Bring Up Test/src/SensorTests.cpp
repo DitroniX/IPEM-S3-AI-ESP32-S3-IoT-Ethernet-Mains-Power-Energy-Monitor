@@ -88,8 +88,9 @@ bool averageAdc(ADS1115_WE &adc, ADS1115_MUX channel, const char *input, float &
 }
 
 // VIN and the auxiliary inputs use separate resistor-divider ratios.
-bool testAdc()
+bool testAdc(float &vdc)
 {
+  vdc = NAN;
   ADS1115_WE adc(&Wire, AdcAddress);
   bool initialized = false;
   for (unsigned attempt = 0; attempt < AdcReadAttempts && !initialized; ++attempt)
@@ -130,6 +131,7 @@ bool testAdc()
     const float value = volts[index] * (index == 0 ? VinScale : InputScale) + DiodeDrop;
     scaled[index] = value < (index == 0 ? 0.010f : 0.65f) ? 0.0f : value;
   }
+  vdc = scaled[0];
 
   printTestResult("ADS1115", true, "configuration and conversions verified");
   Serial.printf("  %u samples per channel\n", AverageSamples);
@@ -204,6 +206,8 @@ bool testRtc()
 
 SensorResults runSensorTests()
 {
-  // Braced initialization evaluates tests in order, even after a failure.
-  return {testAdc(), testTemperature(), testEeprom(), testRtc()};
+  // Keep the calibrated VIN/VDC reading for the Ethernet/PoE report.
+  float vdc = NAN;
+  const bool adc = testAdc(vdc);
+  return {adc, vdc, testTemperature(), testEeprom(), testRtc()};
 }

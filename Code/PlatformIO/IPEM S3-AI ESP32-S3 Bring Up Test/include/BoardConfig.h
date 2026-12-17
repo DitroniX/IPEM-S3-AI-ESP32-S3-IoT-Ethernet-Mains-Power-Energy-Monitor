@@ -5,7 +5,7 @@
 // Rev 1.2611.104 production fixture settings.
 // A disabled fixture check is reported as SKIP and excluded from the verdict.
 constexpr bool TestOneWire = true;
-constexpr bool TestMicroSd = false;
+constexpr bool TestMicroSd = true;
 // Enable the panel microSD test only when its slot and a fixture card are fitted.
 constexpr bool RequirePanelMicroSd = false;
 
@@ -18,7 +18,9 @@ constexpr uint16_t PGAGain = 0x5555;
 constexpr uint16_t VoltageGain1 = 20200;
 constexpr uint16_t VoltageGain2 = 20200;
 constexpr uint16_t VoltageGain3 = 20200;
-constexpr uint16_t CurrentGainCT1 = 33500;
+constexpr uint16_t CurrentGainCT1 = 16750;  // Bench starting value: 33500 / 2
+constexpr double CurrentScaleCT1 = 2.0;    // Convert the CT1 readout to primary amperes
+constexpr double CurrentNoiseFloorAmps = 0.7; // Readings below this magnitude are treated as noise
 constexpr uint16_t CurrentGainCT2 = 33500;
 constexpr uint16_t CurrentGainCT3 = 33500;
 constexpr uint16_t CurrentGainCTN = 33500;

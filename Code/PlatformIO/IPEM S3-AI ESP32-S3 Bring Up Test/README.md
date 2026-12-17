@@ -1,13 +1,5 @@
 # IPEM S3-AI Bring-Up Test
 
-**PlatformIO environment** · `esp32s3` (board `esp32-s3-devkitc-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32s3`, then add `-t upload` to upload.
-
-## Reference documents
-
-- [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)
-
-**Current sensing and calibration** · [CT Clamps](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps) · [Rogowski Coils](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils) · [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values) · [100–500 A CT firmware table](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values#high-current-ct-clamps-100500-a)
-
 Firmware v1.2612.01 is used to bring up and test assembled IPEM S3-AI rev 104 boards before packaging and shipping. It runs one test cycle per reset, reports PASS, FAIL or SKIP for each automated check, then runs the GPIO2 and dim-blue RGB LED heartbeat.
 
 ## Run the test
@@ -38,6 +30,7 @@ When a compatible 0.9-inch I²C OLED is connected and enabled, it shows the star
 - **microSD:** Use FAT-formatted cards. The onboard slot uses GPIO21. Connect IPEM J5 to panel J3 for the optional VG-GR35 slot on GPIO3. Set `TestMicroSd = false` to skip the onboard slot. The panel has no wired card-detect signal, so its slot is skipped by default without a mount attempt. Set `RequirePanelMicroSd = true` with the panel and a fixture card fitted. A mount failure then reports FAIL.
 - **Manual checks:** Confirm the OLED verdict and live voltage/current readings, LED heartbeat, USER and RESET buttons, and RS-485 reception. Use fixtures for PoE and other power inputs, RTC battery retention, USB, Wi-Fi/BLE, and expansion connectors. These checks are outside the automated verdict.
 
-See the [IPEM S3-AI project](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) and [board jumper configurations](https://ditronix.github.io/projects/ipem-s3-ai/Jumper-Configurations.html).
+See the [IPEM S3-AI project](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) and [board jumper configurations](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations).
 
 Dave Williams, DitroniX, 2019–2026. The meter implementation draws on Tisham Dhar’s ATM90E36 energy monitor work. This firmware is provided as is, without warranty.
+

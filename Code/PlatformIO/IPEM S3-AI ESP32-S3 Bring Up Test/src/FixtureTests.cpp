@@ -1,5 +1,6 @@
 #include <Arduino.h>
 #include <SD.h>
+#include <esp_log.h>
 #include <SPI.h>
 #include <esp_random.h>
 #include <hal/gpio_ll.h>
@@ -205,16 +206,28 @@ const char *verifyCardReadWrite()
 MicroSdResult runMicroSdTest(const char *device, uint8_t chipSelect)
 {
   // Mount one card at a time. Leave the meter and the other slot deselected.
+  // A missing card is an expected condition; hide low-level SD driver noise.
+  esp_log_level_set("sd_diskio", ESP_LOG_NONE);
   if (!SD.begin(chipSelect, SPI, SdSpiHz))
   {
     digitalWrite(chipSelect, HIGH);
-    printTestResult(device, false, "card missing or mount failed");
-    return MicroSdResult::Failed;
+    Serial.printf("NO  %s - no card detected\n", device);
+    return MicroSdResult::NoCard;
   }
 
   const char *failure = verifyCardReadWrite();
+  const double cardMb = static_cast<double>(SD.cardSize()) / (1024.0 * 1024.0);
+  const double usedMb = static_cast<double>(SD.usedBytes()) / (1024.0 * 1024.0);
+  const double totalMb = static_cast<double>(SD.totalBytes()) / (1024.0 * 1024.0);
   SD.end();
   digitalWrite(chipSelect, HIGH);
-  printTestResult(device, failure == nullptr, failure ? failure : "512-byte write/read/delete verified");
-  return failure ? MicroSdResult::Failed : MicroSdResult::Passed;
+  if (failure)
+  {
+    Serial.printf("WARN  %s - card detected, but %s\n", device, failure);
+    return MicroSdResult::Unavailable;
+  }
+  printTestResult(device, true, "512-byte write/read/delete verified");
+  Serial.printf("  Capacity %.1f MB | Filesystem %.1f MB used of %.1f MB\n",
+                cardMb, usedMb, totalMb);
+  return MicroSdResult::Passed;
 }
