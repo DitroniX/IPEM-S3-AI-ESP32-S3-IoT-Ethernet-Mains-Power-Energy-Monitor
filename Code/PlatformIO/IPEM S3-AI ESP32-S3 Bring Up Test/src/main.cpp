@@ -20,7 +20,7 @@
 
 namespace
 {
-constexpr char FirmwareVersion[] = "1.2612.01";
+constexpr char FirmwareVersion[] = "1.2612.03";
 ATM90E36A meter;
 BoardOled *testDisplay = nullptr;
 uint8_t detectedOledAddress = 0;
@@ -309,7 +309,9 @@ void setup()
   const SensorResults sensors = runSensorTests();
 
   printTestSection("W5500 Ethernet");
-  const bool ethernetPassed = runEthernetTest(sensors.vdc);
+  const bool ethernetPassed = TestEthernet && runEthernetTest(sensors.vdc);
+  if (!TestEthernet)
+    Serial.println("SKIP  W5500 Ethernet - disabled in BoardConfig.h");
 
   printTestSection("Fixture interfaces");
   const bool oneWirePassed = TestOneWire && runOneWireTest();
@@ -345,7 +347,8 @@ void setup()
       {"TMP102", sensors.temperature},
       {"24LC64 EEPROM", sensors.eeprom},
       {"DS3231SN RTC", sensors.rtc},
-      {"W5500 Ethernet", ethernetPassed, !ethernetPassed && ethernetNoPhysicalLink()},
+      {"W5500 Ethernet", ethernetPassed,
+       !TestEthernet || (!ethernetPassed && ethernetNoPhysicalLink())},
       {"OneWire DS18B20", oneWirePassed, !TestOneWire},
       {OnboardSdName, onboardSd == MicroSdResult::Passed,
        onboardSd == MicroSdResult::Skipped || onboardSd == MicroSdResult::NoCard ||
@@ -368,12 +371,6 @@ void setup()
     if (!result.skipped && !result.passed)
       printTestResult(result.name, false);
 
-  if (failed && passed)
-    printTestSection("Passed checks");
-  for (const auto &result : results)
-    if (!result.skipped && result.passed)
-      printTestResult(result.name, true);
-
   const char *supplyNote = "unavailable";
   if (!isnan(sensors.vdc))
   {
@@ -388,9 +385,8 @@ void setup()
   }
   Serial.printf("VDC %.2f V | Supply indication: %s\n", sensors.vdc, supplyNote);
 
-  Serial.printf("\n%s  Overall - %u/%u automated checks passed\n",
-                failed ? "FAIL" : "PASS", passed, passed + failed);
-  Serial.printf("TEST COMPLETED - %s\n", failed ? "FAILURES PRESENT" : "ALL CHECKS COMPLETE");
+  Serial.printf("\n%s  Overall - %u passed | %u skipped | %u failed\n",
+                failed ? "FAIL" : "PASS", passed, skipped, failed);
 
   if (skipped)
   {
@@ -399,6 +395,15 @@ void setup()
       if (result.skipped)
         Serial.printf("SKIP  %s\n", result.name);
   }
+
+  if (passed)
+    printTestSection("Passed checks");
+  for (const auto &result : results)
+    if (!result.skipped && result.passed)
+      printTestResult(result.name, true);
+
+  Serial.println("------------------------------------------------------------");
+  Serial.printf("TEST COMPLETED - %s\n", failed ? "FAILURES PRESENT" : "ALL CHECKS COMPLETE");
 
   oledVerdict = failed ? "FAIL" : "PASS";
   if (testDisplay)

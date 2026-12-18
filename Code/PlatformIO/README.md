@@ -35,7 +35,7 @@ Code/
 └── PlatformIO/
     ├── IPEM S3-AI ESP32-S3 Basic/
     ├── IPEM S3-AI ESP32-S3 Test/
-    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.02
+    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.03
 ```
 
 This folder contains example code for the IPEM S3-AI ESP32-S3 IoT Ethernet Mains Power Energy Monitor.

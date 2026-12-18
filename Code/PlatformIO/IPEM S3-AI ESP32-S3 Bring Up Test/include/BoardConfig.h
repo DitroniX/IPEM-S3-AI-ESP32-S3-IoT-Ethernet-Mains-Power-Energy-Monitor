@@ -2,22 +2,29 @@
 
 #include <stdint.h>
 
-// Rev 1.2611.104 production fixture settings.
+// ---------------- User-adjustable test and calibration options ----------------
 // A disabled fixture check is reported as SKIP and excluded from the verdict.
 constexpr bool TestOneWire = true;
 constexpr bool TestMicroSd = true;
+// Set false for a light bring-up run when Ethernet cabling or PoE is absent.
+constexpr bool TestEthernet = true;
 // Enable the panel microSD test only when its slot and a fixture card are fitted.
 constexpr bool RequirePanelMicroSd = false;
 
-// ATM90E36A configuration. Use 389 for 50 Hz or 4485 for 60 Hz.
-// Adjust gains for the installed voltage transformer and current clamps.
+// ATM90E36A configuration.
 #define ATM_SINGLE_PHASE true
 #define ATM_SPLIT_PHASE false
+// Typical ATM90E36A line-frequency register values shared by voltage/current:
+// 389 for 50 Hz, or 4485 for 60 Hz.
 constexpr uint16_t LineFreq = 389;
+
+// ATM90E36A voltage register values.
 constexpr uint16_t PGAGain = 0x5555;
 constexpr uint16_t VoltageGain1 = 20200;
 constexpr uint16_t VoltageGain2 = 20200;
 constexpr uint16_t VoltageGain3 = 20200;
+
+// ATM90E36A current register values and post-readout scaling.
 constexpr uint16_t CurrentGainCT1 = 16750;  // Bench starting value: 33500 / 2
 constexpr double CurrentScaleCT1 = 2.0;    // Convert the CT1 readout to primary amperes
 constexpr double CurrentNoiseFloorAmps = 0.7; // Readings below this magnitude are treated as noise
@@ -26,6 +33,8 @@ constexpr uint16_t CurrentGainCT3 = 33500;
 constexpr uint16_t CurrentGainCTN = 33500;
 constexpr unsigned long MeterSettleMs = 1000;
 
+// ---------------- Fixed rev 1.2611.104 board hardware ----------------
+// Do not change these pin and bus definitions unless the PCB revision changes.
 // Shared ATM/microSD SPI pins. Each device has its own chip select.
 constexpr uint8_t AtmSpiMiso = 5;
 constexpr uint8_t AtmSpiMosi = 6;

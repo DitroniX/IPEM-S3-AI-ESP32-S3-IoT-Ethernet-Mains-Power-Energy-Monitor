@@ -1,17 +1,6 @@
 # IPEM S3-AI Bring-Up Test
 
-Firmware v1.2612.02 is used to bring up and test assembled IPEM S3-AI rev 104 boards before packaging and shipping. It runs one test cycle per reset, reports PASS, FAIL or SKIP for each automated check, then runs the GPIO2 and dim-blue RGB LED heartbeat.
-
-## Firmware tree
-
-```text
-Code/
-├── Arduino/      23 standalone peripheral and interface sketches
-└── PlatformIO/
-    ├── IPEM S3-AI ESP32-S3 Basic/
-    ├── IPEM S3-AI ESP32-S3 Test/
-    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.02
-```
+Firmware v1.2612.03 is used to bring up and test assembled IPEM S3-AI rev 104 boards before packaging and shipping. It runs one test cycle per reset, reports PASS, FAIL or SKIP for each automated check, then runs the GPIO2 and dim-blue RGB LED heartbeat.
 
 ## Run the test
 
@@ -20,6 +9,33 @@ Code/
 3. Upload, open the serial monitor at **115200 baud**, and reset the board to capture the full report.
 
 When a compatible 0.9-inch I²C OLED is connected and enabled, it shows the startup message, then the overall PASS/FAIL and real-time RMS voltage and current for phases L1, L2 and L3. The readings refresh once per second while the board-test result stays visible.
+
+## User board configuration
+
+Edit the **user-adjustable** section at the top of `include/BoardConfig.h` before building:
+
+- `TestOneWire` — enable or skip the DS18B20/OneWire fixture test.
+- `TestMicroSd` — enable or skip the onboard microSD test.
+- `TestEthernet` — enable the W5500 physical-link, DHCP and gateway-ping test, or set `false` for a light run without Ethernet cabling or PoE.
+- `RequirePanelMicroSd` — require the optional display-panel microSD fixture; leave `false` when it is not fitted.
+### ATM90E36A line-frequency register
+
+`LineFreq` is shared by the voltage and current channels. Typical values are **389 for 50 Hz** and **4485 for 60 Hz**.
+
+### ATM90E36A voltage registers
+
+- `PGAGain` — voltage-channel programmable-gain setting.
+- `VoltageGain1`, `VoltageGain2`, `VoltageGain3` — separate voltage calibration registers for V1, V2 and V3.
+
+### ATM90E36A current registers
+
+- `CurrentGainCT1`, `CurrentGainCT2`, `CurrentGainCT3`, `CurrentGainCTN` — separate calibration registers for CT1, CT2, CT3 and CTN.
+- `CurrentScaleCT1` — CT1 primary-current scaling applied after the ATM reading.
+- `CurrentNoiseFloorAmps` — current noise floor; readings below this magnitude are reported as zero.
+
+For calibration examples and sensor-specific guidance, see the [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values), [AC current and power CT clamp notes](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps), and [Rogowski coil notes](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils).
+
+The remaining `BoardConfig.h` section contains fixed rev 1.2611.104 PCB pins, buses and timing values. Do not change those definitions unless the hardware revision changes.
 
 ## What the firmware checks
 
