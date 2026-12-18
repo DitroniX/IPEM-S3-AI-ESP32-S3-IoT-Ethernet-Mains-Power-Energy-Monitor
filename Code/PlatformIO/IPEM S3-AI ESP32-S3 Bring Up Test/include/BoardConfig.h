@@ -19,12 +19,18 @@ constexpr bool RequirePanelMicroSd = false;
 constexpr uint16_t LineFreq = 389;
 
 // ATM90E36A voltage register values.
+// FliX reference starting points: about 20200 for 240 V, or 9700 for 120 V.
+// As a guide, changing the gain by about 100 counts changes the reading by ~1 V.
 constexpr uint16_t PGAGain = 0x5555;
 constexpr uint16_t VoltageGain1 = 20200;
 constexpr uint16_t VoltageGain2 = 20200;
 constexpr uint16_t VoltageGain3 = 20200;
 
 // ATM90E36A current register values and post-readout scaling.
+// FliX reference for an SCT-013-000 100 A / 50 mA CT is about 33500.
+// As a guide, changing the gain by about 500 counts changes the reading by ~0.01 A.
+// The ATM voltage register is represented with a /100 scale and current with /1000;
+// CurrentScaleCT1 then converts the CT1 reading to primary current.
 constexpr uint16_t CurrentGainCT1 = 16750;  // Bench starting value: 33500 / 2
 constexpr double CurrentScaleCT1 = 2.0;    // Convert the CT1 readout to primary amperes
 constexpr double CurrentNoiseFloorAmps = 0.7; // Readings below this magnitude are treated as noise
@@ -63,6 +69,8 @@ constexpr uint8_t AdcAddress = 0x49;
 constexpr uint8_t TemperatureAddress = 0x4A;
 constexpr uint8_t EepromAddress = 0x50;
 constexpr uint8_t RtcAddress = 0x68;
+// The FliX reference used 25 samples at 20 ms; this bring-up test uses 50
+// samples at 10 ms for a similar one-half-second measurement window.
 constexpr unsigned AverageSamples = 50;
 constexpr unsigned long SampleDelayMs = 10;
 constexpr float VinScale = 9.0588235f;
