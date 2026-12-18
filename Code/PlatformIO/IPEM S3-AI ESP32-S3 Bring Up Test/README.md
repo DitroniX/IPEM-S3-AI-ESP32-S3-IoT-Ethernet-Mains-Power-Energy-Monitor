@@ -39,7 +39,9 @@ The remaining `BoardConfig.h` section contains fixed rev 1.2611.104 PCB pins, bu
 
 ### Calibration reference notes
 
-The related FliX/IPEM Plus firmware contains useful historical calibration guidance. These are starting-point examples only; verify final values against a known reference meter and the fitted sensors:
+The supplied board is ready to use with the factory baseline: the voltage channel was calibrated using a 12 V AC isolated input (approximately 18 V RMS at the 240 V measurement-input setting), and the current channel is set for an SCT-013-000 100 A / 50 mA CT clamp. Most users should not need to change the calibration values unless the transformer, input arrangement or CT sensor is changed.
+
+These are starting-point examples only; verify final values against a known reference meter if the hardware or sensors are changed:
 
 - `LineFreq`: `389` for 50 Hz or `4485` for 60 Hz.
 - ATM90E36A voltage gain: approximately `20200` for a 240 V setup or `9700` for a 120 V setup. Roughly 100 gain counts changes the measured voltage by about 1 V.
