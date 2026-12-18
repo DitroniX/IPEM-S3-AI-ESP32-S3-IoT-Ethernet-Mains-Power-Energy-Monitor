@@ -49,7 +49,7 @@ These are starting-point examples only; verify final values against a known refe
 - ATM90E36A voltage registers use a `/100` scale and current registers use a `/1000` scale. Power is measured independently for each CT channel; it must not be inferred by adding currents together.
 - The reference firmware averages 25 samples with a 20 ms interval to reduce jitter. The bring-up test may use different sampling because it is designed to complete quickly.
 
-These notes document the calibration method and do not replace the board-specific values in `include/BoardConfig.h`.
+`include/BoardConfig.h` is split into two sections: user-adjustable test and calibration settings at the top, followed by fixed board-hardware definitions. Normal setup changes should be made only in the user section; the board section documents the PCB wiring and should remain unchanged unless the hardware revision changes.
 
 ## What the firmware checks
 
