@@ -37,6 +37,18 @@ For calibration examples and sensor-specific guidance, see the [ATM90E36A firmwa
 
 The remaining `BoardConfig.h` section contains fixed rev 1.2611.104 PCB pins, buses and timing values. Do not change those definitions unless the hardware revision changes.
 
+### Calibration reference notes
+
+The related FliX/IPEM Plus firmware contains useful historical calibration guidance. These are starting-point examples only; verify final values against a known reference meter and the fitted sensors:
+
+- `LineFreq`: `389` for 50 Hz or `4485` for 60 Hz.
+- ATM90E36A voltage gain: approximately `20200` for a 240 V setup or `9700` for a 120 V setup. Roughly 100 gain counts changes the measured voltage by about 1 V.
+- SCT-013-000 100 A / 50 mA CT current gain: approximately `33500` as a starting value. Roughly 500 gain counts changes the measured current by about 0.01 A.
+- ATM90E36A voltage registers use a `/100` scale and current registers use a `/1000` scale. Power is measured independently for each CT channel; it must not be inferred by adding currents together.
+- The reference firmware averages 25 samples with a 20 ms interval to reduce jitter. The bring-up test may use different sampling because it is designed to complete quickly.
+
+These notes document the calibration method and do not replace the board-specific values in `include/BoardConfig.h`.
+
 ## What the firmware checks
 
 - **ATM90E36A.** SPI configuration reads back correctly and the reported checksum flags are clear. The report shows the configured wiring mode, S0/S1 and E0/E1, RMS voltage V1–V3 and its average, RMS current CT1–CT3 and CTN, CT1–CT3 total, frequency, and die temperature.
