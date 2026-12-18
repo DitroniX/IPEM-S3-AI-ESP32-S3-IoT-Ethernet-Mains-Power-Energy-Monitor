@@ -19,6 +19,8 @@ constexpr bool RequirePanelMicroSd = false;
 constexpr uint16_t LineFreq = 389;
 
 // ATM90E36A voltage register values.
+// Factory baseline: calibrated with 12 V AC applied to the isolated input,
+// producing approximately 18 V RMS at the 240 V measurement-input setting.
 // Reference starting points: about 20200 for 240 V, or 9700 for 120 V.
 // As a guide, changing the gain by about 100 counts changes the reading by ~1 V.
 constexpr uint16_t PGAGain = 0x5555;
@@ -27,7 +29,7 @@ constexpr uint16_t VoltageGain2 = 20200;
 constexpr uint16_t VoltageGain3 = 20200;
 
 // ATM90E36A current register values and post-readout scaling.
-// Reference for an SCT-013-000 100 A / 50 mA CT is about 33500.
+// Factory baseline: calibrated for an SCT-013-000 100 A / 50 mA CT clamp.
 // As a guide, changing the gain by about 500 counts changes the reading by ~0.01 A.
 // The ATM voltage register is represented with a /100 scale and current with /1000;
 // CurrentScaleCT1 then converts the CT1 reading to primary current.
