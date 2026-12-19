@@ -12,7 +12,9 @@ constexpr bool TestEthernet = false;
 constexpr bool RequirePanelMicroSd = false;
 // ANSI colours are supported by the VS Code integrated terminal. Disable this
 // if a serial monitor displays the escape sequences instead of rendering them.
-constexpr bool EnableSerialColours = true;
+// PlatformIO's serial monitor displays ANSI escape codes literally, so keep
+// this disabled for the normal monitor. Enable it for a colour-capable terminal.
+constexpr bool EnableSerialColours = false;
 
 // ATM90E36A configuration.
 #define ATM_SINGLE_PHASE true
