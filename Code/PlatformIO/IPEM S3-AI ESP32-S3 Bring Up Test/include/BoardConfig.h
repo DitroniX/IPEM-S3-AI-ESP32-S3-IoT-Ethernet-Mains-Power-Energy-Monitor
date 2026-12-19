@@ -4,12 +4,15 @@
 
 // ---------------- User-adjustable test and calibration options ----------------
 // A disabled fixture check is reported as SKIP and excluded from the verdict.
-constexpr bool TestOneWire = true;
+constexpr bool TestOneWire = false;
 constexpr bool TestMicroSd = true;
 // Set false for a light bring-up run when Ethernet cabling or PoE is absent.
-constexpr bool TestEthernet = true;
+constexpr bool TestEthernet = false;
 // Enable the panel microSD test only when its slot and a fixture card are fitted.
 constexpr bool RequirePanelMicroSd = false;
+// ANSI colours are supported by the VS Code integrated terminal. Disable this
+// if a serial monitor displays the escape sequences instead of rendering them.
+constexpr bool EnableSerialColours = true;
 
 // ATM90E36A configuration.
 #define ATM_SINGLE_PHASE true

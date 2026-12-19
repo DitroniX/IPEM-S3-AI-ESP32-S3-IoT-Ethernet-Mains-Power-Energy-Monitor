@@ -385,8 +385,13 @@ void setup()
   }
   Serial.printf("VDC %.2f V | Supply indication: %s\n", sensors.vdc, supplyNote);
 
-  Serial.printf("\n%s  Overall - %u passed | %u skipped | %u failed\n",
+  if (EnableSerialColours) Serial.print(failed ? "\033[31m" : "\033[32m");
+  Serial.printf("\n%s  Overall - %u passed | %u skipped | %u failed",
                 failed ? "FAIL" : "PASS", passed, skipped, failed);
+  if (EnableSerialColours) Serial.print("\033[0m");
+  Serial.println();
+  if (failed)
+    Serial.println("       Please try pressing RESET/restart and run the test again.");
 
   if (skipped)
   {
