@@ -18,6 +18,7 @@ Edit the **user-adjustable** section at the top of `include/BoardConfig.h` befor
 - `TestMicroSd` — enable or skip the onboard microSD test.
 - `TestEthernet` — enable the W5500 physical-link, DHCP and gateway-ping test, or set `false` for a light run without Ethernet cabling or PoE.
 - `RequirePanelMicroSd` — require the optional display-panel microSD fixture; leave `false` when it is not fitted.
+- `EnableSerialColours` — optional ANSI colouring for PASS/FAIL labels. Leave `false` in the PlatformIO serial monitor because it displays ANSI escape codes literally; enable only in a colour-capable terminal.
 ### ATM90E36A line-frequency register
 
 `LineFreq` is shared by the voltage and current channels. Typical values are **389 for 50 Hz** and **4485 for 60 Hz**.
