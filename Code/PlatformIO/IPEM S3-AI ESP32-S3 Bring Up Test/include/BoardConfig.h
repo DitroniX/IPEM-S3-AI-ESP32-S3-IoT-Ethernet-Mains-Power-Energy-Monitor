@@ -10,10 +10,10 @@ constexpr bool TestMicroSd = true;
 constexpr bool TestEthernet = false;
 // Enable the panel microSD test only when its slot and a fixture card are fitted.
 constexpr bool RequirePanelMicroSd = false;
-// ANSI colours are supported by the VS Code integrated terminal. Disable this
-// if a serial monitor displays the escape sequences instead of rendering them.
-// PlatformIO's serial monitor displays ANSI escape codes literally, so keep
-// this disabled for the normal monitor. Enable it for a colour-capable terminal.
+// The VS Code integrated terminal supports ANSI colours, but PlatformIO's
+// serial-monitor renderer displays the escape codes literally. Keep this
+// disabled for the normal serial monitor; enable it only for a colour-capable
+// terminal.
 constexpr bool EnableSerialColours = false;
 
 // ATM90E36A configuration.
