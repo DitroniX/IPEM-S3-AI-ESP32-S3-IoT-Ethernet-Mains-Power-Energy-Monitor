@@ -2,6 +2,17 @@
 
 Firmware v1.2612.04 is used to bring up and test assembled IPEM S3-AI rev 104 boards before packaging and shipping. It runs one test cycle per reset, reports PASS, FAIL or SKIP for each automated check, then runs the GPIO2 and dim-blue RGB LED heartbeat.
 
+## Project files
+
+Use these links when browsing the project online:
+
+- [Revision history](REVISIONS.md) — latest firmware changes first.
+- [Captured serial output](Output.md) — example bring-up report.
+- [PlatformIO configuration](platformio.ini) — board, libraries, upload and monitor settings.
+- [`BoardConfig.h`](include/BoardConfig.h) — user test/calibration settings and fixed board definitions.
+- [`src/`](src/) — firmware source code.
+- [`tools/`](tools/) — reusable build and flash helpers.
+
 ## Run the test
 
 1. Open this folder in PlatformIO and select `esp32s3`.

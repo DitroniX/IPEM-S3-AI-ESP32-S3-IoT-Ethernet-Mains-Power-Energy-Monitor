@@ -55,6 +55,8 @@ This folder contains example code for the IPEM S3-AI ESP32-S3 IoT Ethernet Mains
 
 Open the individual project folder in PlatformIO. Its `platformio.ini` selects the board and declares the library dependencies. The bring-up project README lists the fixture setup and pass criteria.
 
+The [Bring Up Test project](IPEM%20S3-AI%20ESP32-S3%20Bring%20Up%20Test/) also provides direct links to its revision history, captured output, board configuration, source and flash tools.
+
 - For ESP32-S3, use the ESP32-S3 Dev Module board profile or the equivalent for your setup.
 - Set the upload speed to 921600 baud if your connection supports it.
 - USB 5 V can power the board during flashing.
