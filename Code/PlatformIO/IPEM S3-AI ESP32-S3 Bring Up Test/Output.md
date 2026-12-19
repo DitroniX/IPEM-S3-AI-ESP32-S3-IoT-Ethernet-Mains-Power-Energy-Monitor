@@ -1,6 +1,6 @@
 ------------------------------------------------------------
 IPEM S3-AI bring-up
-Firmware v1.2612.03
+Firmware v1.2612.04
 OLED detected at 0x3C
 OLED display-on command acknowledged
 

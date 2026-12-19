@@ -12,7 +12,7 @@ Code/
 └── PlatformIO/
     ├── IPEM S3-AI ESP32-S3 Basic/
     ├── IPEM S3-AI ESP32-S3 Test/       this project
-    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.03
+    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.04
 ```
 
 ## Reference documents

@@ -58,7 +58,7 @@ Code/
         └── platformio.ini              Build, upload and monitor settings
 ```
 
-The current production bring-up firmware is **v1.2612.03**. It checks the ATM90E36A, I²C devices, OneWire, microSD, Ethernet, supply voltage and board fixture connections.
+The current production bring-up firmware is **v1.2612.04**. It checks the ATM90E36A, I²C devices, OneWire, microSD, Ethernet, supply voltage and board fixture connections.
 
 - [Arduino](Arduino/) contains standalone Arduino IDE sketches for checking individual interfaces and devices, including Ethernet, I²C, the OLED, microSD, RS-485, and GPIO. Open the sketch folder for the device you want to test and select **ESP32S3 Dev Module** or the equivalent for your setup.
 - [PlatformIO](PlatformIO/) contains three complete projects for the IPEM S3-AI. Basic is the development starting point, Test exercises the main GPIOs and energy meter, and Bring-Up Test runs the production checks before packaging and shipping. Open each project at its own `platformio.ini`.

@@ -68,7 +68,7 @@ Code/
 └── PlatformIO/
     ├── IPEM S3-AI ESP32-S3 Basic/
     ├── IPEM S3-AI ESP32-S3 Test/
-    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.03
+    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.04
 ```
 
 ** IPEM S3-AI ESP32-S3 IoT Ethernet Mains Power Energy Monitor **
