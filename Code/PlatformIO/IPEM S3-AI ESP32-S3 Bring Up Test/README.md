@@ -4,6 +4,31 @@ Firmware v1.2612.04 is used to bring up and test assembled IPEM S3-AI rev 104 bo
 
 ## Project files
 
+<!-- ditronix-project-tree -->
+```text
+IPEM S3-AI ESP32-S3 Bring Up Test/
+├── include/
+│   ├── ATM90E36A.h
+│   ├── BoardConfig.h
+│   ├── EthernetTest.h
+│   ├── FixtureTests.h
+│   ├── Hardware.h
+│   ├── SensorTests.h
+│   └── TestOutput.h
+├── src/
+│   ├── ATM90E36A.cpp
+│   ├── EthernetTest.cpp
+│   ├── FixtureTests.cpp
+│   ├── main.cpp
+│   └── SensorTests.cpp
+├── tools/
+│   └── flash_existing.ps1
+├── Output.md
+├── platformio.ini
+├── README.md
+└── REVISIONS.md
+```
+<!-- /ditronix-project-tree -->
 Use these links when browsing the project online:
 
 - [Revision history](REVISIONS.md) — latest firmware changes first.
