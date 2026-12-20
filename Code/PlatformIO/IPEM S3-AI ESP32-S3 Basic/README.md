@@ -4,9 +4,17 @@ This minimal Arduino-framework example checks serial output and the GPIO2 LED on
 
 ## Project files
 
+<!-- ditronix-project-tree -->
+```text
+IPEM S3-AI ESP32-S3 Basic/
+├── src/
+│   └── main.cpp
+├── platformio.ini
+└── README.md
+```
+<!-- /ditronix-project-tree -->
 - [platformio.ini](platformio.ini) selects the esp32s3 environment, esp32-s3-devkitc-1 board and Arduino framework.
 - [src/main.cpp](src/main.cpp) contains the startup message and LED loop.
-- include, lib and test contain PlatformIO placeholder documentation.
 
 ## Getting started
 
@@ -16,3 +24,11 @@ This minimal Arduino-framework example checks serial output and the GPIO2 LED on
 4. Open the serial monitor at 115200 baud and reset the board to see the startup message.
 
 USB power is sufficient for this example. For the production fixture and peripheral tests, use the separate [Bring-Up Test project](../IPEM%20S3-AI%20ESP32-S3%20Bring%20Up%20Test/).
+
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+- [CT clamps](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
+- [ATM90E36A register reference](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-Registers)
