@@ -22,16 +22,6 @@ IPEM S3-AI ESP32-S3 Test/
 ```
 <!-- /ditronix-project-tree -->
 
-## Firmware tree
-
-```text
-Code/
-├── Arduino/      23 standalone peripheral and interface sketches
-└── PlatformIO/
-    ├── IPEM S3-AI ESP32-S3 Basic/
-    ├── IPEM S3-AI ESP32-S3 Test/       this project
-    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.04
-```
 
 ## Reference documents
 
