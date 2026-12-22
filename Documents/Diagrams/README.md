@@ -2,7 +2,7 @@
 
 The editable SVG, PNG preview, and single-page A3 landscape PDF are exports of the same reviewed diagram. PDFs reserve 8 mm print margins.
 
-- **IPEM S3-AI, 1.2611.104**: [SVG](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.svg) · [PNG](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.png) · [Printable PDF](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.pdf)
+- **IPEM S3-AI, 1.2611.104**: [SVG](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.svg?v=4e9ed07573e618e2) · [PNG](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.png?v=77f771c5376f31f9) · [Printable PDF](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.pdf?v=8b401b0e3c1e4e2d)
 
 [Diagram Wiki page](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) · [Schematic diagrams](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Schematic-Diagrams)
 
@@ -20,12 +20,12 @@ When updating, check both directions: every schematic device must be accounted f
 - [EPEM S3 AI Pin Matrix - Pin Order.png](EPEM%20S3%20AI%20Pin%20Matrix%20-%20Pin%20Order.png)
 - [IPEM S3-AI AC Input.pdf](IPEM%20S3-AI%20AC%20Input.pdf)
 - [IPEM S3-AI AC Input.png](IPEM%20S3-AI%20AC%20Input.png)
-- [ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.pdf](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.pdf)
-- [ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.png](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.png)
-- [ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.svg](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.svg)
-- [IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.pdf](IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.pdf)
-- [IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.png](IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.png)
-- [IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.svg](IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.svg)
+- [ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.pdf](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.pdf?v=8b401b0e3c1e4e2d)
+- [ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.png](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.png?v=77f771c5376f31f9)
+- [ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.svg](ipem-s3-ai-Board-Devices-and-Interfaces-1.2611.104-r2.svg?v=4e9ed07573e618e2)
+- [IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.pdf](IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.pdf?v=8b401b0e3c1e4e2d)
+- [IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.png](IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.png?v=77f771c5376f31f9)
+- [IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.svg](IPEM-S3-AI-Board-Devices-and-Interfaces-1.2611.104.svg?v=4e9ed07573e618e2)
 - [IPEM-S3AI-12-Way-Expansion-Header-Pinout.png](IPEM-S3AI-12-Way-Expansion-Header-Pinout.png)
 - [IPEM-S3AI-6-Way-SPI-Expansion-Header-Pinout.png](IPEM-S3AI-6-Way-SPI-Expansion-Header-Pinout.png)
 - [IPEM-S3AI-AC-Voltage-Inputs.png](IPEM-S3AI-AC-Voltage-Inputs.png)

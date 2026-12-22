@@ -68,7 +68,6 @@
 </g>
 <polyline points="265,445 1880,445" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"   />
 <polyline points="265,400 265,445" fill="none" stroke="#087F80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"   />
-<circle cx="265" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
 <polyline points="655,400 655,445" fill="none" stroke="#087F80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"   />
 <circle cx="655" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
 <polyline points="1045,400 1045,445" fill="none" stroke="#087F80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"   />
@@ -76,8 +75,7 @@
 <polyline points="1435,400 1435,445" fill="none" stroke="#087F80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"   />
 <circle cx="1435" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
 <polyline points="1880,400 1880,445" fill="none" stroke="#087F80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"   />
-<circle cx="1880" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
-<polyline points="1100,445 1100,580" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-arrow)" marker-start="url(#i2c-start)" />
+<polyline points="1100,445 1100,580" fill="none" stroke="#087F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-arrow)"  />
 <circle cx="1100" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
 <rect x="1130" y="496" width="280" height="33" rx="6" fill="#FFFFFF" stroke="none" />
 <text x="1270" y="518" font-size="17" font-weight="600" fill="#087F80" text-anchor="middle" >I²C · SDA GPIO8 / SCL GPIO9</text>
@@ -205,9 +203,8 @@
 </g>
 <polyline points="820,750 820,1260 255,1260" fill="none" stroke="#2864C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"   />
 <circle cx="820" cy="750" r="5.5" fill="#2864C4" stroke="white" stroke-width="1.5"/>
-<polyline points="255,1260 255,1205" fill="none" stroke="#2864C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#spi-arrow)" marker-start="url(#spi-start)" />
-<polyline points="610,1260 610,1205" fill="none" stroke="#2864C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#spi-arrow)" marker-start="url(#spi-start)" />
-<circle cx="255" cy="1260" r="5.5" fill="#2864C4" stroke="white" stroke-width="1.5"/>
+<polyline points="255,1260 255,1205" fill="none" stroke="#2864C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#spi-arrow)"  />
+<polyline points="610,1260 610,1205" fill="none" stroke="#2864C4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#spi-arrow)"  />
 <circle cx="610" cy="1260" r="5.5" fill="#2864C4" stroke="white" stroke-width="1.5"/>
 <text x="450" y="1294" font-size="19" font-weight="500" fill="#2864C4" text-anchor="middle" >Shared MOSI / MISO / SCLK · separate chip-selects</text>
 <g data-component="OPTO / PWM output" data-box="880,1060,440,170">
@@ -232,7 +229,7 @@
 <text x="1412" y="1165" font-size="21" font-weight="400" fill="#596579" text-anchor="start" >User LED · GPIO2</text>
 </a>
 </g>
-<polyline points="1240,890 1240,970 1530,970 1530,1060" fill="none" stroke="#B34568" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-arrow)"  />
+<polyline points="1240,890 1240,1008 1530,1008 1530,1060" fill="none" stroke="#B34568" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-arrow)"  />
 <rect x="1422.5" y="1018" width="215" height="33" rx="6" fill="#FFFFFF" stroke="none" />
 <text x="1530" y="1040" font-size="17" font-weight="600" fill="#B34568" text-anchor="middle" >GPIO48 / GPIO2</text>
 <g data-component="USB programming" data-box="1770,1060,370,140">
@@ -244,10 +241,10 @@
 <text x="1792" y="1165" font-size="21" font-weight="400" fill="#596579" text-anchor="start" >UMH3N boot / reset control</text>
 </a>
 </g>
-<polyline points="1320,850 1360,850 1360,1015 1955,1015 1955,1060" fill="none" stroke="#8651B5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#uart-arrow)" marker-start="url(#uart-start)" />
-<path d="M1360 957v26" stroke="#F4F6FB" stroke-width="11" fill="none"/><path d="M1360 957v26" stroke="#8651B5" stroke-width="3" fill="none"/>
-<rect x="1650" y="1000" width="300" height="33" rx="6" fill="#FFFFFF" stroke="none" />
-<text x="1800" y="1022" font-size="17" font-weight="600" fill="#8651B5" text-anchor="middle" >UART0 · GPIO43 / GPIO44</text>
+<polyline points="1320,850 1355,850 1355,1275 2175,1275 2175,1130 2140,1130" fill="none" stroke="#8651B5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#uart-arrow)" marker-start="url(#uart-start)" />
+<path d="M1355 995v26" stroke="#F4F6FB" stroke-width="11" fill="none"/><path d="M1355 995v26" stroke="#8651B5" stroke-width="3" fill="none"/>
+<rect x="1630" y="1228" width="300" height="33" rx="6" fill="#FFFFFF" stroke="none" />
+<text x="1780" y="1250" font-size="17" font-weight="600" fill="#8651B5" text-anchor="middle" >UART0 · GPIO43 / GPIO44</text>
 <rect x="60" y="1320" width="2080" height="185" rx="18" fill="#FFFBF1" stroke="#D8DFEB" />
 <rect x="82" y="1337" width="34" height="34" rx="9" fill="#E9E4F5" stroke="none" />
 <text x="99" y="1361" font-size="18" font-weight="700" fill="#241B41" text-anchor="middle" >06</text>
