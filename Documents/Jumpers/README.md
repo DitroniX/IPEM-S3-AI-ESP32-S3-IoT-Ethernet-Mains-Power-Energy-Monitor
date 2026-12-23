@@ -4,23 +4,20 @@
 
 [Project README](../../README.md) | [Wiki documentation](https://docs.ditronix.net/projects/ipem-s3-ai/)
 
-- [IPEM-S3AI-ADC-Input-Selection.png](IPEM-S3AI-ADC-Input-Selection.png)
-- [IPEM-S3AI-ATM90E36A-DMA-Mode.png](IPEM-S3AI-ATM90E36A-DMA-Mode.png)
-- [IPEM-S3AI-CT-and-Rogowski-Selection.png](IPEM-S3AI-CT-and-Rogowski-Selection.png)
-- [IPEM-S3AI-DC-and-AC-Board-Power.png](IPEM-S3AI-DC-and-AC-Board-Power.png)
-- [IPEM-S3AI-DMX-Lighting-Control.png](IPEM-S3AI-DMX-Lighting-Control.png)
-- [IPEM-S3AI-Expansion-Header-Locations.png](IPEM-S3AI-Expansion-Header-Locations.png)
-- [IPEM-S3AI-Jumper-Groups-Overview.png](IPEM-S3AI-Jumper-Groups-Overview.png)
-- [IPEM-S3AI-OneWire-Baseline.png](IPEM-S3AI-OneWire-Baseline.png)
-- [IPEM-S3AI-OneWire-Jumper-Baseline.jpg](IPEM-S3AI-OneWire-Jumper-Baseline.jpg)
-- [IPEM-S3AI-OneWire-Jumper-Overview.png](IPEM-S3AI-OneWire-Jumper-Overview.png)
-- [IPEM-S3AI-OneWire-Jumpers-Closeup.jpg](IPEM-S3AI-OneWire-Jumpers-Closeup.jpg)
-- [IPEM-S3AI-OPTO-and-PWM-Options.png](IPEM-S3AI-OPTO-and-PWM-Options.png)
-- [IPEM-S3AI-PoE-Preload-Jumper-Location.png](IPEM-S3AI-PoE-Preload-Jumper-Location.png)
-- [IPEM-S3AI-Power-Mode-Troubleshooting.png](IPEM-S3AI-Power-Mode-Troubleshooting.png)
-- [IPEM-S3AI-RS485-End-of-Line.png](IPEM-S3AI-RS485-End-of-Line.png)
-- [IPEM-S3AI-Single-Phase-Baseline.png](IPEM-S3AI-Single-Phase-Baseline.png)
-- [IPEM-S3AI-Split-Phase-Baseline.png](IPEM-S3AI-Split-Phase-Baseline.png)
-- [IPEM-S3AI-Three-Phase-Baseline.png](IPEM-S3AI-Three-Phase-Baseline.png)
-- [IPEM-S3AI-Three-Phase-Plus-Neutral.png](IPEM-S3AI-Three-Phase-Plus-Neutral.png)
+Illustrated setup instructions belong here because they document jumper configuration, even when their file format is PNG or JPG. Select a thumbnail or filename to view the full image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="IPEM-S3AI-ADC-Input-Selection.png" alt="IPEM-S3AI-ADC-Input-Selection" width="180">](IPEM-S3AI-ADC-Input-Selection.png)<br>[IPEM-S3AI-ADC-Input-Selection.png](IPEM-S3AI-ADC-Input-Selection.png) | [<img src="IPEM-S3AI-ATM90E36A-DMA-Mode.png" alt="IPEM-S3AI-ATM90E36A-DMA-Mode" width="180">](IPEM-S3AI-ATM90E36A-DMA-Mode.png)<br>[IPEM-S3AI-ATM90E36A-DMA-Mode.png](IPEM-S3AI-ATM90E36A-DMA-Mode.png) | [<img src="IPEM-S3AI-CT-and-Rogowski-Selection.png" alt="IPEM-S3AI-CT-and-Rogowski-Selection" width="180">](IPEM-S3AI-CT-and-Rogowski-Selection.png)<br>[IPEM-S3AI-CT-and-Rogowski-Selection.png](IPEM-S3AI-CT-and-Rogowski-Selection.png) |
+| [<img src="IPEM-S3AI-DC-and-AC-Board-Power.png" alt="IPEM-S3AI-DC-and-AC-Board-Power" width="180">](IPEM-S3AI-DC-and-AC-Board-Power.png)<br>[IPEM-S3AI-DC-and-AC-Board-Power.png](IPEM-S3AI-DC-and-AC-Board-Power.png) | [<img src="IPEM-S3AI-DMX-Lighting-Control.png" alt="IPEM-S3AI-DMX-Lighting-Control" width="180">](IPEM-S3AI-DMX-Lighting-Control.png)<br>[IPEM-S3AI-DMX-Lighting-Control.png](IPEM-S3AI-DMX-Lighting-Control.png) | [<img src="IPEM-S3AI-Expansion-Header-Locations.png" alt="IPEM-S3AI-Expansion-Header-Locations" width="180">](IPEM-S3AI-Expansion-Header-Locations.png)<br>[IPEM-S3AI-Expansion-Header-Locations.png](IPEM-S3AI-Expansion-Header-Locations.png) |
+| [<img src="IPEM-S3AI-Jumper-Groups-Overview.png" alt="IPEM-S3AI-Jumper-Groups-Overview" width="180">](IPEM-S3AI-Jumper-Groups-Overview.png)<br>[IPEM-S3AI-Jumper-Groups-Overview.png](IPEM-S3AI-Jumper-Groups-Overview.png) | [<img src="IPEM-S3AI-OneWire-Baseline.png" alt="IPEM-S3AI-OneWire-Baseline" width="180">](IPEM-S3AI-OneWire-Baseline.png)<br>[IPEM-S3AI-OneWire-Baseline.png](IPEM-S3AI-OneWire-Baseline.png) | [<img src="IPEM-S3AI-OneWire-Jumper-Baseline.jpg" alt="IPEM-S3AI-OneWire-Jumper-Baseline" width="180">](IPEM-S3AI-OneWire-Jumper-Baseline.jpg)<br>[IPEM-S3AI-OneWire-Jumper-Baseline.jpg](IPEM-S3AI-OneWire-Jumper-Baseline.jpg) |
+| [<img src="IPEM-S3AI-OneWire-Jumper-Overview.png" alt="IPEM-S3AI-OneWire-Jumper-Overview" width="180">](IPEM-S3AI-OneWire-Jumper-Overview.png)<br>[IPEM-S3AI-OneWire-Jumper-Overview.png](IPEM-S3AI-OneWire-Jumper-Overview.png) | [<img src="IPEM-S3AI-OneWire-Jumpers-Closeup.jpg" alt="IPEM-S3AI-OneWire-Jumpers-Closeup" width="180">](IPEM-S3AI-OneWire-Jumpers-Closeup.jpg)<br>[IPEM-S3AI-OneWire-Jumpers-Closeup.jpg](IPEM-S3AI-OneWire-Jumpers-Closeup.jpg) | [<img src="IPEM-S3AI-OPTO-and-PWM-Options.png" alt="IPEM-S3AI-OPTO-and-PWM-Options" width="180">](IPEM-S3AI-OPTO-and-PWM-Options.png)<br>[IPEM-S3AI-OPTO-and-PWM-Options.png](IPEM-S3AI-OPTO-and-PWM-Options.png) |
+| [<img src="IPEM-S3AI-PoE-Preload-Jumper-Location.png" alt="IPEM-S3AI-PoE-Preload-Jumper-Location" width="180">](IPEM-S3AI-PoE-Preload-Jumper-Location.png)<br>[IPEM-S3AI-PoE-Preload-Jumper-Location.png](IPEM-S3AI-PoE-Preload-Jumper-Location.png) | [<img src="IPEM-S3AI-Power-Mode-Troubleshooting.png" alt="IPEM-S3AI-Power-Mode-Troubleshooting" width="180">](IPEM-S3AI-Power-Mode-Troubleshooting.png)<br>[IPEM-S3AI-Power-Mode-Troubleshooting.png](IPEM-S3AI-Power-Mode-Troubleshooting.png) | [<img src="IPEM-S3AI-RS485-End-of-Line.png" alt="IPEM-S3AI-RS485-End-of-Line" width="180">](IPEM-S3AI-RS485-End-of-Line.png)<br>[IPEM-S3AI-RS485-End-of-Line.png](IPEM-S3AI-RS485-End-of-Line.png) |
+| [<img src="IPEM-S3AI-Single-Phase-Baseline.png" alt="IPEM-S3AI-Single-Phase-Baseline" width="180">](IPEM-S3AI-Single-Phase-Baseline.png)<br>[IPEM-S3AI-Single-Phase-Baseline.png](IPEM-S3AI-Single-Phase-Baseline.png) | [<img src="IPEM-S3AI-Split-Phase-Baseline.png" alt="IPEM-S3AI-Split-Phase-Baseline" width="180">](IPEM-S3AI-Split-Phase-Baseline.png)<br>[IPEM-S3AI-Split-Phase-Baseline.png](IPEM-S3AI-Split-Phase-Baseline.png) | [<img src="IPEM-S3AI-Three-Phase-Baseline.png" alt="IPEM-S3AI-Three-Phase-Baseline" width="180">](IPEM-S3AI-Three-Phase-Baseline.png)<br>[IPEM-S3AI-Three-Phase-Baseline.png](IPEM-S3AI-Three-Phase-Baseline.png) |
+| [<img src="IPEM-S3AI-Three-Phase-Plus-Neutral.png" alt="IPEM-S3AI-Three-Phase-Plus-Neutral" width="180">](IPEM-S3AI-Three-Phase-Plus-Neutral.png)<br>[IPEM-S3AI-Three-Phase-Plus-Neutral.png](IPEM-S3AI-Three-Phase-Plus-Neutral.png) |  |  |
+
 - [Source](Source/)
+
+---
+
+DitroniX Ltd · [ditronix.net](https://ditronix.net)
