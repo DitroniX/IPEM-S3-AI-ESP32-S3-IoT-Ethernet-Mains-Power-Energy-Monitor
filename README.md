@@ -1,10 +1,33 @@
 # IPEM S3-AI ESP32-S3 ATM90E36A IoT Ethernet Mains Power Energy Monitor
 
+**IPEM S3-AI** monitors mains voltage, current, power and energy for home, solar and industrial projects, combining an ESP32-S3, CT or Rogowski sensor inputs, Ethernet, Wi-Fi and isolated PoE.
+
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Getting started](https://docs.ditronix.net/projects/ipem-s3-ai/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-s3-ai/Jumper-Configurations) · [FAQ](https://docs.ditronix.net/projects/ipem-s3-ai/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions)
+[Getting started](https://docs.ditronix.net/projects/ipem-s3-ai/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-s3-ai/Jumper-Configurations) · [FAQ](https://docs.ditronix.net/projects/ipem-s3-ai/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/ipem-s3-ai/Updates) · [Discussions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
+
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Power and energy monitoring | ATM90E36A metering, with jumper configurations for single-phase, split-phase and three-phase installations. |
+| Current sensors | Four current inputs for CT clamps or Rogowski coils, with per-channel selection. |
+| Networking | W5500 Ethernet on a dedicated SPI bus, plus ESP32-S3 Wi-Fi and Bluetooth LE. |
+| Power options | USB, external AC/DC input or isolated Power over Ethernet. |
+| Interfaces and control | RS485, ADS1115 ADC inputs, expansion headers and jumper-selected OPTO/PWM or OneWire operation. |
+| Time and storage | DS3231SN real-time clock with optional battery backup, plus a microSD socket. |
+| Development | Arduino examples and PlatformIO projects for testing, custom firmware and integration. |
+
+## Production board
+
+<p class="board-photos">
+<a href="https://raw.githubusercontent.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/main/Images/IPEM%20S3-AI%20SDK%20Board.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/main/Images/IPEM%20S3-AI%20SDK%20Board.png" alt="IPEM S3-AI production board - component side" width="320"></a>
+<a href="https://raw.githubusercontent.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/main/Images/IPEM%20S3-AI%20SDK%20Board%20Bottom.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/main/Images/IPEM%20S3-AI%20SDK%20Board%20Bottom.png" alt="IPEM S3-AI production board - underside" width="320"></a>
+</p>
+
+Component side and underside of the black production board. Select either photo for the full-size view.
 
 ## Repository folders
 
@@ -20,8 +43,6 @@ The main repository stores the shared graphics used by the Wiki and documentatio
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-IPEM S3-AI is a STEM development board for monitoring mains power and energy. It pairs an ESP32-S3 with an ATM90E36A poly-phase energy meter and a dedicated Ethernet interface with isolated PoE.
-
 ![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20S3-AI%20-%20Overview.png)
 
 [Firmware and examples](Code/) · [CT Clamps](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps) · [Rogowski Coils](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils) · [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values) · [Project updates](#updates)
@@ -32,7 +53,7 @@ IPEM S3-AI is a STEM development board for monitoring mains power and energy. It
 
 <p align="center"><a href="https://ditronix.net/pages/contact"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Customised%20Boards.png" alt="Customised Boards and R&amp;D Support" width="32%"></a>  </p>
 
-## Board at a glance
+## Main devices and interfaces
 
 -   Espressif ESP32-S3-WROOM-1U-N16R8
 -   Microchip (ATMEL) ATM90E36A
@@ -65,9 +86,7 @@ An ATM90E32AS version of **IPEM S3-AI** could be provided, if required, as a cus
 
 ![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20S3-AI%20-%20DIN%20Enclosure.png)
 
-![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20S3-AI%20SDK%20Board.png)
 
-![IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20S3-A3%20PreProduction%20Bottom.jpg)
 
 ## About IPEM S3-AI
 
