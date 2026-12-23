@@ -124,3 +124,7 @@ The [Board devices and functions reference](https://github.com/DitroniX/IPEM-S3-
 - [Rogowski coils](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
 - [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
 - [ATM90E36A register reference](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-Registers)
+
+## Board testing guide
+
+See [Board under test](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Under-Test) for the bench setup photograph and an overview of automated and manual functional checks.

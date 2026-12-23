@@ -10,6 +10,14 @@ Use this folder to explore the code and firmware for **IPEM S3-AI**. The availab
 [Getting started](https://docs.ditronix.net/projects/ipem-s3-ai/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-s3-ai/Jumper-Configurations) · [FAQ](https://docs.ditronix.net/projects/ipem-s3-ai/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/ipem-s3-ai/Updates) · [Discussions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
+## Board under test
+
+The ESP32-S3 runs the application and interface checks while the ATM90E36A provides dedicated energy-metering measurements. The Bring-Up Test combines these functions into a repeatable report, helping check an assembled board and providing practical examples for your own firmware.
+
+<p class="board-photos"><a href="https://raw.githubusercontent.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/main/Images/IPEM%20S3-AI%20SDK%20Under%20Test.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/main/Images/IPEM%20S3-AI%20SDK%20Under%20Test.png" alt="IPEM S3-AI on the test bench with an external OLED showing the bring-up result and live measurements" width="320"></a></p>
+
+[Board under test guide](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Under-Test) · [Bring-Up Test firmware and instructions](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/PlatformIO/IPEM%20S3-AI%20ESP32-S3%20Bring%20Up%20Test/)
+
 ## Reference documents
 
 - [Board devices and functions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
