@@ -1,5 +1,15 @@
 # IPEM S3-AI firmware and examples
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **IPEM S3-AI**. The available folders include `Arduino`, `PlatformIO`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Getting started](https://docs.ditronix.net/projects/ipem-s3-ai/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-s3-ai/Jumper-Configurations) · [FAQ](https://docs.ditronix.net/projects/ipem-s3-ai/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Reference documents
 
 - [Board devices and functions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
@@ -101,4 +111,3 @@ Code/
 
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
-

@@ -1,5 +1,11 @@
 # IPEM S3-AI ESP32-S3 ATM90E36A IoT Ethernet Mains Power Energy Monitor
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Getting started](https://docs.ditronix.net/projects/ipem-s3-ai/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-s3-ai/Jumper-Configurations) · [FAQ](https://docs.ditronix.net/projects/ipem-s3-ai/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Repository folders
 
 - [Images](Images/) - product photos, board images and branding.
@@ -22,9 +28,9 @@ IPEM S3-AI is a STEM development board for monitoring mains power and energy. It
 
 <p align="center"><a href="#purchase"><img src="https://img.shields.io/badge/Purchase-IPEM%20S3--AI-176B3A?style=for-the-badge" alt="Purchase IPEM S3-AI"></a></p>
 
-<p align="center"><a href="https://ditronix.net/pages/compare-mains-power-energy-monitors"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png" alt="Compare DitroniX Mains Power IoT Energy Monitor Options" width="32%"></a> <a href="https://ditronix.github.io/projects/ipem-s3-ai/"><img src="https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true" alt="DitroniX WiKi Pages" width="32%"></a> <a href="https://ditronix.github.io/projects/home-assistant/"><img src="https://github.com/DitroniX/DitroniX/blob/main/Files/Home%20Assistant%20-ESPHome%20Integration.png?raw=true" alt="ESPHome - Home Assistant Integrations" width="32%"></a></p>
+<p align="center">  </p>
 
-<p align="center"><a href="https://ditronix.net/pages/contact"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Customised%20Boards.png" alt="Customised Boards and R&amp;D Support" width="32%"></a> <a href="https://ditronix.github.io/projects/ipem-s3-ai/FAQ.html"><img src="https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true" alt="DitroniX FAQ Pages" width="32%"></a> <a href="https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions"><img src="https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true" alt="DitroniX Discussions" width="32%"></a></p>
+<p align="center"><a href="https://ditronix.net/pages/contact"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Customised%20Boards.png" alt="Customised Boards and R&amp;D Support" width="32%"></a>  </p>
 
 ## Board at a glance
 
