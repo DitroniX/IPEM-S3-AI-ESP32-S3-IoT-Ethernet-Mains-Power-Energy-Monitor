@@ -21,6 +21,8 @@ IPEM S3-AI ESP32-S3 Bring Up Test/
 │   ├── FixtureTests.cpp
 │   ├── main.cpp
 │   └── SensorTests.cpp
+├── tools/
+│   └── flash_existing.ps1
 ├── Output.md
 ├── platformio.ini
 ├── README.md
@@ -34,6 +36,7 @@ Use these links when browsing the project online:
 - [PlatformIO configuration](platformio.ini) — board, libraries, upload and monitor settings.
 - [`BoardConfig.h`](include/BoardConfig.h) — user test/calibration settings and fixed board definitions.
 - [`src/`](src/) — firmware source code.
+- [`tools/`](tools/) — optional helper for reflashing an existing build.
 
 ## Run the test
 
@@ -42,6 +45,16 @@ Use these links when browsing the project online:
 3. Upload, open the serial monitor at **115200 baud**, and reset the board to capture the full report.
 
 When a compatible 0.9-inch I²C OLED is connected and enabled, it shows the startup message, then the overall PASS/FAIL and real-time RMS voltage and current for phases L1, L2 and L3. The readings refresh once per second while the board-test result stays visible.
+
+## Reflash an existing build
+
+The optional [`tools/flash_existing.ps1`](tools/flash_existing.ps1) helper uploads the last compiled factory image without rebuilding. Build the `esp32s3` environment once, then use **Flash Existing Build** from VS Code's **Run Task** menu. With the **Simple Task Buttons** extension installed, the supplied button configuration also adds it to the status bar. The PowerShell editing extension is optional.
+
+The helper uses Windows PowerShell, PlatformIO Core and esptool. It expects `.pio/build/esp32s3/firmware.factory.bin`, flashes the merged image at address `0x0`, and opens a 115200-baud serial monitor after a successful upload. Compiled images remain excluded from the repository; each user builds their own image first. Source changes are not checked, so rebuild whenever you want those changes included.
+
+It reads the first `upload_port` or `monitor_port` assignment in `platformio.ini`. Otherwise, it uses description-based filtering to avoid Bluetooth ports and prefer USB serial devices, prompting when multiple candidates remain. This filtering is a convenience rather than device identification. The parser is intended for this single-environment project and does not resolve PlatformIO inheritance or multiple environments.
+
+Before flashing, it stops **all running PlatformIO serial monitors**, including those for other projects. It assumes ESP32-S3, the `esp32s3` environment and 921600 upload baud, and it monitors the same port after reset. Review the settings and port-selection logic before adapting it to another board or a native USB setup that changes COM ports after reset.
 
 ## User board configuration
 

@@ -1,0 +1,10 @@
+{
+    "buttons": [
+        {
+            "name": "Flash Existing Build",
+            "task": "Flash Existing Build",
+            "icon": "⚡",
+            "tooltip": "Flash the existing factory binary without rebuilding"
+        }
+    ]
+}

@@ -37,6 +37,12 @@ Component side and underside of the black production board. Select either photo 
 
 The main repository stores the shared graphics used by the Wiki and documentation website.
 
+## Flash an existing build
+
+The Bring-Up Test includes an optional **Flash Existing Build** shortcut for uploading the last compiled firmware without rebuilding it. After building once, run the supplied VS Code task, or use its status-bar button with the Simple Task Buttons extension. Following a successful flash, the helper opens the serial monitor for checking the board's output.
+
+See [reflashing an existing build](Code/PlatformIO/IPEM%20S3-AI%20ESP32-S3%20Bring%20Up%20Test/#reflash-an-existing-build) for setup, port selection and the Windows/ESP32-S3 assumptions. Rebuild first whenever you want source changes included.
+
 ## Reference documents
 
 - [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)
