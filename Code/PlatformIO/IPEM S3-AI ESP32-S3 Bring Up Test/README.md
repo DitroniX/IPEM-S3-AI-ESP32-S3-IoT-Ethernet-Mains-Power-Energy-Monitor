@@ -21,8 +21,6 @@ IPEM S3-AI ESP32-S3 Bring Up Test/
 │   ├── FixtureTests.cpp
 │   ├── main.cpp
 │   └── SensorTests.cpp
-├── tools/
-│   └── flash_existing.ps1
 ├── Output.md
 ├── platformio.ini
 ├── README.md
@@ -36,7 +34,6 @@ Use these links when browsing the project online:
 - [PlatformIO configuration](platformio.ini) — board, libraries, upload and monitor settings.
 - [`BoardConfig.h`](include/BoardConfig.h) — user test/calibration settings and fixed board definitions.
 - [`src/`](src/) — firmware source code.
-- [`tools/`](tools/) — reusable build and flash helpers.
 
 ## Run the test
 
