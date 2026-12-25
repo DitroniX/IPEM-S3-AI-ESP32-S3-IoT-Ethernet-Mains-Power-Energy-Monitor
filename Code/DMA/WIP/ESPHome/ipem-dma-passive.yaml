@@ -1,5 +1,6 @@
 # Dave Williams, DitroniX 2019-2026 (ditronix.net)
 # IPEM S3-AI | ESP32-S3 | ATM90E36A | SPI / DMA waveform examples
+# Example suite version: 0.1.0-wip.1
 # Development example: verify hardware, timing and calibration before use.
 # Website: https://ditronix.net
 # Project: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor
@@ -10,15 +11,20 @@
 # Repository licence and notices apply; supplied AS IS.
 
 esphome:
+  project:
+    name: ditronix.ipem-s3ai-dma-passive
+    version: "0.1.0-wip.1"
   name: ipem-s3ai-dma
   friendly_name: IPEM S3AI DMA Passive
   includes:
+    - ../common/version.h
     - ../common/atm_core.h
     - esphome_wip.h
   on_boot:
     priority: 500
     then:
       - lambda: |-
+          ESP_LOGI("ipem", "DMA example version %s", IPEM_DMA_VERSION);
           wip::ready = wip::meter.begin(1);
           ESP_LOGI("ipem", "Meter ready: %d; GPIO42: %d", wip::ready, gpio_get_level(ipem::DMA));
 esp32:

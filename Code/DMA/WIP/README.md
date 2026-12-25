@@ -1,5 +1,7 @@
 # IPEM S3-AI DMA development examples
 
+**Example suite version: 0.1.0-wip.1.** Send `version` to read the firmware identifier. See [release notes](../VERSION.md).
+
 Learn the hardware setup in [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode), then follow [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples). The **S3 repository is the home for all DMA firmware**; [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) links here rather than duplicating it.
 
 **WIP, bench-tested 25 December 2026 with voltage sensing connected and the CT load off.** The Arduino-framework switchable example has measured SPI/DMA results. Fixed-jumper policies compile but were not flashed in this session. ESPHome hardware tests, Ethernet throughput, current-load calibration and independent continuity checks remain pending.

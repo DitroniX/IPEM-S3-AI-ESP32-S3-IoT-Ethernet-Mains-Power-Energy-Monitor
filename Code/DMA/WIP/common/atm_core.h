@@ -1,6 +1,7 @@
 /*
  * Dave Williams, DitroniX 2019-2026 (ditronix.net)
  * IPEM S3-AI | ESP32-S3 | ATM90E36A | SPI / DMA waveform examples
+ * Example suite version: 0.1.0-wip.1
  * Development example: verify hardware, timing and calibration before use.
  * Website: https://ditronix.net
  * Project: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor
@@ -11,6 +12,7 @@
  * Repository licence and notices apply; supplied AS IS.
  */
 #pragma once
+#include "version.h"
 #include <stdint.h>
 #include <string.h>
 #include <math.h>

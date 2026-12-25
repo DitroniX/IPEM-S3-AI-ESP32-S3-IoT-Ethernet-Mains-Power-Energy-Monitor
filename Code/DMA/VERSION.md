@@ -1,0 +1,13 @@
+# DMA example suite 0.1.0-wip.1
+
+Released: 25 December 2026. First unloaded physical-test baseline; development prerelease.
+
+- Arduino-framework PlatformIO switchable SPI/DMA capture, corrected GPIO5 receive input, receiver timing guard and guarded sweep.
+- Bounded serial waveform export, PC capture/plotting, RMS/frequency and illustrative harmonic analysis.
+- Optional calibrated P/S/PF/energy mathematics; no calibration coefficients supplied.
+- Editable Visio setup guide and visual JP9 table; PM0 and PM1 High / Normal, JP9 removed for GPIO control.
+- ESPHome variants included for development; physical validation pending. Fixed-jumper policies compile; not physically tested in this session.
+
+`common/version.h` supplies the C++ runtime identifier. The firmware prints it at startup and through the `version` command. ESPHome project metadata and startup logging use the same suite version. Every code/configuration example includes the version and project references in its header.
+
+The suite version identifies these examples. It is separate from the hardware revision, ATM identity, PlatformIO platform version, Arduino framework version and ESPHome version. Validation scope is recorded in `WIP/validation/LAB_VALIDATION_2026-12-25.md`.

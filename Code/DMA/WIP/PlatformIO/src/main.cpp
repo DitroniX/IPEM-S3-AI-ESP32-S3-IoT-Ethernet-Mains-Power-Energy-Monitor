@@ -1,6 +1,7 @@
 /*
  * Dave Williams, DitroniX 2019-2026 (ditronix.net)
  * IPEM S3-AI | ESP32-S3 | ATM90E36A | SPI / DMA waveform examples
+ * Example suite version: 0.1.0-wip.1
  * Development example: verify hardware, timing and calibration before use.
  * Website: https://ditronix.net
  * Project: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor
@@ -196,7 +197,7 @@ void ethTest(int sec){
   Serial.printf("ETH,%u,%u,%u,%.3f\n",sent,dropped,sendErrors,sent*8e3/elapsed);
 }
 void help(){
-  Serial.println("help | net <PC IPv4> | eth <seconds> | regs | rw | speed | init <vg> <ig> <50|60>");
+  Serial.println("help | version | net <PC IPv4> | eth <seconds> | regs | rw | speed | init <vg> <ig> <50|60>");
   Serial.println("arm_removed | cap <pair|single|split|three|neutral|all> <div 4..15> <seconds> <0 local/1 udp>");
   Serial.println("wave <profile> <div> <seconds> (first 1600 raw frames over serial after capture)");
   Serial.println("cap24 <profile> <div> <seconds> <0/1> (matching fixed DMA frame format)");
@@ -206,7 +207,7 @@ void help(){
 }
 void setup(){
   Serial.begin(115200);delay(700);
-  Serial.printf("\nDitroniX IPEM S3-AI DMA WIP. Mode policy=%d\n",MODE_POLICY);
+  Serial.printf("\nDitroniX IPEM S3-AI DMA v%s. Mode policy=%d\n",IPEM_DMA_VERSION,MODE_POLICY);
   ready=atm.begin(MODE_POLICY);
   Serial.printf("GPIO42 DMA=%d; ready=%d (check JP9, PM0/PM1)\n",gpio_get_level(DMA),ready);
   help();if(ready&&MODE_POLICY!=1)regs();
@@ -214,7 +215,8 @@ void setup(){
 void loop(){
   if(!Serial.available()){delay(10);return;}
   String l=Serial.readStringUntil('\n');l.trim();char p[24]={},ip[32]={};int div=4,sec=3,stream=0,vg=0,ig=0,f=50;
-  if(l=="help")help();
+  if(l=="version")Serial.println(IPEM_DMA_VERSION);
+  else if(l=="help")help();
   else if(sscanf(l.c_str(),"net %31s",ip)==1)network(ip);
   else if(sscanf(l.c_str(),"eth %d",&sec)==1)ethTest(sec);
   else if(l=="regs"&&ready&&MODE_POLICY!=1)regs();

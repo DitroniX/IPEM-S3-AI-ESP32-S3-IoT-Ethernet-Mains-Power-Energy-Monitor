@@ -1,5 +1,7 @@
 # DMA examples — IPEM S3-AI
 
+**Suite 0.1.0-wip.1** — [version and release notes](VERSION.md).
+
 The S3 repository is the canonical home for the DMA firmware, including the Arduino-framework PlatformIO example and ESPHome variants. Examples will expand here as they are validated.
 
 - [DMA Basics: setup, PM0/PM1 Normal mode and the visual JP9 guide](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode)

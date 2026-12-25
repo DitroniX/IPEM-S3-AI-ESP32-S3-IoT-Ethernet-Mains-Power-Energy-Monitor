@@ -1,5 +1,7 @@
 # DMA Examples and Testing
 
+**Example suite 0.1.0-wip.1.** The firmware prints its version at startup; send `version` to check it. [Release notes](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Code/DMA/VERSION.md).
+
 [DMA Basics and jumper setup](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) Â· [DMA source code](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA) Â· [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI)
 
 These examples help you prove normal SPI communication, switch to ATM waveform output, inspect actual samples and return to register access. **Development examples, not a production or calibrated meter.** Begin with the CT load off.
