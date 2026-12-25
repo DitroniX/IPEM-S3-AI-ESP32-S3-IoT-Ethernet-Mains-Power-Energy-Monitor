@@ -5,7 +5,7 @@
 ## Hardware setup (all power disconnected)
 
 1. Disconnect USB, PoE and any other power or AC supply before moving jumpers.
-2. Confirm JP14 (PM0) bridges 1–2 (High) and JP17 (PM1) bridges 1–2 (High). Both are necessary for normal measurement mode.
+2. Confirm JP14 (PM0) bridges the bottom pair 1-2 (High) and JP17 (PM1) bridges the bottom pair 1-2 (High). Both are necessary for normal measurement mode.
 3. Remove the JP9 shunt entirely. Store it safely, without bridging pins.
 4. Check board revision and GPIO42 continuity against the schematic. Reconnect the isolated voltage-sense fixture and power.
 5. Upload `dma_switchable`. At boot the firmware selects the normal SPI state with GPIO42 input/pulldown; it verifies Low before configuring the host as SPI master. The explicit serial command `arm_removed` enables GPIO42 output after the operator has verified JP9 is absent. Do not arm with the shunt installed.
@@ -28,3 +28,7 @@ The software does not auto-detect a fixed Low jumper reliably. Physical removal 
 If the capture stalls, keep GPIO42 Low and reboot before retrying; do not initialise a master on an active ATM transmitter.
 
 For an equal-format comparison (JP9 removed), run `cap24 three 4 3 0`. Then disconnect all power, fit JP9 High, use the **dma_passive** build, cold power-cycle, and run `passive 3 0`. Both target the six-channel, 24-bit, divider-4 format. To compare ESP FIFO against ESP GDMA, use `cap three 4 3 0` (32-bit slots). These are not identical payload sizes: report rates with the frame format.
+
+## Physical header orientation and defaults
+
+PM0/JP14 and PM1/JP17 have pin 1 at the bottom in the board view; High / Normal uses their bottom pairs, pins 1-2. JP9 has pin 1 at the top in its separate visual table. The PCB line bars mark default positions. For firmware-controlled SPI/DMA, JP9 is completely removed instead of using its fixed SPI default.

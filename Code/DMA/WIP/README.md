@@ -10,9 +10,11 @@ Learn the hardware setup in [DMA Basics](https://docs.ditronix.net/projects/ipem
 
 > **Power off. Set jumpers. Reconnect last.**
 >
-> With **all supplies disconnected**, set **PM0 / JP14 and PM1 / JP17 High, pins 1-2 on both: Normal mode**, and **remove JP9 completely**, leaving its three pins open.
+> With **all supplies disconnected**, set **PM0 / JP14 and PM1 / JP17 High, bottom pairs 1-2 on both: Normal mode**, and **remove JP9 completely**, leaving its three pins open.
 >
 > **Only after both checks are complete, reconnect the isolated low-voltage sensing fixture and USB.** Keep the CT load off for the initial tests. Never drive GPIO42 against a fitted JP9 shunt.
+
+PM0/PM1 pin 1 is at the bottom. The PCB line bars mark the default positions; JP9 has a different pin orientation and must be removed for GPIO-controlled switching.
 
 ## Files
 

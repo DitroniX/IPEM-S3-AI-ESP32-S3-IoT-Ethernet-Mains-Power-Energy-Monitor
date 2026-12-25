@@ -5,16 +5,21 @@
 # Guides: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode
 import argparse
 import html
+import json
 from pathlib import Path
 import re
 
 TEXT_SUFFIXES = {".md", ".html", ".htm", ".txt", ".yaml", ".yml", ".json", ".py", ".ini", ".h", ".cpp", ".css", ".js", ".mjs", ".xml"}
 SKIP = {".git", ".pio", ".esphome", "node_modules", "__pycache__", "local-session", "references"}
 # Escapes keep the checker itself free of the damaged character sequences.
-BAD = re.compile(r"\u00c2[\u00a0-\u00bf]|\u00e2\u20ac|\u00c3[\u0080-\u00bf]|\ufffd")
+CONTINUATIONS = "".join(bytes([n]).decode("cp1252", errors="ignore") for n in range(0x80, 0xC0))
+CONT = "[" + re.escape(CONTINUATIONS) + "]"
+BAD = re.compile(r"[\u00c2-\u00df]" + CONT + r"|[\u00e0-\u00ef]" + CONT + r"{2}|[\u00f0-\u00f4]" + CONT + r"{3}|\u00e2\u20ac|\ufffd")
 
 
 def scan(root):
+    if not root.exists():
+        raise FileNotFoundError(root)
     errors, checked = [], 0
     paths = [root] if root.is_file() else root.rglob("*")
     for path in paths:
@@ -35,6 +40,8 @@ def scan(root):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("paths", nargs="+", type=Path)
+    parser.add_argument("--report", type=Path)
+    parser.add_argument("--report-only", action="store_true", help="Record findings for a separately scoped audit without blocking publication")
     args = parser.parse_args()
     total, errors = 0, []
     for path in args.paths:
@@ -44,7 +51,10 @@ def main():
     print(f"Checked {total} text files; {len(errors)} encoding errors.")
     for error in errors:
         print(error)
-    raise SystemExit(bool(errors))
+    if args.report:
+        args.report.parent.mkdir(parents=True, exist_ok=True)
+        args.report.write_text(json.dumps({"checked_files": total, "errors": errors}, indent=2, ensure_ascii=False), encoding="utf-8")
+    raise SystemExit(bool(errors) and not args.report_only)
 
 
 if __name__ == "__main__":

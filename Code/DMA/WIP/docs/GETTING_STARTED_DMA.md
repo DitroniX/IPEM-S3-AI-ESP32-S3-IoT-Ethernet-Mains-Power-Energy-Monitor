@@ -10,11 +10,13 @@ These examples help you prove normal SPI communication, switch to ATM waveform o
 
 > **Power off. Set jumpers. Reconnect last.**
 >
-> With **every supply disconnected**, set **both PM0 and PM1 High / Normal mode (pins 1-2 on both)**, and **remove JP9 completely**, leaving its three pins open.
+> With **every supply disconnected**, set **both PM0 and PM1 High / Normal mode (bottom pairs, pins 1-2 on both)**, and **remove JP9 completely**, leaving its three pins open.
 >
 > **Only after both checks are complete, reconnect the isolated low-voltage sensing fixture and USB.** See [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) for the visual setup guide.
 
 The first bench session used the IPEM S3-AI with an ESP32-S3, detected 16 MB flash, JP9 removed, voltage sensing connected and no CT current. The generic PlatformIO board definition uses an 8 MB flash layout, which uses part of that fitted flash. No PSRAM is required by this example.
+
+The PCB line bars identify the default positions. PM0/PM1 have pin 1 at the bottom; JP9 has a different orientation. For GPIO-controlled switching, remove JP9 rather than fitting its fixed SPI default.
 
 ## 2. Build and upload
 
@@ -110,6 +112,35 @@ sweep pair 1 0
 rw
 regs
 ```
+
+The command parts are separated by spaces: `cap single` means the `cap` command with the `single` profile.
+
+```text
+cap   <profile> <clock-divider> <duration-seconds> <UDP-enable>
+cap24 <profile> <clock-divider> <duration-seconds> <UDP-enable>
+sweep <profile> <seconds-per-divider> <UDP-enable>
+```
+
+- `cap` captures the selected raw waveform channels, normally using 32-bit slots. Each slot carries a signed 24-bit ADC sample plus padding. The `all` profile automatically uses packed 24-bit slots.
+- `cap24` explicitly selects packed 24-bit slots. It retains the same ADC sample precision while sending fewer bits per frame; this gives the three-pair profile more receiver timing margin.
+- The clock divider controls the ATM-generated DMA serial clock, not the mains frequency or the nominal 8,000 frames/s sample cadence. `4` requests 1.6384 MHz: `16,384,000 / (2 * (4 + 1))`. A larger divider makes this clock slower and leaves less time between frames.
+- The duration is in seconds: `10` means ten seconds; `3` means three seconds. Captures in this example accept 1-120 seconds.
+- The final `0` disables UDP streaming and runs local diagnostics. `1` enables UDP after Ethernet and the PC destination have been configured with `net <PC IPv4>`; it does not mean a channel or pin number.
+
+`I1`, `I2` and `I3` are current ADC channels; `I4` is the neutral/additional current channel. `V1`, `V2` and `V3` are voltage ADC channels. A profile selects inputs to capture; it does not rewire the board or energise a CT load.
+
+| Command | What this example does |
+|---|---|
+| `cap single 4 10 0` | Capture I4, I1, V1, I2 and I3 for ten seconds, using divider 4 and 32-bit slots, with UDP off. This profile shares one voltage waveform across the selected current inputs. |
+| `cap split 4 3 0` | Capture I1/V1 and I2/V2 for three seconds, using divider 4 and 32-bit slots, with UDP off. `split` is the profile name; choose physical input connections separately. |
+| `cap neutral 4 3 0` | Capture neutral/additional current I4 and voltage V1 for three seconds, using divider 4 and 32-bit slots, with UDP off. |
+| `cap24 three 4 3 0` | Capture I1/V1, I2/V2 and I3/V3 for three seconds, using divider 4 and packed 24-bit slots, with UDP off. |
+| `cap all 4 3 0` | Capture all seven inputs (I4, I1, V1, I2, V2, I3 and V3) for three seconds, using divider 4. This profile automatically uses packed 24-bit slots; UDP is off. |
+| `sweep pair 1 0` | Test I1/V1 for one second at each eligible divider from 4 through 15, with UDP off. The firmware skips settings that fail its frame/timing budget and stops on a capture failure. Here `1` is the duration per divider, not the divider itself. |
+| `rw` | Check normal SPI access by reading, changing, verifying and restoring the DMA control register. Look for `DMACtrl R/W/restore PASS`. |
+| `regs` | Read and display the diagnostic register values after the capture tests. |
+
+Run these commands one at a time and wait for each result before sending the next. Keep the CT load off for this bench procedure.
 
 | Profile tested | Format | Measured frames/s, approximately | Measured payload, approximately |
 |---|---|---:|---:|
