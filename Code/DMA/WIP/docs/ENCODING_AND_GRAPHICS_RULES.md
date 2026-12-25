@@ -10,3 +10,5 @@ Recorded 25 December 2026 after a UTF-8/Windows-1252 copy error damaged punctuat
 - Treat text-encoding damage as a publication defect and correct every affected copy, including code READMEs and cross-referenced repositories.
 - Visio is the editable master for the board setup guides. Export first, then apply the established outside-corner mask.
 - Text in graphics must remain legible in light and dark page themes. Keep title/footer/table text inside a solid contrast panel; do not let the outside mask remove its background. Inspect the final masked PNG against both backgrounds.
+
+- Use the DitroniX standard yellow with a black outline for board-photo arrows and highlight boxes. Keep leader lines clear of labels and show the same treatment consistently across guides.
