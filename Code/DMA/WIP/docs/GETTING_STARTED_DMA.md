@@ -43,7 +43,7 @@ speed
 
 `ready=1` means the SPI driver initialised; it does not prove that the meter answered. Require the explicit `DMACtrl R/W/restore PASS` result from `rw`. The test changes DMACtrl, checks it and restores its previous value. `speed` compares 200 register/echo pairs at each requested SPI clock.
 
-On 25 December 2026, all seven SPI settings from 50 kHz to 1 MHz returned zero failed pairs. The displayed transaction rate rose from about 2,137 to 16,458 transactions/s. Requested SPI clock and useful transaction throughput are different quantities; measure physical clock timing separately when required.
+In the unloaded bench tests, all seven SPI settings from 50 kHz to 1 MHz returned zero failed pairs. The displayed transaction rate rose from about 2,137 to 16,458 transactions/s. Requested SPI clock and useful transaction throughput are different quantities; measure physical clock timing separately when required.
 
 `regs` prints uncalibrated register values. This fixture reported roughly 317–319 V, 50.1 Hz and 0.001 A per unloaded current channel. These are observations of the current configuration, **not a reference voltage measurement or an accuracy claim**. Establish suitable gains with the actual transformer, CTs and a reference instrument before using engineering units. The optional `init <voltage gain> <current gain> <50|60>` command is a development configuration helper.
 
