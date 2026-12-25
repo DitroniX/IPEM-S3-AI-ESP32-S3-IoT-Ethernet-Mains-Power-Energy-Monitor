@@ -1,5 +1,59 @@
 # IPEM S3-AI DMA development examples
 
+## Project files
+
+<!-- ditronix-project-tree -->
+```text
+WIP/
+├── common/
+│   ├── atm_core.h
+│   └── version.h
+├── docs/
+│   ├── ENCODING_AND_GRAPHICS_RULES.md
+│   ├── GETTING_STARTED_DMA.md
+│   ├── JP9_MODE_CONTROL.md
+│   └── PROTOCOL.md
+├── ESPHome/
+│   ├── esphome_wip.h
+│   ├── ha-dashboard.yaml
+│   ├── ipem-dma-passive.yaml
+│   ├── ipem-dma-switchable.yaml
+│   ├── ipem-register.yaml
+│   └── README.md
+├── examples/
+│   ├── MEASURED_analysis.json
+│   ├── MEASURED_dma_rates.png
+│   ├── MEASURED_serial_waveform.png
+│   ├── MEASURED_spi_rates.png
+│   ├── MEASURED_voltage_harmonics.csv
+│   ├── MEASURED_voltage_harmonics.png
+│   ├── MEASURED_waveform_summary.json
+│   ├── MEASURED_waveforms.csv
+│   ├── SYNTHETIC_nilm_comparison.csv
+│   └── theoretical_speed.png
+├── PC/
+│   ├── analyze_waveform.py
+│   ├── graphs.py
+│   ├── nilm.py
+│   ├── receive.py
+│   ├── requirements.txt
+│   ├── serial_capture.py
+│   ├── serial_waveform.py
+│   ├── test_protocol.py
+│   └── waveform.py
+├── PlatformIO/
+│   ├── src/
+│   │   └── main.cpp
+│   └── platformio.ini
+├── validation/
+│   ├── BUILD_VALIDATION.md
+│   ├── check_text_encoding.py
+│   ├── LAB_VALIDATION_2026-12-25.md
+│   └── test_text_encoding.py
+└── README.md
+```
+<!-- /ditronix-project-tree -->
+
 **Example suite version: 0.1.0-wip.1.** Send `version` to read the firmware identifier. See [release notes](../VERSION.md).
 
 Learn the hardware setup in [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode), then follow [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples). The **S3 repository is the home for all DMA firmware**; [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) links here rather than duplicating it.

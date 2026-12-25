@@ -1,5 +1,62 @@
 # DMA examples — IPEM S3-AI
 
+## Project files
+
+<!-- ditronix-project-tree -->
+```text
+DMA/
+├── WIP/
+│   ├── common/
+│   │   ├── atm_core.h
+│   │   └── version.h
+│   ├── docs/
+│   │   ├── ENCODING_AND_GRAPHICS_RULES.md
+│   │   ├── GETTING_STARTED_DMA.md
+│   │   ├── JP9_MODE_CONTROL.md
+│   │   └── PROTOCOL.md
+│   ├── ESPHome/
+│   │   ├── esphome_wip.h
+│   │   ├── ha-dashboard.yaml
+│   │   ├── ipem-dma-passive.yaml
+│   │   ├── ipem-dma-switchable.yaml
+│   │   ├── ipem-register.yaml
+│   │   └── README.md
+│   ├── examples/
+│   │   ├── MEASURED_analysis.json
+│   │   ├── MEASURED_dma_rates.png
+│   │   ├── MEASURED_serial_waveform.png
+│   │   ├── MEASURED_spi_rates.png
+│   │   ├── MEASURED_voltage_harmonics.csv
+│   │   ├── MEASURED_voltage_harmonics.png
+│   │   ├── MEASURED_waveform_summary.json
+│   │   ├── MEASURED_waveforms.csv
+│   │   ├── SYNTHETIC_nilm_comparison.csv
+│   │   └── theoretical_speed.png
+│   ├── PC/
+│   │   ├── analyze_waveform.py
+│   │   ├── graphs.py
+│   │   ├── nilm.py
+│   │   ├── receive.py
+│   │   ├── requirements.txt
+│   │   ├── serial_capture.py
+│   │   ├── serial_waveform.py
+│   │   ├── test_protocol.py
+│   │   └── waveform.py
+│   ├── PlatformIO/
+│   │   ├── src/
+│   │   │   └── main.cpp
+│   │   └── platformio.ini
+│   ├── validation/
+│   │   ├── BUILD_VALIDATION.md
+│   │   ├── check_text_encoding.py
+│   │   ├── LAB_VALIDATION_2026-12-25.md
+│   │   └── test_text_encoding.py
+│   └── README.md
+├── README.md
+└── VERSION.md
+```
+<!-- /ditronix-project-tree -->
+
 **Suite 0.1.0-wip.1** — [version and release notes](VERSION.md).
 
 The S3 repository is the canonical home for the DMA firmware, including the Arduino-framework PlatformIO example and ESPHome variants. Examples will expand here as they are validated.
