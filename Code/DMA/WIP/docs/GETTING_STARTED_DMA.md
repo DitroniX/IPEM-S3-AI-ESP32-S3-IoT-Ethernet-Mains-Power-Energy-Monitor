@@ -58,7 +58,18 @@ rw
 regs
 ```
 
-`pair` selects I1 and V1, `4` is the clock divider, `3` requests three seconds and `0` means local diagnostics without UDP. GPIO42 changes the bus role automatically, and the capture attempts to restore normal SPI before returning.
+Enter each line separately in the serial monitor and wait for its result:
+
+| Command | What it means and what to expect |
+|---|---|
+| `arm_removed` | Acknowledge that you have physically removed JP9. This arms the switchable firmware to control GPIO42, so it can change between normal SPI and ATM DMA output. Look for `ARMED: JP9 must be physically absent!`. Arming alone does not start a capture. |
+| `cap pair 4 3 0` | `cap` means capture raw waveform samples. `pair` selects current I1 and voltage V1. `4` selects the DMA clock divider (1.6384 MHz requested serial clock); `3` requests three seconds; the final `0` disables UDP streaming and runs local diagnostics. The board receives the samples, prints capture statistics and attempts to return to normal SPI. It does not save a waveform file; use the `wave` example below to export sample values. |
+| `rw` | Check that normal SPI register access works again after the capture. The firmware reads, changes, verifies and restores the DMA control register. Look for `DMACtrl R/W/restore PASS`. |
+| `regs` | Read and display the diagnostic register values, so you can inspect the meter state after returning to SPI. These values still need suitable calibration before they represent reliable volts, amps or power. |
+
+**`arm_removed` is an operator confirmation, not an automatic jumper detector.** The firmware cannot prove that JP9 is absent. Remove it with all power disconnected, as described in the setup step, before sending this command. After a restart, the example must be armed again before a switched capture. If arming or capture/restoration checks fail, stop and retain the log before retrying.
+
+During capture, GPIO42 High selects ATM waveform output (ATM master, ESP32 receiver). At the end, the firmware attempts to set GPIO42 Low and restore ordinary SPI (ESP32 master, ATM slave). The `rw` command checks that return to register access.
 
 An actual passing three-second result was:
 
