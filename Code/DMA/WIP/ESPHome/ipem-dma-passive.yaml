@@ -1,0 +1,142 @@
+# Dave Williams, DitroniX 2019-2026 (ditronix.net)
+# IPEM S3-AI | ESP32-S3 | ATM90E36A | SPI / DMA waveform examples
+# Development example: verify hardware, timing and calibration before use.
+# Website: https://ditronix.net
+# Project: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor
+# DMA source: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA
+# DMA basics: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode
+# Examples: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples
+# Home Assistant / ESPHome: https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI
+# Repository licence and notices apply; supplied AS IS.
+
+esphome:
+  name: ipem-s3ai-dma
+  friendly_name: IPEM S3AI DMA Passive
+  includes:
+    - ../common/atm_core.h
+    - esphome_wip.h
+  on_boot:
+    priority: 500
+    then:
+      - lambda: |-
+          wip::ready = wip::meter.begin(1);
+          ESP_LOGI("ipem", "Meter ready: %d; GPIO42: %d", wip::ready, gpio_get_level(ipem::DMA));
+esp32:
+  board: esp32-s3-devkitc-1
+  framework:
+    type: esp-idf
+logger:
+api:
+ota:
+  - platform: esphome
+spi:
+  - id: eth_spi
+    interface: spi2
+    clk_pin: GPIO12
+    mosi_pin: GPIO11
+    miso_pin: GPIO13
+ethernet:
+  type: W5500
+  spi_id: eth_spi
+  cs_pin: GPIO10
+  reset_pin: GPIO15
+  interrupt_pin: GPIO14
+  clock_speed: 20MHz
+# JP9 1-2 HIGH. GPIO42 remains input. Power-on default 6 x 24-bit frames.
+# FIFO RX, because 18-byte ATM frames are not ESP DMA word aligned.
+button:
+  - platform: template
+    name: "Capture DMA Speed and RMS"
+    on_press:
+      - lambda: wip::start_capture();
+interval:
+  - interval: 1s
+    then:
+      - lambda: |-
+          if (!wip::take_capture()) return;
+          const auto &s = wip::stats;
+          id(frame_rate).publish_state(s.fps());
+          id(payload_rate).publish_state(s.kbps());
+          id(expected).publish_state(s.expected);
+          id(valid).publish_state(s.frames);
+          id(shorts).publish_state(s.shorts);
+          id(frame_ratio).publish_state(s.expected ? 100.0f*s.frames/s.expected : 0);
+          id(raw_i1).publish_state(s.ok ? s.rms(1) : NAN);
+          id(raw_v1).publish_state(s.ok ? s.rms(2) : NAN);
+          id(raw_i2).publish_state(s.ok ? s.rms(3) : NAN);
+          id(raw_v2).publish_state(s.ok ? s.rms(4) : NAN);
+          id(raw_i3).publish_state(s.ok ? s.rms(5) : NAN);
+          id(raw_v3).publish_state(s.ok ? s.rms(6) : NAN);
+sensor:
+  - platform: template
+    name: "DMA Frames per Second"
+    id: frame_rate
+    unit_of_measurement: "frames/s"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "DMA Payload Rate"
+    id: payload_rate
+    unit_of_measurement: "kbps"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "Expected Frames"
+    id: expected
+    unit_of_measurement: "frames"
+    accuracy_decimals: 0
+    update_interval: never
+  - platform: template
+    name: "Valid Frames"
+    id: valid
+    unit_of_measurement: "frames"
+    accuracy_decimals: 0
+    update_interval: never
+  - platform: template
+    name: "Short Frames"
+    id: shorts
+    unit_of_measurement: "frames"
+    accuracy_decimals: 0
+    update_interval: never
+  - platform: template
+    name: "Approximate Frame Recovery"
+    id: frame_ratio
+    unit_of_measurement: "%"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "I1 Raw AC RMS"
+    id: raw_i1
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "V1 Raw AC RMS"
+    id: raw_v1
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "I2 Raw AC RMS"
+    id: raw_i2
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "V2 Raw AC RMS"
+    id: raw_v2
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "I3 Raw AC RMS"
+    id: raw_i3
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "V3 Raw AC RMS"
+    id: raw_v3
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never

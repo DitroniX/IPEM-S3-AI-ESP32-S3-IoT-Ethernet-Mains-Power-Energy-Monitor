@@ -1,0 +1,244 @@
+# Dave Williams, DitroniX 2019-2026 (ditronix.net)
+# IPEM S3-AI | ESP32-S3 | ATM90E36A | SPI / DMA waveform examples
+# Development example: verify hardware, timing and calibration before use.
+# Website: https://ditronix.net
+# Project: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor
+# DMA source: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA
+# DMA basics: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode
+# Examples: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples
+# Home Assistant / ESPHome: https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI
+# Repository licence and notices apply; supplied AS IS.
+
+esphome:
+  name: ipem-s3ai-switchable
+  friendly_name: IPEM S3AI Switchable
+  includes:
+    - ../common/atm_core.h
+    - esphome_wip.h
+  on_boot:
+    priority: 500
+    then:
+      - lambda: |-
+          wip::ready = wip::meter.begin(2);
+          ESP_LOGI("ipem", "Meter ready: %d; GPIO42: %d", wip::ready, gpio_get_level(ipem::DMA));
+esp32:
+  board: esp32-s3-devkitc-1
+  framework:
+    type: esp-idf
+logger:
+api:
+ota:
+  - platform: esphome
+spi:
+  - id: eth_spi
+    interface: spi2
+    clk_pin: GPIO12
+    mosi_pin: GPIO11
+    miso_pin: GPIO13
+ethernet:
+  type: W5500
+  spi_id: eth_spi
+  cs_pin: GPIO10
+  reset_pin: GPIO15
+  interrupt_pin: GPIO14
+  clock_speed: 20MHz
+# JP9 MUST BE REMOVED. PM0 and PM1 High. Arm only after physical verification.
+select:
+  - platform: template
+    name: "DMA Phase Profile"
+    id: phase_profile
+    optimistic: true
+    initial_option: pair
+    options: [pair, single, split, three, neutral, all, matching_default]
+button:
+  - platform: template
+    name: "Arm Removed JP9"
+    on_press:
+      - lambda: |-
+          if (wip::ready && !wip::busy) wip::armed = wip::meter.armRemoved();
+  - platform: template
+    name: "Register Read Write Test"
+    on_press:
+      - lambda: |-
+          if (wip::ready && !wip::busy) ESP_LOGI("ipem", "R/W: %d", wip::meter.rwTest());
+  - platform: template
+    name: "Register Speed Test"
+    on_press:
+      - lambda: |-
+          if (!wip::busy) {
+            wip::register_benchmark();
+            id(reg_rate).publish_state(wip::register_rate);
+            id(reg_errors).publish_state(wip::register_errors);
+          }
+  - platform: template
+    name: "Capture DMA Speed and RMS"
+    on_press:
+      - lambda: |-
+          if (!wip::armed || wip::busy) return;
+          const auto profile = id(phase_profile).current_option();
+          if (profile == "matching_default") { wip::start_capture(0x3f,3,4); return; }
+          for (auto p : ipem::PROFILES)
+            if (profile == p.name) wip::start_capture(p.mask,p.mask==0x7f?3:4,4);
+interval:
+  - interval: 1s
+    then:
+      - lambda: |-
+          if (!wip::busy && wip::ready && wip::meter.readings(wip::volts,wip::amps,wip::neutral,wip::frequency)) {
+            id(v1).publish_state(wip::volts[0]); id(v2).publish_state(wip::volts[1]); id(v3).publish_state(wip::volts[2]);
+            id(i1).publish_state(wip::amps[0]); id(i2).publish_state(wip::amps[1]); id(i3).publish_state(wip::amps[2]); id(i4).publish_state(wip::neutral);
+            id(freq).publish_state(wip::frequency);
+          }
+          if (!wip::take_capture()) return;
+          const auto &s = wip::stats;
+          id(frame_rate).publish_state(s.fps());
+          id(payload_rate).publish_state(s.kbps());
+          id(expected).publish_state(s.expected);
+          id(valid).publish_state(s.frames);
+          id(shorts).publish_state(s.shorts);
+          id(frame_ratio).publish_state(s.expected ? 100.0f*s.frames/s.expected : 0);
+          id(raw_i1).publish_state((s.ok && (wip::cap_mask & ipem::CH[1])) ? s.rms(1) : NAN);
+          id(raw_v1).publish_state((s.ok && (wip::cap_mask & ipem::CH[2])) ? s.rms(2) : NAN);
+          id(raw_i2).publish_state((s.ok && (wip::cap_mask & ipem::CH[3])) ? s.rms(3) : NAN);
+          id(raw_v2).publish_state((s.ok && (wip::cap_mask & ipem::CH[4])) ? s.rms(4) : NAN);
+          id(raw_i3).publish_state((s.ok && (wip::cap_mask & ipem::CH[5])) ? s.rms(5) : NAN);
+          id(raw_v3).publish_state((s.ok && (wip::cap_mask & ipem::CH[6])) ? s.rms(6) : NAN);
+          id(raw_i4).publish_state((s.ok && (wip::cap_mask & ipem::I4)) ? s.rms(0) : NAN);
+sensor:
+  - platform: template
+    name: "DMA Frames per Second"
+    id: frame_rate
+    unit_of_measurement: "frames/s"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "DMA Payload Rate"
+    id: payload_rate
+    unit_of_measurement: "kbps"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "Expected Frames"
+    id: expected
+    unit_of_measurement: "frames"
+    accuracy_decimals: 0
+    update_interval: never
+  - platform: template
+    name: "Valid Frames"
+    id: valid
+    unit_of_measurement: "frames"
+    accuracy_decimals: 0
+    update_interval: never
+  - platform: template
+    name: "Short Frames"
+    id: shorts
+    unit_of_measurement: "frames"
+    accuracy_decimals: 0
+    update_interval: never
+  - platform: template
+    name: "Approximate Frame Recovery"
+    id: frame_ratio
+    unit_of_measurement: "%"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "I1 Raw AC RMS"
+    id: raw_i1
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "V1 Raw AC RMS"
+    id: raw_v1
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "I2 Raw AC RMS"
+    id: raw_i2
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "V2 Raw AC RMS"
+    id: raw_v2
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "I3 Raw AC RMS"
+    id: raw_i3
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "V3 Raw AC RMS"
+    id: raw_v3
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "Raw I4 AC RMS"
+    id: raw_i4
+    unit_of_measurement: "counts"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "V1 RMS"
+    id: v1
+    unit_of_measurement: "V"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "V2 RMS"
+    id: v2
+    unit_of_measurement: "V"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "V3 RMS"
+    id: v3
+    unit_of_measurement: "V"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "CT1 RMS"
+    id: i1
+    unit_of_measurement: "A"
+    accuracy_decimals: 3
+    update_interval: never
+  - platform: template
+    name: "CT2 RMS"
+    id: i2
+    unit_of_measurement: "A"
+    accuracy_decimals: 3
+    update_interval: never
+  - platform: template
+    name: "CT3 RMS"
+    id: i3
+    unit_of_measurement: "A"
+    accuracy_decimals: 3
+    update_interval: never
+  - platform: template
+    name: "CT4 RMS"
+    id: i4
+    unit_of_measurement: "A"
+    accuracy_decimals: 3
+    update_interval: never
+  - platform: template
+    name: "Frequency"
+    id: freq
+    unit_of_measurement: "Hz"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "Register Transactions Per Second"
+    id: reg_rate
+    unit_of_measurement: "tx/s"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "Register Failed Pairs"
+    id: reg_errors
+    unit_of_measurement: "errors"
+    accuracy_decimals: 0
+    update_interval: never

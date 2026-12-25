@@ -1,0 +1,80 @@
+# IPEM S3-AI DMA development examples
+
+Learn the hardware setup in [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode), then follow [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples). The **S3 repository is the home for all DMA firmware**; [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) links here rather than duplicating it.
+
+**WIP, bench-tested 25 December 2026 with voltage sensing connected and the CT load off.** The Arduino-framework switchable example has measured SPI/DMA results. Fixed-jumper policies compile but were not flashed in this session. ESPHome hardware tests, Ethernet throughput, current-load calibration and independent continuity checks remain pending.
+
+## Hardware first
+
+Disconnect all supplies. Set **PM0 / JP14 and PM1 / JP17 High, pins 1-2 on both: Normal mode**. For `dma_switchable`, **remove JP9 completely**, leaving its three pins open. Reconnect the established isolated low-voltage sensing fixture and USB. Keep the CT load off for the initial tests. Never drive GPIO42 against a fitted JP9 shunt.
+
+## Files
+
+| Folder | Purpose |
+|---|---|
+| `PlatformIO` | Arduino-framework example; upload `dma_switchable` first |
+| `common` | Shared ATM SPI/DMA driver |
+| `ESPHome` | Development YAML variants and dashboard; physical validation pending |
+| `PC` | Serial capture, CSV/plots, waveform analysis and UDP receiver |
+| `docs` | Setup, protocol, test procedure and further research notes |
+| `examples` | Clearly named measured data/plots and separately labelled synthetic/theoretical examples |
+| `validation` | Local build and physical validation summary |
+
+## Build and first commands
+
+From `PlatformIO` (replace COM11 with your board's port):
+
+```powershell
+pio device list
+pio run -e dma_switchable
+pio run -e dma_switchable -t upload --upload-port COM11
+pio device monitor --port COM11 -b 115200
+```
+
+Pinned toolchain: espressif32 6.9.0, Arduino ESP32 2.0.17, Ethernet 2.0.2. The generic board uses an 8 MB layout; the tested board's fitted flash was detected as 16 MB. No PSRAM is needed. Close the monitor before opening another client or uploading.
+
+```text
+rw
+regs
+speed
+arm_removed
+cap pair 4 3 0
+rw
+regs
+cap single 4 10 0
+cap24 three 4 3 0
+cap all 4 3 0
+sweep pair 1 0
+```
+
+Wait for each command. Require an explicit R/W/restore PASS. `ready=1` alone does not prove ATM communication. Raw sample values and register gains need calibration. The optional `init <voltage gain> <current gain> <50|60>` applies development measurement settings; it is not a production configuration.
+
+## Capture and plot over serial
+
+From `PC`, after the hardware checks:
+
+```powershell
+python -m pip install pyserial numpy matplotlib
+python serial_capture.py --port COM11 --out serial.log --command rw --command arm_removed --command "wave pair 4 1" --command rw
+python serial_waveform.py serial.log --out capture_serial --plot
+python analyze_waveform.py capture_serial/waveforms.csv --out analysis --plot
+```
+
+`wave` stores the first 1,600 raw frames in a bounded buffer and prints them after capture stops. `serial_capture.py` preserves command responses and stops on an error; the listed `arm_removed` command explicitly arms GPIO42, so JP9 must be absent. `serial_waveform.py` rejects incomplete or missing rows. The analysis example estimates AC RMS, voltage frequency and windowed voltage harmonics. Optional calibrated P/S/PF/energy estimates require both user-supplied scale factors and appropriate phase/polarity calibration. The supplied unloaded record establishes no calibrated current or power result.
+
+## What physical testing changed
+
+- **Receive input:** valid `PIN_DIR_SEL=0` data was observed on ATM SDO/GPIO5. It feeds the ESP SPI-slave MOSI input; ESP MISO output is disabled. Receiving on GPIO6 produced constant samples and padding errors.
+- **Receiver timing:** pair dividers 4-13 passed. Divider 14 and six-channel 32-bit capture at divider 4 produced many short frames. This example reserves at least 15 microseconds for receiver rearming; unsupported combinations are rejected or skipped. This software budget is not an ATM datasheet limit. Use `cap24 three 4 3 0` for the tested six-channel format.
+- **Sweep handling:** skip unsupported combinations and stop if an attempted capture fails.
+- **Evidence:** raw-frame previews, a complete serial waveform export, measured plots and [lab validation](validation/LAB_VALIDATION_2026-12-25.md).
+
+32-bit aligned frames use ESP receive GDMA. Three-phase 18-byte and seven-channel 21-byte frames use the SPI FIFO while receiving the ATM DMA stream. Near-8 kHz rate and zero framing errors do not independently prove lossless capture. Probe CS/SCLK and verify continuity for that claim.
+
+## Ethernet and ESPHome follow-on examples
+
+Start `python receive.py --out capture_lab --seconds 120` on the PC, use `net <PC IPv4>` on the board and select a capture ending in `1`. The destination is UDP 5000. `eth 10` sends synthetic network-test data. See [protocol notes](docs/PROTOCOL.md). Network throughput has not yet been physically tested in this session.
+
+The three ESPHome YAML policies share the driver. Earlier handover builds compiled; the corrected shared core has **not** yet been recompiled and physically tested under ESPHome. Configure credentials and API/OTA authentication for your installation. Flash one firmware at a time. The dashboard is for diagnostics, not recording 8 kHz raw samples.
+
+Only change fixed-jumper policies with all power disconnected. A stall leaves GPIO42 Low in switchable mode and blocks unsafe driver reuse; stop, preserve the log and reboot before retrying a stalled capture. Ask for a controlled CT load only after the unloaded tests pass.

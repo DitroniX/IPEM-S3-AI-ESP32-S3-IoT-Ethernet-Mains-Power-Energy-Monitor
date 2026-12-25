@@ -1,0 +1,48 @@
+# Dave Williams, DitroniX 2019-2026 (ditronix.net)
+# IPEM S3-AI | ESP32-S3 | ATM90E36A | SPI / DMA waveform examples
+# Development example: verify hardware, timing and calibration before use.
+# Website: https://ditronix.net
+# Project: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor
+# DMA source: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA
+# DMA basics: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode
+# Examples: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples
+# Home Assistant / ESPHome: https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI
+# Repository licence and notices apply; supplied AS IS.
+
+# Paste into a manual Lovelace dashboard card; confirm the entity IDs after adoption.
+type: vertical-stack
+cards:
+  - type: history-graph
+    title: DMA waveform capture speed
+    hours_to_show: 12
+    entities:
+      - sensor.ipem_s3ai_dma_dma_frames_per_second
+      - sensor.ipem_s3ai_dma_dma_payload_rate
+  - type: history-graph
+    title: Frame integrity
+    hours_to_show: 12
+    entities:
+      - sensor.ipem_s3ai_dma_valid_frames
+      - sensor.ipem_s3ai_dma_expected_frames
+      - sensor.ipem_s3ai_dma_short_frames
+  - type: history-graph
+    title: Register test speed
+    hours_to_show: 12
+    entities:
+      - sensor.ipem_s3ai_register_register_transactions_per_second
+      - sensor.ipem_s3ai_register_register_failed_pairs
+  - type: history-graph
+    title: Meter voltages
+    hours_to_show: 12
+    entities:
+      - sensor.ipem_s3ai_register_v1_rms
+      - sensor.ipem_s3ai_register_v2_rms
+      - sensor.ipem_s3ai_register_v3_rms
+  - type: history-graph
+    title: Meter currents
+    hours_to_show: 12
+    entities:
+      - sensor.ipem_s3ai_register_ct1_rms
+      - sensor.ipem_s3ai_register_ct2_rms
+      - sensor.ipem_s3ai_register_ct3_rms
+      - sensor.ipem_s3ai_register_ct4_rms

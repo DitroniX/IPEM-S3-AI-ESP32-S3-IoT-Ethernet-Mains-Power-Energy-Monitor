@@ -1,0 +1,107 @@
+{
+  "frames": 1600,
+  "assumed_sample_rate_hz": 8000,
+  "duration_s": 0.2,
+  "voltage_ac_rms_counts": 2040605.988379547,
+  "current_ac_rms_counts": 63.52934968567186,
+  "voltage_frequency_estimate_hz": 50.08970948507816,
+  "voltage_thd_estimate_percent": 6.919114227177245,
+  "voltage_harmonics": [
+    {
+      "order": 1,
+      "frequency_hz": 50.08970948507816,
+      "peak_adc_counts": 2878638.8481535013,
+      "percent_of_fundamental": 100.0
+    },
+    {
+      "order": 2,
+      "frequency_hz": 100.17941897015632,
+      "peak_adc_counts": 75620.17190544172,
+      "percent_of_fundamental": 2.6269419643922394
+    },
+    {
+      "order": 3,
+      "frequency_hz": 150.26912845523447,
+      "peak_adc_counts": 118832.30363787954,
+      "percent_of_fundamental": 4.128072672753108
+    },
+    {
+      "order": 4,
+      "frequency_hz": 200.35883794031264,
+      "peak_adc_counts": 34864.44630019766,
+      "percent_of_fundamental": 1.2111434653416635
+    },
+    {
+      "order": 5,
+      "frequency_hz": 250.4485474253908,
+      "peak_adc_counts": 130489.91853056749,
+      "percent_of_fundamental": 4.533042365292543
+    },
+    {
+      "order": 6,
+      "frequency_hz": 300.53825691046893,
+      "peak_adc_counts": 21810.932259302277,
+      "percent_of_fundamental": 0.7576821341549278
+    },
+    {
+      "order": 7,
+      "frequency_hz": 350.6279663955471,
+      "peak_adc_counts": 21788.776342695397,
+      "percent_of_fundamental": 0.7569124677335531
+    },
+    {
+      "order": 8,
+      "frequency_hz": 400.7176758806253,
+      "peak_adc_counts": 5921.091129905401,
+      "percent_of_fundamental": 0.20569065597455813
+    },
+    {
+      "order": 9,
+      "frequency_hz": 450.80738536570345,
+      "peak_adc_counts": 8879.74848746188,
+      "percent_of_fundamental": 0.30847039020395983
+    },
+    {
+      "order": 10,
+      "frequency_hz": 500.8970948507816,
+      "peak_adc_counts": 12812.098385553762,
+      "percent_of_fundamental": 0.44507487953106945
+    },
+    {
+      "order": 11,
+      "frequency_hz": 550.9868043358598,
+      "peak_adc_counts": 13271.430352659967,
+      "percent_of_fundamental": 0.46103144759450826
+    },
+    {
+      "order": 12,
+      "frequency_hz": 601.0765138209379,
+      "peak_adc_counts": 5011.411488225038,
+      "percent_of_fundamental": 0.17408962195586294
+    },
+    {
+      "order": 13,
+      "frequency_hz": 651.166223306016,
+      "peak_adc_counts": 8904.287300289918,
+      "percent_of_fundamental": 0.3093228352004476
+    },
+    {
+      "order": 14,
+      "frequency_hz": 701.2559327910942,
+      "peak_adc_counts": 3716.6376438241937,
+      "percent_of_fundamental": 0.12911093888030536
+    },
+    {
+      "order": 15,
+      "frequency_hz": 751.3456422761724,
+      "peak_adc_counts": 8102.824540878815,
+      "percent_of_fundamental": 0.2814811085481029
+    }
+  ],
+  "calibrated_power_estimates": null,
+  "limitations": [
+    "Nominal sample timing; independent capture continuity must be verified.",
+    "Windowed finite-record harmonic estimates, not a standards-compliant THD measurement.",
+    "CT load was off in the supplied measured example; current harmonics/power are not established."
+  ]
+}

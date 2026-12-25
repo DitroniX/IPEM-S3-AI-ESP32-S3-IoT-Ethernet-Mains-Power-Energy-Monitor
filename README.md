@@ -250,6 +250,10 @@ Buy IPEM S3-AI boards and complete kits directly from the DitroniX website. The 
 
 ------------
 
+## DMA learning examples
+
+[DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) · [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples) · [DMA firmware and PC tools](Code/DMA/) · [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI)
+
 ## Further information
 
 | Project resources | Community and support |

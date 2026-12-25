@@ -1,0 +1,145 @@
+# Dave Williams, DitroniX 2019-2026 (ditronix.net)
+# IPEM S3-AI | ESP32-S3 | ATM90E36A | SPI / DMA waveform examples
+# Development example: verify hardware, timing and calibration before use.
+# Website: https://ditronix.net
+# Project: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor
+# DMA source: https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA
+# DMA basics: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode
+# Examples: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples
+# Home Assistant / ESPHome: https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI
+# Repository licence and notices apply; supplied AS IS.
+
+esphome:
+  name: ipem-s3ai-register
+  friendly_name: IPEM S3AI Register Test
+  includes:
+    - ../common/atm_core.h
+    - esphome_wip.h
+  on_boot:
+    priority: 500
+    then:
+      - lambda: |-
+          wip::ready = wip::meter.begin(0);
+          ESP_LOGI("ipem", "Meter ready: %d; GPIO42: %d", wip::ready, gpio_get_level(ipem::DMA));
+esp32:
+  board: esp32-s3-devkitc-1
+  framework:
+    type: esp-idf
+logger:
+api:
+ota:
+  - platform: esphome
+spi:
+  - id: eth_spi
+    interface: spi2
+    clk_pin: GPIO12
+    mosi_pin: GPIO11
+    miso_pin: GPIO13
+ethernet:
+  type: W5500
+  spi_id: eth_spi
+  cs_pin: GPIO10
+  reset_pin: GPIO15
+  interrupt_pin: GPIO14
+  clock_speed: 20MHz
+# JP9 2-3 LOW. PM0 and PM1 HIGH. No DMA waveform mode.
+# Replace both calibration gains after a reference test; this button changes
+# volatile calibration registers and leaves calibration checksum checking disabled.
+substitutions:
+  vg: "20200"
+  ig: "33500"
+  mains_hz: "50"
+button:
+  - platform: template
+    name: "Register Read Write Test"
+    on_press:
+      - lambda: |-
+          if (wip::ready) ESP_LOGI("ipem", "DMACtrl R/W: %s", wip::meter.rwTest() ? "PASS" : "FAIL");
+  - platform: template
+    name: "Apply WIP Calibration"
+    on_press:
+      - lambda: |-
+          if (wip::ready) ESP_LOGI("ipem", "Config: %d", wip::meter.setupGains(${vg}, ${ig}, ${mains_hz} == 60));
+  - platform: template
+    name: "Register Speed Test"
+    on_press:
+      - lambda: |-
+          wip::register_benchmark();
+          id(reg_rate).publish_state(wip::register_rate);
+          id(reg_errors).publish_state(wip::register_errors);
+interval:
+  - interval: 2s
+    then:
+      - lambda: |-
+          if (!wip::ready) return;
+          wip::readings_ok = wip::meter.readings(wip::volts, wip::amps, wip::neutral, wip::frequency);
+          if (!wip::readings_ok) return;
+          id(v1).publish_state(wip::volts[0]);
+          id(v2).publish_state(wip::volts[1]);
+          id(v3).publish_state(wip::volts[2]);
+          id(i1).publish_state(wip::amps[0]);
+          id(i2).publish_state(wip::amps[1]);
+          id(i3).publish_state(wip::amps[2]);
+          id(i4).publish_state(wip::neutral);
+          id(freq).publish_state(wip::frequency);
+sensor:
+  - platform: template
+    name: "V1 RMS"
+    id: v1
+    unit_of_measurement: "V"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "V2 RMS"
+    id: v2
+    unit_of_measurement: "V"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "V3 RMS"
+    id: v3
+    unit_of_measurement: "V"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "CT1 RMS"
+    id: i1
+    unit_of_measurement: "A"
+    accuracy_decimals: 3
+    update_interval: never
+  - platform: template
+    name: "CT2 RMS"
+    id: i2
+    unit_of_measurement: "A"
+    accuracy_decimals: 3
+    update_interval: never
+  - platform: template
+    name: "CT3 RMS"
+    id: i3
+    unit_of_measurement: "A"
+    accuracy_decimals: 3
+    update_interval: never
+  - platform: template
+    name: "CT4 RMS"
+    id: i4
+    unit_of_measurement: "A"
+    accuracy_decimals: 3
+    update_interval: never
+  - platform: template
+    name: "Line Frequency"
+    id: freq
+    unit_of_measurement: "Hz"
+    accuracy_decimals: 2
+    update_interval: never
+  - platform: template
+    name: "Register Transactions Per Second"
+    id: reg_rate
+    unit_of_measurement: "tx/s"
+    accuracy_decimals: 1
+    update_interval: never
+  - platform: template
+    name: "Register Failed Pairs"
+    id: reg_errors
+    unit_of_measurement: "errors"
+    accuracy_decimals: 0
+    update_interval: never

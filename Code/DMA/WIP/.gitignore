@@ -1,0 +1,15 @@
+.pio/
+.esphome/
+__pycache__/
+*.pyc
+capture_*/
+graphs/
+*.log
+secrets.yaml
+
+# Local handover and raw lab records are not public example files.
+LOCAL_CODEX_HANDOVER.md
+CHAT_HISTORY_SUMMARY.md
+references/
+validation/local-session/
+*.zip
