@@ -1,6 +1,8 @@
 # IPEM S3-AI DMA development examples
 
-## Project files
+## Complete firmware tree
+
+The tree includes the firmware examples, shared code, PC tools, documentation and published test evidence.
 
 <!-- ditronix-project-tree -->
 ```text

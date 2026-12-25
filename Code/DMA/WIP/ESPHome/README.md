@@ -20,7 +20,7 @@ Only reconnect the isolated sensing fixture and power after checking the selecte
 
 ## 2. Prepare and check the firmware
 
-- Keep the `ESPHome/` and `common/` folders together: the YAML files include the shared driver using `../common/`. The [complete DMA firmware tree](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/#project-files) shows the layout.
+- Keep the `ESPHome/` and `common/` folders together: the YAML files include the shared driver using `../common/`. The [complete DMA firmware tree](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/#complete-firmware-tree) shows the layout.
 - Review the pin assignments and the [SPI/DMA mode-control notes](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/docs/_files/JP9_MODE_CONTROL.md/) for your board.
 - Configure the network settings, required credentials, Home Assistant API authentication and OTA authentication for your installation.
 - Validate the chosen YAML and compile it before uploading. Install one firmware at a time, matching its JP9 policy to the hardware setup.
