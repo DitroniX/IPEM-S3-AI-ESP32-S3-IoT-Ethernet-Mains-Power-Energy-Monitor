@@ -2,13 +2,17 @@
 
 **Example suite 0.1.0-wip.1.** The firmware prints its version at startup; send `version` to check it. [Release notes](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Code/DMA/VERSION.md).
 
-[DMA Basics and jumper setup](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) Â· [DMA source code](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA) Â· [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI)
+[DMA Basics and jumper setup](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) · [DMA source code](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA) · [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI)
 
 These examples help you prove normal SPI communication, switch to ATM waveform output, inspect actual samples and return to register access. **Development examples, not a production or calibrated meter.** Begin with the CT load off.
 
 ## 1. Check the hardware
 
-Follow [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode): with every supply disconnected, select **PM0 and PM1 High / Normal mode, pins 1â€“2 on both**, and **remove JP9 completely**, leaving all three pins open. Only then reconnect the isolated voltage-sense fixture and USB.
+> **Power off. Set jumpers. Reconnect last.**
+>
+> With **every supply disconnected**, set **both PM0 and PM1 High / Normal mode (pins 1-2 on both)**, and **remove JP9 completely**, leaving its three pins open.
+>
+> **Only after both checks are complete, reconnect the isolated low-voltage sensing fixture and USB.** See [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) for the visual setup guide.
 
 The first bench session used the IPEM S3-AI with an ESP32-S3, detected 16 MB flash, JP9 removed, voltage sensing connected and no CT current. The generic PlatformIO board definition uses an 8 MB flash layout, which uses part of that fitted flash. No PSRAM is required by this example.
 
@@ -39,7 +43,7 @@ speed
 
 On 25 December 2026, all seven SPI settings from 50 kHz to 1 MHz returned zero failed pairs. The displayed transaction rate rose from about 2,137 to 16,458 transactions/s. Requested SPI clock and useful transaction throughput are different quantities; measure physical clock timing separately when required.
 
-`regs` prints uncalibrated register values. This fixture reported roughly 317â€“319 V, 50.1 Hz and 0.001 A per unloaded current channel. These are observations of the current configuration, **not a reference voltage measurement or an accuracy claim**. Establish suitable gains with the actual transformer, CTs and a reference instrument before using engineering units. The optional `init <voltage gain> <current gain> <50|60>` command is a development configuration helper.
+`regs` prints uncalibrated register values. This fixture reported roughly 317–319 V, 50.1 Hz and 0.001 A per unloaded current channel. These are observations of the current configuration, **not a reference voltage measurement or an accuracy claim**. Establish suitable gains with the actual transformer, CTs and a reference instrument before using engineering units. The optional `init <voltage gain> <current gain> <50|60>` command is a development configuration helper.
 
 ## 4. Capture a voltage/current pair
 
@@ -69,7 +73,7 @@ DMACtrl R/W/restore PASS
 | `0,0` | Short frames; nonzero padding errors |
 | `8000.730,512.047` | Received frames/s; payload kbit/s |
 | `192112` | Accepted payload bytes |
-| `0,0,0` | UDP bytes sent; queue drops; send errors â€” UDP was disabled |
+| `0,0,0` | UDP bytes sent; queue drops; send errors — UDP was disabled |
 | `1,1` | Format check passed; DMACtrl/SPI restoration passed |
 
 Small frame-count differences arise from start/stop boundaries and measured-window timing. A near-8 kHz rate and zero detected framing errors do not independently establish that every ADC sample was captured. Use external CS counting and clock observation for a lossless-capture claim.
@@ -109,18 +113,18 @@ regs
 
 | Profile tested | Format | Measured frames/s, approximately | Measured payload, approximately |
 |---|---|---:|---:|
-| Pair: I1, V1 | 2 Ã— 32 bits | 8,001 | 512 kbit/s |
-| Single: I4, I1, V1, I2, I3 | 5 Ã— 32 bits, 10 seconds | 8,001 | 1,280 kbit/s |
-| Split: I1/V1, I2/V2 | 4 Ã— 32 bits | 8,001 | 1,024 kbit/s |
-| Neutral: I4, V1 | 2 Ã— 32 bits | 8,001 | 512 kbit/s |
-| Three: I1/V1, I2/V2, I3/V3 | 6 Ã— 24 bits | 8,000 | 1,152 kbit/s |
-| All seven inputs | 7 Ã— 24 bits | 8,001 | 1,344 kbit/s |
+| Pair: I1, V1 | 2 × 32 bits | 8,001 | 512 kbit/s |
+| Single: I4, I1, V1, I2, I3 | 5 × 32 bits, 10 seconds | 8,001 | 1,280 kbit/s |
+| Split: I1/V1, I2/V2 | 4 × 32 bits | 8,001 | 1,024 kbit/s |
+| Neutral: I4, V1 | 2 × 32 bits | 8,001 | 512 kbit/s |
+| Three: I1/V1, I2/V2, I3/V3 | 6 × 24 bits | 8,000 | 1,152 kbit/s |
+| All seven inputs | 7 × 24 bits | 8,001 | 1,344 kbit/s |
 
 Passing runs had zero detected short/padding errors and successful SPI restoration. These are selected unloaded bench runs, not a guarantee for every board, fixture, duration or network workload. Profiles select channels, not physical wiring. Three voltage inputs in this fixture do not prove a three-phase installation or phase relationships.
 
-**Practical receiver limit:** six channels in 32-bit slots at divider 4 produced many short frames. Pair capture at divider 14 did too. Both occupy about 117.2 Âµs of a 125 Âµs frame window, leaving only about 7.8 Âµs for receiver rearming. The example now reserves at least 15 Âµs as a receiver timing budget; that is a measured-software guard, not a new ATM datasheet requirement. It rejects those combinations and recommends 24-bit slots or a faster valid clock. The exact failure mechanism still needs external timing analysis.
+**Practical receiver limit:** six channels in 32-bit slots at divider 4 produced many short frames. Pair capture at divider 14 did too. Both occupy about 117.2 µs of a 125 µs frame window, leaving only about 7.8 µs for receiver rearming. The example now reserves at least 15 µs as a receiver timing budget; that is a measured-software guard, not a new ATM datasheet requirement. It rejects those combinations and recommends 24-bit slots or a faster valid clock. The exact failure mechanism still needs external timing analysis.
 
-The pair sweep passed dividers 4â€“13, approximately 1.6384 MHz down to 585.1 kHz requested SCLK. Payload stayed near 512 kbit/s because the ADC group cadence stayed near 8 kHz. The guarded sweep skips dividers 14 and 15 and stops if a tested capture fails.
+The pair sweep passed dividers 4–13, approximately 1.6384 MHz down to 585.1 kHz requested SCLK. Payload stayed near 512 kbit/s because the ADC group cadence stayed near 8 kHz. The guarded sweep skips dividers 14 and 15 and stops if a tested capture fails.
 
 32-bit aligned captures use ESP32 receive GDMA. The 18-byte three-phase and 21-byte all-channel formats use the SPI FIFO while still receiving the ATM's DMA stream.
 
@@ -132,7 +136,7 @@ The supplied Python analysis example works on the saved raw CSV:
 python analyze_waveform.py capture_serial/waveforms.csv --out analysis --plot
 ```
 
-It removes the record's mean, calculates AC RMS in ADC counts, estimates voltage frequency from positive zero crossings and calculates windowed voltage harmonic amplitudes. Results go to `analysis.json`, `voltage_harmonics.csv` and a plot. This 1,600-frame bench record gave a frequency estimate of **50.09 Hz** using nominal 8 kHz timing; its illustrative voltage THD estimate over harmonics 2â€“15 was about **6.92%**.
+It removes the record's mean, calculates AC RMS in ADC counts, estimates voltage frequency from positive zero crossings and calculates windowed voltage harmonic amplitudes. Results go to `analysis.json`, `voltage_harmonics.csv` and a plot. This 1,600-frame bench record gave a frequency estimate of **50.09 Hz** using nominal 8 kHz timing; its illustrative voltage THD estimate over harmonics 2–15 was about **6.92%**.
 
 This short-record estimate is not a calibrated, standards-compliant THD measurement and is not the same as reading the ATM's THD register. It describes the voltage-sensing fixture in this capture. More record length, verified sampling continuity and appropriate instrumentation are needed for stronger conclusions. Current harmonics and power cannot be validated from the unloaded CT noise.
 
