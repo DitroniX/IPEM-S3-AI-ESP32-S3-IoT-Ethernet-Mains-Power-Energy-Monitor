@@ -1,5 +1,7 @@
 # IPEM S3-AI DMA development examples
 
+**New to the tools?** Follow [Computer Setup](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Computer-Setup) for Windows installation, Mac differences, the ZIP download and your first SPI check. It distinguishes computer terminal commands from board commands.
+
 ## Complete firmware tree
 
 The tree includes the firmware examples, shared code, PC tools, documentation and published test evidence.
@@ -12,6 +14,7 @@ WIP/
 │   └── version.h
 ├── docs/
 │   ├── CODE_TOUR.md
+│   ├── COMPUTER_SETUP.md
 │   ├── ENCODING_AND_GRAPHICS_RULES.md
 │   ├── GETTING_STARTED_DMA.md
 │   ├── JP9_MODE_CONTROL.md
@@ -49,6 +52,7 @@ WIP/
 │   ├── analyze_waveform.py
 │   ├── graphs.py
 │   ├── nilm.py
+│   ├── README.md
 │   ├── receive.py
 │   ├── requirements.txt
 │   ├── serial_capture.py

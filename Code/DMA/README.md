@@ -1,5 +1,8 @@
 # DMA examples — IPEM S3-AI
 
+- [Set up your computer](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Computer-Setup) — start with a Windows PC or Mac and no development software.
+- [Download DMA tools and examples (ZIP)](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/IPEM-S3AI-DMA.zip) — DMA firmware, shared code, PC tools and instructions in one self-contained development section. Keep its folders together.
+
 ## Complete firmware tree
 
 The tree includes the firmware examples, shared code, PC tools, documentation and published test evidence.
@@ -13,6 +16,7 @@ DMA/
 │   │   └── version.h
 │   ├── docs/
 │   │   ├── CODE_TOUR.md
+│   │   ├── COMPUTER_SETUP.md
 │   │   ├── ENCODING_AND_GRAPHICS_RULES.md
 │   │   ├── GETTING_STARTED_DMA.md
 │   │   ├── JP9_MODE_CONTROL.md
@@ -50,6 +54,7 @@ DMA/
 │   │   ├── analyze_waveform.py
 │   │   ├── graphs.py
 │   │   ├── nilm.py
+│   │   ├── README.md
 │   │   ├── receive.py
 │   │   ├── requirements.txt
 │   │   ├── serial_capture.py

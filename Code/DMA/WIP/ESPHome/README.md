@@ -1,5 +1,7 @@
 # DMA ESPHome development examples
 
+**New to the tools?** Follow [Computer Setup](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Computer-Setup) for Windows installation, Mac differences, the ZIP download and your first SPI check. It distinguishes computer terminal commands from board commands.
+
 These are development examples for exploring IPEM S3-AI DMA with ESPHome. Begin with [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode), then review the [measured Arduino-framework tests](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples).
 
 The [Home Assistant overview](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) explains how these examples fit into an integration.

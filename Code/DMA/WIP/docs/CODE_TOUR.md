@@ -1,5 +1,7 @@
 # Understanding and adapting the DMA examples
 
+**New to the tools?** Follow [Computer Setup](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Computer-Setup) for Windows installation, Mac differences, the ZIP download and your first SPI check. It distinguishes computer terminal commands from board commands.
+
 Start with [DMA Basics and the hardware graphics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode), then follow [Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples). The examples are development code, with comments explaining the configuration, data path and limits.
 
 ## Start with SPI, capture DMA, then check SPI again
