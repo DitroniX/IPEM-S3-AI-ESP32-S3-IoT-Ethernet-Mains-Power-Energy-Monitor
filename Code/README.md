@@ -20,11 +20,11 @@ The ESP32-S3 runs the application and interface checks while the ATM90E36A provi
 
 ## Reference documents
 
-- [Board devices and functions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
-- [CT clamps](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps)
-- [Rogowski coils](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
-- [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
-- [ATM90E36A register reference](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-Registers)
+- [Board devices and functions](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions)
+- [CT clamps](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E36A firmware example values](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-firmware-example-values)
+- [ATM90E36A register reference](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Registers)
 
 <!-- ditronix-code-index -->
 ## Example index

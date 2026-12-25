@@ -54,7 +54,7 @@ WIP/
 ```
 <!-- /ditronix-project-tree -->
 
-**Example suite version: 0.1.0-wip.1.** Send `version` to read the firmware identifier. See [release notes](../VERSION.md).
+**Example suite version: 0.1.0-wip.1.** Send `version` to read the firmware identifier. See [release notes](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/_files/VERSION.md/).
 
 Learn the hardware setup in [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode), then follow [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples). The **S3 repository is the home for all DMA firmware**; [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) links here rather than duplicating it.
 
@@ -129,13 +129,13 @@ python analyze_waveform.py capture_serial/waveforms.csv --out analysis --plot
 - **Receive input:** valid `PIN_DIR_SEL=0` data was observed on ATM SDO/GPIO5. It feeds the ESP SPI-slave MOSI input; ESP MISO output is disabled. Receiving on GPIO6 produced constant samples and padding errors.
 - **Receiver timing:** pair dividers 4-13 passed. Divider 14 and six-channel 32-bit capture at divider 4 produced many short frames. This example reserves at least 15 microseconds for receiver rearming; unsupported combinations are rejected or skipped. This software budget is not an ATM datasheet limit. Use `cap24 three 4 3 0` for the tested six-channel format.
 - **Sweep handling:** skip unsupported combinations and stop if an attempted capture fails.
-- **Evidence:** raw-frame previews, a complete serial waveform export, measured plots and [lab validation](validation/LAB_VALIDATION_2026-12-25.md).
+- **Evidence:** raw-frame previews, a complete serial waveform export, measured plots and [lab validation](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/validation/_files/LAB_VALIDATION_2026-12-25.md/).
 
 32-bit aligned frames use ESP receive GDMA. Three-phase 18-byte and seven-channel 21-byte frames use the SPI FIFO while receiving the ATM DMA stream. Near-8 kHz rate and zero framing errors do not independently prove lossless capture. Probe CS/SCLK and verify continuity for that claim.
 
 ## Ethernet and ESPHome follow-on examples
 
-Start `python receive.py --out capture_lab --seconds 120` on the PC, use `net <PC IPv4>` on the board and select a capture ending in `1`. The destination is UDP 5000. `eth 10` sends synthetic network-test data. See [protocol notes](docs/PROTOCOL.md). Network throughput has not yet been physically tested in this session.
+Start `python receive.py --out capture_lab --seconds 120` on the PC, use `net <PC IPv4>` on the board and select a capture ending in `1`. The destination is UDP 5000. `eth 10` sends synthetic network-test data. See [protocol notes](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/docs/_files/PROTOCOL.md/). Network throughput has not yet been physically tested in this session.
 
 The three ESPHome YAML policies share the driver. Earlier handover builds compiled; the corrected shared core has **not** yet been recompiled and physically tested under ESPHome. Configure credentials and API/OTA authentication for your installation. Flash one firmware at a time. The dashboard is for diagnostics, not recording 8 kHz raw samples.
 

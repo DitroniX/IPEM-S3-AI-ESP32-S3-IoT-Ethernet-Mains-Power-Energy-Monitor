@@ -1,8 +1,8 @@
 # DMA Examples and Testing
 
-**Example suite 0.1.0-wip.1.** The firmware prints its version at startup; send `version` to check it. [Release notes](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/blob/main/Code/DMA/VERSION.md).
+**Example suite 0.1.0-wip.1.** The firmware prints its version at startup; send `version` to check it. [Release notes](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/_files/VERSION.md/).
 
-[DMA Basics and jumper setup](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) · [DMA source code](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA) · [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI)
+[DMA Basics and jumper setup](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) · [DMA source code](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/) · [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI)
 
 These examples help you prove normal SPI communication, switch to ATM waveform output, inspect actual samples and return to register access. **Development examples, not a production or calibrated meter.** Begin with the CT load off.
 
@@ -186,7 +186,7 @@ The script also contains optional real-power, apparent-power, power-factor and c
 
 ## 8. Ethernet capture and ESPHome
 
-The included UDP receiver and W5500 code provide a further example. Set `net <PC IPv4>` and use captures ending in `1` to stream to UDP port 5000; see the [code README](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA/WIP). `eth` sends synthetic network-test bytes, not ATM samples. Ethernet throughput has not yet been physically validated in this session.
+The included UDP receiver and W5500 code provide a further example. Set `net <PC IPv4>` and use captures ending in `1` to stream to UDP port 5000; see the [code README](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/). `eth` sends synthetic network-test bytes, not ATM samples. Ethernet throughput has not yet been physically validated in this session.
 
 The [Home Assistant/ESPHome DMA page](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) explains its integration role and links to the same S3 firmware source. ESPHome variants are provided for development; the corrected shared core has not yet been physically tested under ESPHome. Home Assistant diagnostic entities are not an 8 kHz waveform recorder.
 
