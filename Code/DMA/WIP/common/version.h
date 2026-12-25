@@ -12,4 +12,7 @@
  * Repository licence and notices apply; supplied AS IS.
  */
 #pragma once
+// Single shared firmware identifier printed by Arduino and ESPHome logs.
+// Keep YAML project.version and release notes aligned for a firmware release;
+// this is independent of board revision and framework/library versions.
 #define IPEM_DMA_VERSION "0.1.0-wip.1"

@@ -18,6 +18,9 @@ from pathlib import Path
 import numpy as np
 
 
+# Input: matching raw voltage/current arrays and assumed samples/s. Optional
+# vscale (V/count) and iscale (A/count, including polarity) must be supplied
+# together. Output: a JSON-ready result; no calibration factors are invented.
 def analyze(voltage, current, rate, vscale=None, iscale=None, harmonics=15):
     v = np.asarray(voltage, dtype=float)
     i = np.asarray(current, dtype=float)
@@ -25,8 +28,13 @@ def analyze(voltage, current, rate, vscale=None, iscale=None, harmonics=15):
         raise ValueError("Need matching finite voltage/current samples, at least 128 frames")
     if not np.isfinite(rate) or rate <= 0:
         raise ValueError("Sample rate must be positive and finite")
+    # Remove record DC offsets before AC RMS, zero crossings and harmonics.
+    # This does not correct clipping, transformer distortion or phase error.
     v = v-v.mean()
     i = i-i.mean()
+    # Use positive-going voltage crossings with linear interpolation between samples.
+    # Retain only candidate periods in the 40-70 Hz band; short/noisy records can fail.
+    # This is an illustrative estimate, not the ATM frequency register.
     indices = np.flatnonzero((v[:-1] <= 0) & (v[1:] > 0))
     crossings = indices-v[indices]/(v[indices+1]-v[indices])
     periods = np.diff(crossings)
@@ -34,6 +42,9 @@ def analyze(voltage, current, rate, vscale=None, iscale=None, harmonics=15):
     if len(periods) < 2:
         raise ValueError("Could not establish a 40–70 Hz voltage period from this capture")
     frequency = float(rate/np.mean(periods))
+    # Hann-window the finite record to reduce spectral leakage. Evaluate at the
+    # estimated fundamental and its multiples, stopping before the Nyquist limit.
+    # Amplitudes are peak ADC counts; this is not a standards-compliant THD method.
     window = np.hanning(len(v))
     times = np.arange(len(v))/rate
     harmonic_rows = []
@@ -43,9 +54,13 @@ def analyze(voltage, current, rate, vscale=None, iscale=None, harmonics=15):
         amplitude = abs(2*np.sum(v*window*np.exp(-2j*np.pi*frequency*order*times))/window.sum())
         harmonic_rows.append({"order": order, "frequency_hz": order*frequency,
                               "peak_adc_counts": float(amplitude)})
+    # Report each harmonic relative to the estimated fundamental amplitude.
+    # THD below sums available orders 2..harmonics; it is not a full-band noise metric.
     fundamental = harmonic_rows[0]["peak_adc_counts"]
     for row in harmonic_rows:
         row["percent_of_fundamental"] = 100*row["peak_adc_counts"]/fundamental
+    # AC RMS is sqrt(mean(x^2)) after DC removal. Do not substitute peak/sqrt(2)
+    # when the measured waveform is distorted.
     vrms, irms = float(np.sqrt(np.mean(v*v))), float(np.sqrt(np.mean(i*i)))
     result = {"frames": len(v), "assumed_sample_rate_hz": rate,
               "duration_s": len(v)/rate, "voltage_ac_rms_counts": vrms,
@@ -54,13 +69,18 @@ def analyze(voltage, current, rate, vscale=None, iscale=None, harmonics=15):
               "voltage_harmonics": harmonic_rows, "calibrated_power_estimates": None,
               "limitations": ["Nominal sample timing; independent capture continuity must be verified.",
                               "Windowed finite-record harmonic estimates, not a standards-compliant THD measurement.",
-                              "CT load was off in the supplied measured example; current harmonics/power are not established."]}
+                              "Load conditions and calibration must be recorded independently; this script does not establish them."]}
+    # Keep engineering-unit power disabled unless both calibrated scales exist.
+    # A negative current factor can correct verified CT polarity; zero is invalid.
     if (vscale is None) != (iscale is None):
         raise ValueError("Provide both calibrated scale factors, or omit both")
     if vscale is not None:
         if not np.isfinite(vscale) or not np.isfinite(iscale) or vscale <= 0 or iscale == 0:
             raise ValueError("Use a positive finite V/count factor and nonzero finite A/count factor")
         v, i = v*vscale, i*iscale
+        # Instantaneous-product mean gives real W; RMS product gives apparent VA.
+        # Their ratio is total power factor, including distortion. Gain, polarity,
+        # offset and phase calibration are prerequisites; unloaded noise proves none.
         real = float(np.mean(v*i))
         apparent = float(np.sqrt(np.mean(v*v)*np.mean(i*i)))
         result["calibrated_power_estimates"] = {"voltage_ac_rms_v": vrms*vscale,
@@ -71,6 +91,9 @@ def analyze(voltage, current, rate, vscale=None, iscale=None, harmonics=15):
     return result
 
 
+# USER OPTIONS: choose CSV channel columns and nominal sample rate. Optional
+# --voltage-scale/--current-scale enable physical power estimates only after
+# independent calibration; omit them to keep honest raw-count diagnostics.
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("csv", type=Path)
@@ -92,6 +115,8 @@ def main():
         writer = csv.DictWriter(handle, fieldnames=result["voltage_harmonics"][0].keys())
         writer.writeheader()
         writer.writerows(result["voltage_harmonics"])
+    # Static harmonic chart describes this particular captured sensing waveform.
+    # Do not interpret the supplied unloaded example as current-load validation.
     if args.plot:
         import matplotlib
         matplotlib.use("Agg")

@@ -11,15 +11,22 @@
 # Repository licence and notices apply; supplied AS IS.
 
 # Paste into a manual Lovelace dashboard card; confirm the entity IDs after adoption.
+# This is a Lovelace card, not firmware YAML. Paste it into a manual dashboard
+# and replace entity IDs with those created by your chosen ESPHome node.
+# These history graphs show slow diagnostics, not the 8 kHz waveform.
 type: vertical-stack
 cards:
   - type: history-graph
+    # Frame/s and kbit/s track different quantities; compare trends and units,
+    # not the visual height of unlike series.
     title: DMA waveform capture speed
     hours_to_show: 12
     entities:
       - sensor.ipem_s3ai_dma_dma_frames_per_second
       - sensor.ipem_s3ai_dma_dma_payload_rate
   - type: history-graph
+    # Expected is nominal; valid/short counts help diagnose reception but cannot
+    # independently certify that every ADC sample arrived.
     title: Frame integrity
     hours_to_show: 12
     entities:
@@ -27,12 +34,14 @@ cards:
       - sensor.ipem_s3ai_dma_expected_frames
       - sensor.ipem_s3ai_dma_short_frames
   - type: history-graph
+    # Register-test entities belong to the register firmware node in this example.
     title: Register test speed
     hours_to_show: 12
     entities:
       - sensor.ipem_s3ai_register_register_transactions_per_second
       - sensor.ipem_s3ai_register_register_failed_pairs
   - type: history-graph
+    # Voltage values come from meter registers and require sensing-chain calibration.
     title: Meter voltages
     hours_to_show: 12
     entities:
@@ -40,6 +49,7 @@ cards:
       - sensor.ipem_s3ai_register_v2_rms
       - sensor.ipem_s3ai_register_v3_rms
   - type: history-graph
+    # Current values require the correct CT calibration and channel mapping.
     title: Meter currents
     hours_to_show: 12
     entities:

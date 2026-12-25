@@ -1,5 +1,10 @@
+# Install with python -m pip install -r requirements.txt in your chosen Python
+# environment. numpy provides numerical arrays and waveform calculations.
 numpy
+# Creates static waveform/harmonic/throughput PNGs without requiring a desktop.
 matplotlib
+# Optional NILM model-comparison workflow; not needed merely to capture serial data.
 scikit-learn
 
+# USB-UART capture helper. Set the actual board COM port and close other monitors.
 pyserial>=3.5

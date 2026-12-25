@@ -9,6 +9,8 @@ import json
 from pathlib import Path
 import re
 
+# Publication scan scope: inspect text/source files, leaving binary downloads
+# unchanged. Skip build caches and private/local-session evidence directories.
 TEXT_SUFFIXES = {".md", ".html", ".htm", ".txt", ".yaml", ".yml", ".json", ".py", ".ini", ".h", ".cpp", ".css", ".js", ".mjs", ".xml"}
 SKIP = {".git", ".pio", ".esphome", "node_modules", "__pycache__", "local-session", "references"}
 # Escapes keep the checker itself free of the damaged character sequences.
@@ -17,6 +19,9 @@ CONT = "[" + re.escape(CONTINUATIONS) + "]"
 BAD = re.compile(r"[\u00c2-\u00df]" + CONT + r"|[\u00e0-\u00ef]" + CONT + r"{2}|[\u00f0-\u00f4]" + CONT + r"{3}|\u00e2\u20ac|\ufffd")
 
 
+# Return (number checked, findings) for one file or directory. Decode as UTF-8
+# with an optional BOM, then inspect HTML-unescaped text so entity-encoded
+# mojibake cannot pass by hiding behind otherwise valid UTF-8 bytes.
 def scan(root):
     if not root.exists():
         raise FileNotFoundError(root)
@@ -37,6 +42,8 @@ def scan(root):
     return checked, errors
 
 
+# Normal mode fails publication on findings. --report-only records the wider,
+# separately scoped audit; missing paths and unexpected read errors still fail.
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("paths", nargs="+", type=Path)

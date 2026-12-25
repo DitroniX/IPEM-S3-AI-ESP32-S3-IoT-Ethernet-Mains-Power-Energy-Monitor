@@ -10,16 +10,26 @@
 # Home Assistant / ESPHome: https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI
 # Repository licence and notices apply; supplied AS IS.
 
+# DEVELOPMENT STATUS: corrected ESPHome integration has not yet been recompiled
+# or physically validated. Hardware policies must match JP9 before boot.
+# Keep this folder beside ../common so the local include paths remain valid.
 esphome:
   project:
     name: ditronix.ipem-s3ai-dma-switchable
     version: "0.1.0-wip.1"
+  # USER SETTING: choose a unique node name if testing more than one board.
+  # Changing it may change Home Assistant entity IDs used by the example dashboard.
   name: ipem-s3ai-switchable
   friendly_name: IPEM S3AI Switchable
+  # Shared version and bus driver are included locally, not downloaded by YAML.
+  # esphome_wip.h bridges template actions to that same driver.
   includes:
     - ../common/version.h
     - ../common/atm_core.h
     - esphome_wip.h
+  # Initialise the selected bus policy and log its version/status. ready=1 is
+  # not a meter-response or calibration certificate; use the register test first
+  # where the chosen policy permits ordinary SPI.
   on_boot:
     priority: 500
     then:
@@ -27,20 +37,31 @@ esphome:
           ESP_LOGI("ipem", "DMA example version %s", IPEM_DMA_VERSION);
           wip::ready = wip::meter.begin(2);
           ESP_LOGI("ipem", "Meter ready: %d; GPIO42: %d", wip::ready, gpio_get_level(ipem::DMA));
+# Generic ESP32-S3 target. Review the actual board flash/build settings before
+# changing them; the firmware does not require PSRAM for capture buffers.
 esp32:
   board: esp32-s3-devkitc-1
   framework:
     type: esp-idf
+# Logs are for status/results; printing per-sample data in the receive loop
+# would disturb timing. PC tools, not Home Assistant history, retain raw samples.
 logger:
+# USER CONFIGURATION: set Home Assistant API authentication/encryption and
+# OTA authentication for your installation using your ESPHome version.
+# These development examples do not supply your credentials or secrets.
 api:
 ota:
   - platform: esphome
+# W5500 Ethernet owns SPI2. Do not place the meter on this ESPHome SPI bus: its
+# shared driver owns SPI3 and changes bus role during switched capture.
 spi:
   - id: eth_spi
     interface: spi2
     clk_pin: GPIO12
     mosi_pin: GPIO11
     miso_pin: GPIO13
+# Board-specific W5500 pins and requested Ethernet SPI clock. Ethernet itself
+# is separate from the ATM DMA serial clock; changing one does not change the other.
 ethernet:
   type: W5500
   spi_id: eth_spi
@@ -49,6 +70,10 @@ ethernet:
   interrupt_pin: GPIO14
   clock_speed: 20MHz
 # JP9 MUST BE REMOVED. PM0 and PM1 High. Arm only after physical verification.
+# Profile chooses enabled ADC channels, not physical wiring. matching_default
+# selects six packed 24-bit inputs for a passive-format comparison. three uses
+# 32-bit slots and is currently rejected by the measured receiver-margin guard;
+# all automatically uses 24-bit slots. Keep those limits when adapting profiles.
 select:
   - platform: template
     name: "DMA Phase Profile"
@@ -56,6 +81,8 @@ select:
     optimistic: true
     initial_option: pair
     options: [pair, single, split, three, neutral, all, matching_default]
+# Template buttons launch explicit tests; they do not continuously stream ADC
+# samples to Home Assistant. Do not overlap register actions with DMA capture.
 button:
   - platform: template
     name: "Arm Removed JP9"
@@ -85,6 +112,9 @@ button:
           if (profile == "matching_default") { wip::start_capture(0x3f,3,4); return; }
           for (auto p : ipem::PROFILES)
             if (profile == p.name) wip::start_capture(p.mask,p.mask==0x7f?3:4,4);
+# Publish slow diagnostic updates in the ESPHome loop. The worker signals when
+# a capture result is complete; update_interval: never below prevents independent
+# sensor polling from competing for the same SPI interface.
 interval:
   - interval: 1s
     then:
@@ -109,140 +139,166 @@ interval:
           id(raw_i3).publish_state((s.ok && (wip::cap_mask & ipem::CH[5])) ? s.rms(5) : NAN);
           id(raw_v3).publish_state((s.ok && (wip::cap_mask & ipem::CH[6])) ? s.rms(6) : NAN);
           id(raw_i4).publish_state((s.ok && (wip::cap_mask & ipem::I4)) ? s.rms(0) : NAN);
+# Template entities expose results already collected by the code. An entity ID
+# is an internal YAML reference; its generated Home Assistant name may differ.
+# Raw AC RMS counts and nominal V/A register readings are different quantities.
 sensor:
   - platform: template
+    # Measured accepted frames/s over the capture/drain window, nominally near 8000.
     name: "DMA Frames per Second"
     id: frame_rate
     unit_of_measurement: "frames/s"
     accuracy_decimals: 1
     update_interval: never
   - platform: template
+    # Accepted ADC payload in decimal kbit/s, excluding network/protocol overhead.
     name: "DMA Payload Rate"
     id: payload_rate
     unit_of_measurement: "kbps"
     accuracy_decimals: 2
     update_interval: never
   - platform: template
+    # Nominal estimate from elapsed time * 8000; not an independent ADC/CS counter.
     name: "Expected Frames"
     id: expected
     unit_of_measurement: "frames"
     accuracy_decimals: 0
     update_interval: never
   - platform: template
+    # Frames with the expected transaction length; review all error counters too.
     name: "Valid Frames"
     id: valid
     unit_of_measurement: "frames"
     accuracy_decimals: 0
     update_interval: never
   - platform: template
+    # Count of received transactions whose bit length differed from the profile.
     name: "Short Frames"
     id: shorts
     unit_of_measurement: "frames"
     accuracy_decimals: 0
     update_interval: never
   - platform: template
+    # Accepted/nominal expected percentage. This is not proof of lossless sampling.
     name: "Approximate Frame Recovery"
     id: frame_ratio
     unit_of_measurement: "%"
     accuracy_decimals: 2
     update_interval: never
   - platform: template
+    # I1 raw ADC-count AC RMS after DC removal; no current calibration is applied.
     name: "I1 Raw AC RMS"
     id: raw_i1
     unit_of_measurement: "counts"
     accuracy_decimals: 1
     update_interval: never
   - platform: template
+    # V1 raw ADC-count AC RMS after DC removal; no voltage calibration is applied.
     name: "V1 Raw AC RMS"
     id: raw_v1
     unit_of_measurement: "counts"
     accuracy_decimals: 1
     update_interval: never
   - platform: template
+    # I2 raw counts; an unselected channel is reported as unavailable, not zero load.
     name: "I2 Raw AC RMS"
     id: raw_i2
     unit_of_measurement: "counts"
     accuracy_decimals: 1
     update_interval: never
   - platform: template
+    # V2 raw counts; physical input connections are separate from profile selection.
     name: "V2 Raw AC RMS"
     id: raw_v2
     unit_of_measurement: "counts"
     accuracy_decimals: 1
     update_interval: never
   - platform: template
+    # I3 raw counts; do not relabel as amperes without a verified scale factor.
     name: "I3 Raw AC RMS"
     id: raw_i3
     unit_of_measurement: "counts"
     accuracy_decimals: 1
     update_interval: never
   - platform: template
+    # V3 raw counts; three enabled voltages do not prove a three-phase supply.
     name: "V3 Raw AC RMS"
     id: raw_v3
     unit_of_measurement: "counts"
     accuracy_decimals: 1
     update_interval: never
   - platform: template
+    # Neutral/additional current channel I4, in uncalibrated ADC counts.
     name: "Raw I4 AC RMS"
     id: raw_i4
     unit_of_measurement: "counts"
     accuracy_decimals: 1
     update_interval: never
   - platform: template
+    # Nominal register-scaled V1; accurate volts require the actual sensing-chain gain.
     name: "V1 RMS"
     id: v1
     unit_of_measurement: "V"
     accuracy_decimals: 2
     update_interval: never
   - platform: template
+    # Nominal register-scaled V2; this is not the raw waveform RMS entity.
     name: "V2 RMS"
     id: v2
     unit_of_measurement: "V"
     accuracy_decimals: 2
     update_interval: never
   - platform: template
+    # Nominal register-scaled V3; verify the corresponding voltage input is connected.
     name: "V3 RMS"
     id: v3
     unit_of_measurement: "V"
     accuracy_decimals: 2
     update_interval: never
   - platform: template
+    # Nominal register-scaled I1; current accuracy depends on CT ratio and calibration.
     name: "CT1 RMS"
     id: i1
     unit_of_measurement: "A"
     accuracy_decimals: 3
     update_interval: never
   - platform: template
+    # Nominal register-scaled I2; do not interpret unloaded noise as a useful load.
     name: "CT2 RMS"
     id: i2
     unit_of_measurement: "A"
     accuracy_decimals: 3
     update_interval: never
   - platform: template
+    # Nominal register-scaled I3; CT direction and phase matter for power calculations.
     name: "CT3 RMS"
     id: i3
     unit_of_measurement: "A"
     accuracy_decimals: 3
     update_interval: never
   - platform: template
+    # Nominal register-scaled I4, the neutral/additional current measurement.
     name: "CT4 RMS"
     id: i4
     unit_of_measurement: "A"
     accuracy_decimals: 3
     update_interval: never
   - platform: template
+    # ATM register frequency, in Hz; distinct from the Python waveform estimate.
     name: "Frequency"
     id: freq
     unit_of_measurement: "Hz"
     accuracy_decimals: 2
     update_interval: never
   - platform: template
+    # Register transactions/s, including software overhead; not requested SCLK Hz.
     name: "Register Transactions Per Second"
     id: reg_rate
     unit_of_measurement: "tx/s"
     accuracy_decimals: 1
     update_interval: never
   - platform: template
+    # Failed DMACtrl/echo comparisons, counted per pair of register reads.
     name: "Register Failed Pairs"
     id: reg_errors
     unit_of_measurement: "errors"

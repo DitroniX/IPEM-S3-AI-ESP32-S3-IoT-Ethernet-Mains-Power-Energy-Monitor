@@ -11,3 +11,7 @@ Released: 25 December 2026. First unloaded physical-test baseline; development p
 `common/version.h` supplies the C++ runtime identifier. The firmware prints it at startup and through the `version` command. ESPHome project metadata and startup logging use the same suite version. Every code/configuration example includes the version and project references in its header.
 
 The suite version identifies these examples. It is separate from the hardware revision, ATM identity, PlatformIO platform version, Arduino framework version and ESPHome version. Validation scope is recorded in `WIP/validation/LAB_VALIDATION_2026-12-25.md`.
+
+## Educational refinement of this WIP baseline
+
+Expanded source/configuration comments and a code walkthrough explain the SPI-first workflow and modification points. Added loaded CT1 and rectifier-disconnected waveform examples, a configurable PC plot title and explicit UTF-8 text I/O. The firmware protocol and hardware-control logic remain at the tested 0.1.0-wip.1 baseline.

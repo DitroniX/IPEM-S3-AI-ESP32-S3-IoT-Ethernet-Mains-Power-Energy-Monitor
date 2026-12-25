@@ -10,16 +10,26 @@
 # Home Assistant / ESPHome: https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI
 # Repository licence and notices apply; supplied AS IS.
 
+# DEVELOPMENT STATUS: corrected ESPHome integration has not yet been recompiled
+# or physically validated. Hardware policies must match JP9 before boot.
+# Keep this folder beside ../common so the local include paths remain valid.
 esphome:
   project:
     name: ditronix.ipem-s3ai-register
     version: "0.1.0-wip.1"
+  # USER SETTING: choose a unique node name if testing more than one board.
+  # Changing it may change Home Assistant entity IDs used by the example dashboard.
   name: ipem-s3ai-register
   friendly_name: IPEM S3AI Register Test
+  # Shared version and bus driver are included locally, not downloaded by YAML.
+  # esphome_wip.h bridges template actions to that same driver.
   includes:
     - ../common/version.h
     - ../common/atm_core.h
     - esphome_wip.h
+  # Initialise the selected bus policy and log its version/status. ready=1 is
+  # not a meter-response or calibration certificate; use the register test first
+  # where the chosen policy permits ordinary SPI.
   on_boot:
     priority: 500
     then:
@@ -27,20 +37,31 @@ esphome:
           ESP_LOGI("ipem", "DMA example version %s", IPEM_DMA_VERSION);
           wip::ready = wip::meter.begin(0);
           ESP_LOGI("ipem", "Meter ready: %d; GPIO42: %d", wip::ready, gpio_get_level(ipem::DMA));
+# Generic ESP32-S3 target. Review the actual board flash/build settings before
+# changing them; the firmware does not require PSRAM for capture buffers.
 esp32:
   board: esp32-s3-devkitc-1
   framework:
     type: esp-idf
+# Logs are for status/results; printing per-sample data in the receive loop
+# would disturb timing. PC tools, not Home Assistant history, retain raw samples.
 logger:
+# USER CONFIGURATION: set Home Assistant API authentication/encryption and
+# OTA authentication for your installation using your ESPHome version.
+# These development examples do not supply your credentials or secrets.
 api:
 ota:
   - platform: esphome
+# W5500 Ethernet owns SPI2. Do not place the meter on this ESPHome SPI bus: its
+# shared driver owns SPI3 and changes bus role during switched capture.
 spi:
   - id: eth_spi
     interface: spi2
     clk_pin: GPIO12
     mosi_pin: GPIO11
     miso_pin: GPIO13
+# Board-specific W5500 pins and requested Ethernet SPI clock. Ethernet itself
+# is separate from the ATM DMA serial clock; changing one does not change the other.
 ethernet:
   type: W5500
   spi_id: eth_spi
@@ -51,10 +72,15 @@ ethernet:
 # JP9 2-3 LOW. PM0 and PM1 HIGH. No DMA waveform mode.
 # Replace both calibration gains after a reference test; this button changes
 # volatile calibration registers and leaves calibration checksum checking disabled.
+# EDIT THESE ONLY AFTER REFERENCE CALIBRATION: vg/ig are ATM gain codes,
+# not waveform V/count or A/count factors. mains_hz selects 50/60 Hz mode.
+# The Apply WIP Calibration button changes volatile configuration registers.
 substitutions:
   vg: "20200"
   ig: "33500"
   mains_hz: "50"
+# Template buttons launch explicit tests; they do not continuously stream ADC
+# samples to Home Assistant. Do not overlap register actions with DMA capture.
 button:
   - platform: template
     name: "Register Read Write Test"
@@ -73,6 +99,9 @@ button:
           wip::register_benchmark();
           id(reg_rate).publish_state(wip::register_rate);
           id(reg_errors).publish_state(wip::register_errors);
+# Publish slow diagnostic updates in the ESPHome loop. The worker signals when
+# a capture result is complete; update_interval: never below prevents independent
+# sensor polling from competing for the same SPI interface.
 interval:
   - interval: 2s
     then:
@@ -88,44 +117,54 @@ interval:
           id(i3).publish_state(wip::amps[2]);
           id(i4).publish_state(wip::neutral);
           id(freq).publish_state(wip::frequency);
+# Template entities expose results already collected by the code. An entity ID
+# is an internal YAML reference; its generated Home Assistant name may differ.
+# Raw AC RMS counts and nominal V/A register readings are different quantities.
 sensor:
   - platform: template
+    # Nominal register-scaled V1; accurate volts require the actual sensing-chain gain.
     name: "V1 RMS"
     id: v1
     unit_of_measurement: "V"
     accuracy_decimals: 2
     update_interval: never
   - platform: template
+    # Nominal register-scaled V2; this is not the raw waveform RMS entity.
     name: "V2 RMS"
     id: v2
     unit_of_measurement: "V"
     accuracy_decimals: 2
     update_interval: never
   - platform: template
+    # Nominal register-scaled V3; verify the corresponding voltage input is connected.
     name: "V3 RMS"
     id: v3
     unit_of_measurement: "V"
     accuracy_decimals: 2
     update_interval: never
   - platform: template
+    # Nominal register-scaled I1; current accuracy depends on CT ratio and calibration.
     name: "CT1 RMS"
     id: i1
     unit_of_measurement: "A"
     accuracy_decimals: 3
     update_interval: never
   - platform: template
+    # Nominal register-scaled I2; do not interpret unloaded noise as a useful load.
     name: "CT2 RMS"
     id: i2
     unit_of_measurement: "A"
     accuracy_decimals: 3
     update_interval: never
   - platform: template
+    # Nominal register-scaled I3; CT direction and phase matter for power calculations.
     name: "CT3 RMS"
     id: i3
     unit_of_measurement: "A"
     accuracy_decimals: 3
     update_interval: never
   - platform: template
+    # Nominal register-scaled I4, the neutral/additional current measurement.
     name: "CT4 RMS"
     id: i4
     unit_of_measurement: "A"
@@ -138,12 +177,14 @@ sensor:
     accuracy_decimals: 2
     update_interval: never
   - platform: template
+    # Register transactions/s, including software overhead; not requested SCLK Hz.
     name: "Register Transactions Per Second"
     id: reg_rate
     unit_of_measurement: "tx/s"
     accuracy_decimals: 1
     update_interval: never
   - platform: template
+    # Failed DMACtrl/echo comparisons, counted per pair of register reads.
     name: "Register Failed Pairs"
     id: reg_errors
     unit_of_measurement: "errors"

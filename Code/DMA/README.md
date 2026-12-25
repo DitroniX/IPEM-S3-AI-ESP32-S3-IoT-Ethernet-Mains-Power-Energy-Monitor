@@ -12,6 +12,7 @@ DMA/
 │   │   ├── atm_core.h
 │   │   └── version.h
 │   ├── docs/
+│   │   ├── CODE_TOUR.md
 │   │   ├── ENCODING_AND_GRAPHICS_RULES.md
 │   │   ├── GETTING_STARTED_DMA.md
 │   │   ├── JP9_MODE_CONTROL.md
@@ -24,8 +25,19 @@ DMA/
 │   │   ├── ipem-register.yaml
 │   │   └── README.md
 │   ├── examples/
+│   │   ├── MEASURED_adc_only_usb_analysis.json
+│   │   ├── MEASURED_adc_only_usb_metadata.json
+│   │   ├── MEASURED_adc_only_usb_summary.json
+│   │   ├── MEASURED_adc_only_usb_waveform.png
+│   │   ├── MEASURED_adc_only_usb_waveforms.csv
 │   │   ├── MEASURED_analysis.json
 │   │   ├── MEASURED_dma_rates.png
+│   │   ├── MEASURED_loaded_ct1_analysis.json
+│   │   ├── MEASURED_loaded_ct1_metadata.json
+│   │   ├── MEASURED_loaded_ct1_summary.json
+│   │   ├── MEASURED_loaded_ct1_waveform.png
+│   │   ├── MEASURED_loaded_ct1_waveforms.csv
+│   │   ├── MEASURED_rectifier_feed_comparison.png
 │   │   ├── MEASURED_serial_waveform.png
 │   │   ├── MEASURED_spi_rates.png
 │   │   ├── MEASURED_voltage_harmonics.csv

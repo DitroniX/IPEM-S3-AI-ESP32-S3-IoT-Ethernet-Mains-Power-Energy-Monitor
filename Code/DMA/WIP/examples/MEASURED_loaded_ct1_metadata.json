@@ -1,0 +1,22 @@
+{
+  "condition": "CT1 load on, before rectifier-feed disconnection",
+  "operator_confirmed_ct_channel": "CT1/I1",
+  "ct_load": "on",
+  "load_type_and_rating": "not supplied",
+  "firmware_suite": "0.1.0-wip.1",
+  "command": "wave pair 4 1",
+  "preview_frames": 1600,
+  "nominal_preview_seconds": 0.2,
+  "accepted_frames": 8012,
+  "expected_frames_nominal": 8012,
+  "short_frames": 0,
+  "padding_errors": 0,
+  "received_frames_per_second": 8000.423,
+  "payload_kbit_per_second": 512.027,
+  "format_ok": true,
+  "spi_restored": true,
+  "spi_rw_pass_before_and_after": true,
+  "units": "raw uncalibrated ADC counts; nominal sample timing",
+  "voltage_distortion_cause": "unconfirmed",
+  "rectifier_link_designator": "not supplied; do not infer from this record"
+}

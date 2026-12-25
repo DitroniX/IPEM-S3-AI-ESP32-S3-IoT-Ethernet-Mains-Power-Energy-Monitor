@@ -97,9 +97,10 @@ The initial handover received on GPIO6 and produced constant samples with paddin
 
 `wave` stores the first 1,600 accepted frames in a bounded buffer. It emits them over serial **after DMA has stopped and SPI has been restored**, avoiding serial printing in the receive loop. At the nominal sample rate, the preview covers 0.2 seconds.
 
-From `Code/DMA/WIP/PC`:
+From the repository root, open the PC tools folder and run:
 
 ```powershell
+cd Code/DMA/WIP/PC
 python -m pip install pyserial numpy matplotlib
 python serial_capture.py --port COM11 --out serial.log --command rw --command arm_removed --command "wave pair 4 1" --command rw
 python serial_waveform.py serial.log --out capture_serial --plot
@@ -109,7 +110,9 @@ This creates `waveforms.csv`, a summary and `measured_serial_waveform.png`. The 
 
 ![Measured V1 waveform and unloaded I1 noise, uncalibrated ADC counts](https://raw.githubusercontent.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/main/Code/DMA/WIP/examples/MEASURED_serial_waveform.png)
 
-This is a physical capture with the CT load off. Each channel has its own vertical scale. The time axis assumes the nominal 8 kHz cadence; waveform continuity has not been independently verified. Voltage distortion belongs to this particular sensing fixture and is not corrected by plotting it. Raw RMS counts are not volts or amps.
+This is a physical capture with the CT load off. Each channel has its own vertical scale. The time axis assumes the nominal 8 kHz cadence; waveform continuity has not been independently verified. Voltage distortion is visible. Its cause is unconfirmed; transformer and sensing-path comparisons will continue during phase-two testing. Raw RMS counts are not volts or amps.
+
+The [loaded CT1 and rectifier-feed comparison](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Waveform-Comparisons) adds two further physical captures, their setup conditions and downloadable raw data. Read the [commented code guide](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/docs/_files/CODE_TOUR.md/) before adapting the examples.
 
 ## 6. Compare profiles and clock settings
 
@@ -178,7 +181,7 @@ The supplied Python analysis example works on the saved raw CSV:
 python analyze_waveform.py capture_serial/waveforms.csv --out analysis --plot
 ```
 
-It removes the record's mean, calculates AC RMS in ADC counts, estimates voltage frequency from positive zero crossings and calculates windowed voltage harmonic amplitudes. Results go to `analysis.json`, `voltage_harmonics.csv` and a plot. This 1,600-frame bench record gave a frequency estimate of **50.09 Hz** using nominal 8 kHz timing; its illustrative voltage THD estimate over harmonics 2–15 was about **6.92%**.
+It removes the record's mean, calculates AC RMS in ADC counts, estimates voltage frequency from positive zero crossings and calculates windowed voltage harmonic amplitudes. Results go to `analysis.json`, `voltage_harmonics.csv` and a plot. The original 1,600-frame CT-off record gave a frequency estimate of **50.09 Hz** using nominal 8 kHz timing; its illustrative voltage THD estimate over harmonics 2–15 was about **6.92%**.
 
 This short-record estimate is not a calibrated, standards-compliant THD measurement and is not the same as reading the ATM's THD register. It describes the voltage-sensing fixture in this capture. More record length, verified sampling continuity and appropriate instrumentation are needed for stronger conclusions. Current harmonics and power cannot be validated from the unloaded CT noise.
 
