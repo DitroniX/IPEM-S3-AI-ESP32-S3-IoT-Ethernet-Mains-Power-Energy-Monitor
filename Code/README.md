@@ -1,7 +1,7 @@
 # IPEM S3-AI firmware and examples
 
 <!-- ditronix-code-introduction -->
-Use this folder to explore the code and firmware for **IPEM S3-AI**. The available folders include `Arduino`, `PlatformIO`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+Use this folder to explore the code and firmware for **IPEM S3-AI**. The available folders include `Arduino`, `DMA` and `PlatformIO`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
 <!-- /ditronix-code-introduction -->
 
 <!-- ditronix-guide-links -->
@@ -36,6 +36,7 @@ Read the chosen example’s README, configuration and source header before build
 | Example or folder | What it provides |
 | --- | --- |
 | [Arduino](Arduino/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
+| [DMA](DMA/) | A self-contained development and testing area for raw waveform capture, including Arduino-framework and ESPHome examples, shared drivers, PC tools and test notes. Start with [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode). |
 | [PlatformIO](PlatformIO/) | PlatformIO projects with a platformio.ini for target board, libraries, upload and serial settings. |
 <!-- /ditronix-code-index -->
 
@@ -66,6 +67,15 @@ Code/
 │   ├── RS-485_EN_Toggle_Test/          RS-485 enable
 │   ├── SPI_Port/                       SPI port
 │   └── TMP102_Test/                    TMP102 temperature
+├── DMA/                             DMA development and testing
+│   └── WIP/
+│       ├── PlatformIO/              Arduino-framework DMA examples
+│       ├── ESPHome/                 ESPHome development variants
+│       ├── common/                  Shared ATM receive driver
+│       ├── PC/                      Capture and analysis tools
+│       ├── docs/                    Setup and testing instructions
+│       ├── examples/                Measured captures and plots
+│       └── validation/              Build and hardware test notes
 └── PlatformIO/
     ├── IPEM S3-AI ESP32-S3 Basic/      Development starting point
     ├── IPEM S3-AI ESP32-S3 Test/       GPIO and energy-meter tests
@@ -79,6 +89,7 @@ Code/
 The current production bring-up firmware is **v1.2612.04**. It checks the ATM90E36A, I²C devices, OneWire, microSD, Ethernet, supply voltage and board fixture connections.
 
 - [Arduino](Arduino/) contains standalone Arduino IDE sketches for checking individual interfaces and devices, including Ethernet, I²C, the OLED, microSD, RS-485, and GPIO. Open the sketch folder for the device you want to test and select **ESP32S3 Dev Module** or the equivalent for your setup.
+- [DMA](DMA/) keeps the DMA development examples and their tools together while they are tested and expanded. Follow [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples) for capture commands and measured results; [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) links to the same maintained firmware.
 - [PlatformIO](PlatformIO/) contains three complete projects for the IPEM S3-AI. Basic is the development starting point, Test exercises the main GPIOs and energy meter, and Bring-Up Test runs the production checks before packaging and shipping. Open each project at its own `platformio.ini`.
 
 USB can power the ESP32-S3 during flashing. Use the firmware's fixture instructions when verifying board functions that need external signals or peripherals.
@@ -114,7 +125,8 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 ```text
 Code/
 ├── Arduino/
-├── PlatformIO/
+├── DMA/
+└── PlatformIO/
 ```
 
 This tree lists the firmware and example areas in this repository.
