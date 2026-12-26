@@ -7,8 +7,11 @@ TinyML means running a small machine-learning model on a microcontroller. This s
 | Example | What you learn |
 |---|---|
 | [Getting Started](Getting-Started/) | Run an existing sine model, enter a number and compare the prediction with the mathematical result. No mains input or DMA capture is needed. |
+| [Power Analysis](Power-Analysis/) | Read the E36 by SPI, view OLED/Ethernet output, then train and validate a two-state model. Bench-tested with one known resistive load; includes separate training/evaluation records. |
 
 [TinyML basics guide](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Basics) · [Complete code index](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/) · [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode)
+
+Revision history: [Getting Started](Getting-Started/VERSION.md) · [Power Analysis](Power-Analysis/VERSION.md).
 
 ## Complete firmware tree
 
@@ -61,7 +64,59 @@ TinyML/
 │   ├── platformio.ini
 │   ├── README.md
 │   └── VERSION.md
+├── Power-Analysis/
+│   ├── docs/
+│   │   ├── MODEL.md
+│   │   ├── OUTPUT.md
+│   │   ├── SCALING.md
+│   │   └── VALIDATION.md
+│   ├── examples/
+│   │   ├── bench-model/
+│   │   │   ├── model_data.h
+│   │   │   ├── model_report.json
+│   │   │   ├── model.tflite
+│   │   │   └── README.md
+│   │   ├── ILLUSTRATIONS.json
+│   │   ├── README.md
+│   │   ├── TinyML-E36-Integration-Prompt.md
+│   │   ├── TinyML-E36-Integration.png
+│   │   ├── TinyML-Power-Analysis-Flow.png
+│   │   ├── TinyML-Power-Analysis-Illustration-Prompt.md
+│   │   ├── TinyML-Test-Summary-Prompt.md
+│   │   └── TinyML-Test-Summary.png
+│   ├── include/
+│   │   ├── board_config.h
+│   │   ├── dashboard_html.h
+│   │   ├── meter_spi.h
+│   │   ├── model_data.h
+│   │   ├── model_report.json
+│   │   ├── model_runner.h
+│   │   ├── model.tflite
+│   │   └── power_math.h
+│   ├── scripts/
+│   │   ├── capture.py
+│   │   ├── create_archive.py
+│   │   ├── embed_dashboard.py
+│   │   ├── requirements-model.txt
+│   │   └── train_model.py
+│   ├── src/
+│   │   └── main.cpp
+│   ├── tests/
+│   │   ├── README.md
+│   │   ├── replay_model.cpp
+│   │   ├── test_dashboard.mjs
+│   │   ├── test_math.cpp
+│   │   └── test_model.cpp
+│   ├── web/
+│   │   └── dashboard.html
+│   ├── BUILD_VALIDATION.json
+│   ├── LICENSE
+│   ├── PACKAGE_MANIFEST.json
+│   ├── platformio.ini
+│   ├── README.md
+│   └── VERSION.md
 ├── IPEM-S3AI-TinyML-Getting-Started.zip
+├── IPEM-S3AI-TinyML-Power-Analysis.zip
 └── README.md
 ```
 <!-- /ditronix-project-tree -->

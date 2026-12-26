@@ -244,7 +244,59 @@ Code/
 │   │   ├── platformio.ini
 │   │   ├── README.md
 │   │   └── VERSION.md
+│   ├── Power-Analysis/
+│   │   ├── docs/
+│   │   │   ├── MODEL.md
+│   │   │   ├── OUTPUT.md
+│   │   │   ├── SCALING.md
+│   │   │   └── VALIDATION.md
+│   │   ├── examples/
+│   │   │   ├── bench-model/
+│   │   │   │   ├── model_data.h
+│   │   │   │   ├── model_report.json
+│   │   │   │   ├── model.tflite
+│   │   │   │   └── README.md
+│   │   │   ├── ILLUSTRATIONS.json
+│   │   │   ├── README.md
+│   │   │   ├── TinyML-E36-Integration-Prompt.md
+│   │   │   ├── TinyML-E36-Integration.png
+│   │   │   ├── TinyML-Power-Analysis-Flow.png
+│   │   │   ├── TinyML-Power-Analysis-Illustration-Prompt.md
+│   │   │   ├── TinyML-Test-Summary-Prompt.md
+│   │   │   └── TinyML-Test-Summary.png
+│   │   ├── include/
+│   │   │   ├── board_config.h
+│   │   │   ├── dashboard_html.h
+│   │   │   ├── meter_spi.h
+│   │   │   ├── model_data.h
+│   │   │   ├── model_report.json
+│   │   │   ├── model_runner.h
+│   │   │   ├── model.tflite
+│   │   │   └── power_math.h
+│   │   ├── scripts/
+│   │   │   ├── capture.py
+│   │   │   ├── create_archive.py
+│   │   │   ├── embed_dashboard.py
+│   │   │   ├── requirements-model.txt
+│   │   │   └── train_model.py
+│   │   ├── src/
+│   │   │   └── main.cpp
+│   │   ├── tests/
+│   │   │   ├── README.md
+│   │   │   ├── replay_model.cpp
+│   │   │   ├── test_dashboard.mjs
+│   │   │   ├── test_math.cpp
+│   │   │   └── test_model.cpp
+│   │   ├── web/
+│   │   │   └── dashboard.html
+│   │   ├── BUILD_VALIDATION.json
+│   │   ├── LICENSE
+│   │   ├── PACKAGE_MANIFEST.json
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   └── VERSION.md
 │   ├── IPEM-S3AI-TinyML-Getting-Started.zip
+│   ├── IPEM-S3AI-TinyML-Power-Analysis.zip
 │   └── README.md
 ├── Tools/
 │   ├── Transformer-Analysis/

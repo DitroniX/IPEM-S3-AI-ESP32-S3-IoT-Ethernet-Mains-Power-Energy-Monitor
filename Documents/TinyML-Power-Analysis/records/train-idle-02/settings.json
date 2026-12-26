@@ -1,0 +1,122 @@
+{
+  "settings_id": "6179cc44",
+  "voltage_scale": 1.0,
+  "current_scale": 4.4666667,
+  "phase": 1,
+  "verified": false,
+  "mode": "SPI register polling; no DMA",
+  "registers": [
+    {
+      "address": 48,
+      "value": 34661
+    },
+    {
+      "address": 49,
+      "value": 2145
+    },
+    {
+      "address": 50,
+      "value": 50280
+    },
+    {
+      "address": 51,
+      "value": 135
+    },
+    {
+      "address": 52,
+      "value": 0
+    },
+    {
+      "address": 53,
+      "value": 0
+    },
+    {
+      "address": 54,
+      "value": 0
+    },
+    {
+      "address": 55,
+      "value": 0
+    },
+    {
+      "address": 56,
+      "value": 0
+    },
+    {
+      "address": 57,
+      "value": 0
+    },
+    {
+      "address": 58,
+      "value": 0
+    },
+    {
+      "address": 59,
+      "value": 16924
+    },
+    {
+      "address": 96,
+      "value": 34661
+    },
+    {
+      "address": 97,
+      "value": 39638
+    },
+    {
+      "address": 98,
+      "value": 30000
+    },
+    {
+      "address": 99,
+      "value": 0
+    },
+    {
+      "address": 100,
+      "value": 0
+    },
+    {
+      "address": 101,
+      "value": 39909
+    },
+    {
+      "address": 102,
+      "value": 30000
+    },
+    {
+      "address": 103,
+      "value": 0
+    },
+    {
+      "address": 104,
+      "value": 0
+    },
+    {
+      "address": 105,
+      "value": 39898
+    },
+    {
+      "address": 106,
+      "value": 30000
+    },
+    {
+      "address": 107,
+      "value": 0
+    },
+    {
+      "address": 108,
+      "value": 0
+    },
+    {
+      "address": 109,
+      "value": 30000
+    },
+    {
+      "address": 110,
+      "value": 0
+    },
+    {
+      "address": 111,
+      "value": 29689
+    }
+  ]
+}

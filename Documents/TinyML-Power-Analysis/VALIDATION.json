@@ -1,0 +1,259 @@
+{
+  "version": "0.1.0-dev.1",
+  "load": "one known resistive load: 2 x BR200W360, 360 ohm each in parallel; nominal 180 ohm total",
+  "reference": "manual DMM mains reading 242.7 V during voltage-only check; not a live USB meter feed",
+  "calibration_verified": false,
+  "source_firmware_sha256": "e009d8a309efcb480623022588f38916419bf180ab383d924d98c5ebeb9f07ef",
+  "model_sha256": "b5dd62f39825a7d36c0cdffc016c2853cf711b595c68c7a59d118908f2299d5a",
+  "settings_id": "6179cc44",
+  "deployment": {
+    "TRAINED_NO_INPUT": {
+      "result": "PASS",
+      "snapshots": 6,
+      "last": {
+        "version": "0.1.0-dev.1",
+        "schema": 1,
+        "seq": 29,
+        "uptime_ms": 17370,
+        "age_ms": 250,
+        "valid": true,
+        "voltage_present": false,
+        "calibration_verified": false,
+        "phase": 1,
+        "settings_id": "6179cc44",
+        "voltage": [
+          0.0181,
+          0.0181,
+          0.0181
+        ],
+        "current": [
+          0.0081,
+          0.0081,
+          0.0081
+        ],
+        "frequency": null,
+        "apparent_va": null,
+        "feature_ready": false,
+        "feature_id": 0,
+        "feature_age_ms": 17370,
+        "mean_voltage": 0.0,
+        "mean_current": 0.0,
+        "current_cv": 0.0,
+        "window_samples": 8,
+        "model_trained": true,
+        "model_sha256": "b5dd62f39825a7d36c0cdffc016c2853cf711b595c68c7a59d118908f2299d5a",
+        "model_state": "No mains reference",
+        "score_idle": null,
+        "score_running": null,
+        "inference_us": null
+      }
+    },
+    "DEPLOYED_IDLE": {
+      "result": "PASS",
+      "snapshots": 16,
+      "last": {
+        "version": "0.1.0-dev.1",
+        "schema": 1,
+        "seq": 156,
+        "uptime_ms": 80921,
+        "age_ms": 298,
+        "valid": true,
+        "voltage_present": true,
+        "calibration_verified": false,
+        "phase": 1,
+        "settings_id": "6179cc44",
+        "voltage": [
+          241.4357,
+          241.5234,
+          241.7783
+        ],
+        "current": [
+          0.0081,
+          0.0081,
+          0.0081
+        ],
+        "frequency": 49.95,
+        "apparent_va": 1.95,
+        "feature_ready": true,
+        "feature_id": 8,
+        "feature_age_ms": 3298,
+        "mean_voltage": 241.6915,
+        "mean_current": 0.008083,
+        "current_cv": 0.001695,
+        "window_samples": 8,
+        "model_trained": true,
+        "model_sha256": "b5dd62f39825a7d36c0cdffc016c2853cf711b595c68c7a59d118908f2299d5a",
+        "model_state": "Idle",
+        "score_idle": 1.0,
+        "score_running": 0.0,
+        "inference_us": 136
+      }
+    },
+    "DEPLOYED_RUNNING": {
+      "result": "PASS",
+      "snapshots": 18,
+      "last": {
+        "version": "0.1.0-dev.1",
+        "schema": 1,
+        "seq": 239,
+        "uptime_ms": 122721,
+        "age_ms": 295,
+        "valid": true,
+        "voltage_present": true,
+        "calibration_verified": false,
+        "phase": 1,
+        "settings_id": "6179cc44",
+        "voltage": [
+          240.1123,
+          240.1914,
+          240.4454
+        ],
+        "current": [
+          1.3616,
+          0.0081,
+          0.0081
+        ],
+        "frequency": 49.94,
+        "apparent_va": 326.94,
+        "feature_ready": true,
+        "feature_id": 19,
+        "feature_age_ms": 795,
+        "mean_voltage": 240.1469,
+        "mean_current": 1.361749,
+        "current_cv": 0.00052,
+        "window_samples": 8,
+        "model_trained": true,
+        "model_sha256": "b5dd62f39825a7d36c0cdffc016c2853cf711b595c68c7a59d118908f2299d5a",
+        "model_state": "Running",
+        "score_idle": 0.0,
+        "score_running": 1.0,
+        "inference_us": 138
+      }
+    },
+    "FINAL_RUNNING": {
+      "result": "PASS",
+      "snapshots": 1,
+      "last": {
+        "version": "0.1.0-dev.1",
+        "schema": 1,
+        "seq": 155,
+        "uptime_ms": 80374,
+        "age_ms": 349,
+        "valid": true,
+        "voltage_present": true,
+        "calibration_verified": false,
+        "phase": 1,
+        "settings_id": "6179cc44",
+        "voltage": [
+          240.5713,
+          240.6578,
+          240.8833
+        ],
+        "current": [
+          1.364,
+          0.0081,
+          0.0081
+        ],
+        "frequency": 49.95,
+        "apparent_va": 328.15,
+        "feature_ready": true,
+        "feature_id": 5,
+        "feature_age_ms": 3349,
+        "mean_voltage": 240.8107,
+        "mean_current": 1.365339,
+        "current_cv": 0.0,
+        "window_samples": 8,
+        "model_trained": true,
+        "model_sha256": "b5dd62f39825a7d36c0cdffc016c2853cf711b595c68c7a59d118908f2299d5a",
+        "model_state": "Running",
+        "score_idle": 0.0,
+        "score_running": 1.0,
+        "inference_us": 127
+      }
+    },
+    "FINAL_WORDING_CHECK": {
+      "result": "PASS",
+      "snapshots": 1,
+      "last": {
+        "version": "0.1.0-dev.1",
+        "schema": 1,
+        "seq": 53,
+        "uptime_ms": 29182,
+        "age_ms": 166,
+        "valid": true,
+        "voltage_present": false,
+        "calibration_verified": false,
+        "phase": 1,
+        "settings_id": "6179cc44",
+        "voltage": [
+          0.0181,
+          0.0181,
+          0.0181
+        ],
+        "current": [
+          0.0081,
+          0.0081,
+          0.0081
+        ],
+        "frequency": null,
+        "apparent_va": null,
+        "feature_ready": false,
+        "feature_id": 0,
+        "feature_age_ms": 29182,
+        "mean_voltage": 0.0,
+        "mean_current": 0.0,
+        "current_cv": 0.0,
+        "window_samples": 8,
+        "model_trained": true,
+        "model_sha256": "b5dd62f39825a7d36c0cdffc016c2853cf711b595c68c7a59d118908f2299d5a",
+        "model_state": "No mains reference",
+        "score_idle": null,
+        "score_running": null,
+        "inference_us": null
+      }
+    }
+  },
+  "model_operation_us_observed_min": 127,
+  "model_operation_us_observed_max": 138,
+  "timing_scope": "Model operation including feature transform; not window duration, full loop latency or guaranteed throughput",
+  "native_replay": "18 held-out physical windows and one separately labelled synthetic midpoint Unknown check passed through real TFLM",
+  "physical_unknown_load_test": false,
+  "sessions": [
+    {
+      "session": "train-idle-02",
+      "role": "Training",
+      "label": "idle",
+      "windows": 9,
+      "mean_voltage": 242.56983333333332,
+      "mean_current": 0.008079666666666667,
+      "current_cv": 0.0017114444444444445
+    },
+    {
+      "session": "train-running-01",
+      "role": "Training",
+      "label": "running",
+      "windows": 9,
+      "mean_voltage": 242.08777777777777,
+      "mean_current": 1.3699173333333334,
+      "current_cv": 0.00020622222222222222
+    },
+    {
+      "session": "eval-idle-01",
+      "role": "Evaluation",
+      "label": "idle",
+      "windows": 9,
+      "mean_voltage": 241.8788,
+      "mean_current": 0.008079333333333332,
+      "current_cv": 0.0016317777777777778
+    },
+    {
+      "session": "eval-running-01",
+      "role": "Evaluation",
+      "label": "running",
+      "windows": 9,
+      "mean_voltage": 240.96355555555556,
+      "mean_current": 1.364078111111111,
+      "current_cv": 0.0003517777777777778
+    }
+  ]
+}

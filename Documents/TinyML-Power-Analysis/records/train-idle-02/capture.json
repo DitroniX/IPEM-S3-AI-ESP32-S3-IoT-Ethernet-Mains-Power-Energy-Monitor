@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "recording_id": "fb6b70ed-c978-4e0c-a926-0cd597ff02a6",
+  "label": "idle",
+  "started_utc": "2026-12-26T17:28:51.900824+00:00",
+  "notes": "Voltage remains on; CT1 resistor load off; final current multiplier 4.4666667; voltage multiplier unity; unchanged hardware and E36 registers",
+  "duration_seconds": 45,
+  "settle_seconds": 10,
+  "clean_windows": 9,
+  "settings_id": "6179cc44",
+  "quality_ok": true,
+  "failure": null,
+  "serial_sha256": "ac351f1326983970736df7e087df163052feee43b4e670f3a42c70bb63e113eb",
+  "time_basis": "Host reception time; not independently timed ADC samples",
+  "calibration": "Existing E36 gain registers plus recorded S3 multipliers; independent calibration is a separate check"
+}

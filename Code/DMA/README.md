@@ -1,5 +1,7 @@
 # DMA examples — IPEM S3-AI
 
+**Firmware suite 0.1.0-wip.1.** [Firmware example revision history](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/_files/VERSION.md/). Send `version` to read the board identifier.
+
 [Transformer analysis and plots](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) · [Dedicated transformer utility in Tools](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Tools/Transformer-Analysis/) · [Saved test data and settings](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Documents/AC-Mains-Transformer-Analysis/)
 
 
@@ -81,7 +83,6 @@ DMA/
 ```
 <!-- /ditronix-project-tree -->
 
-**Suite 0.1.0-wip.1** — [version and release notes](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/_files/VERSION.md/).
 
 The S3 repository is the canonical home for the DMA firmware, including the Arduino-framework PlatformIO example and ESPHome variants. Examples will expand here as they are validated.
 

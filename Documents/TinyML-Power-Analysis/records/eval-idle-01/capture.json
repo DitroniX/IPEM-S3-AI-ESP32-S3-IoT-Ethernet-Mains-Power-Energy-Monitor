@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "recording_id": "75a1039d-5f3a-4ade-afe9-e2d25493936a",
+  "label": "idle",
+  "started_utc": "2026-12-26T17:31:28.140385+00:00",
+  "notes": "Independent repeated idle state after intervening running evaluation; voltage on, CT1 resistor load off; unchanged settings 6179cc44; reserved for evaluation",
+  "duration_seconds": 45,
+  "settle_seconds": 10,
+  "clean_windows": 9,
+  "settings_id": "6179cc44",
+  "quality_ok": true,
+  "failure": null,
+  "serial_sha256": "d9e7a77a08ad6a601f8db491c035c94fcbefb611c485e215393a6c55ac85d5ab",
+  "time_basis": "Host reception time; not independently timed ADC samples",
+  "calibration": "Existing E36 gain registers plus recorded S3 multipliers; independent calibration is a separate check"
+}

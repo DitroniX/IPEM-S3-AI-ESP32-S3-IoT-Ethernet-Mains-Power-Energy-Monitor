@@ -7,3 +7,4 @@
 
 # Retain the upstream model header, including its original whitespace.
 /Code/TinyML/Getting-Started/TinyML_Sine/model.h -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+/Documents/TinyML-Power-Analysis/** -text whitespace=-trailing-space,-blank-at-eof

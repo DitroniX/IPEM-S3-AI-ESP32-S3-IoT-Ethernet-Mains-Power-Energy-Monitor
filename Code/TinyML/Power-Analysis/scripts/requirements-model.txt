@@ -1,0 +1,5 @@
+# Only needed to author/retrain the model on a PC. Firmware users do not need these.
+flatbuffers==25.12.19
+tflite==2.18.0
+numpy==2.4.6
+pyserial==3.5

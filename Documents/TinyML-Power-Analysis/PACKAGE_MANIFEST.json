@@ -1,0 +1,151 @@
+{
+  "version": "0.1.0-dev.4",
+  "scope": "Four real RMS feature recordings, settings, model/deployment reports, display-setting checks and reproducible plot. Photos are separate page assets.",
+  "files": [
+    {
+      "path": "CURRENT_SCALING_TRANSFER.json",
+      "bytes": 3365,
+      "sha256": "082e8337f0ff47084d67e418529abb1adb0b0ec0b8569aa682e4f9c3b37e35da"
+    },
+    {
+      "path": "DISPLAY_THRESHOLD_VALIDATION.json",
+      "bytes": 920,
+      "sha256": "76d389cba93c858f7e51855ad7ccdb5e7b6ebfef0cf99583b0330a199baa484e"
+    },
+    {
+      "path": "model_report.json",
+      "bytes": 2619,
+      "sha256": "66a05677ced61b7cf3ae7fb855d0a3e9bac9607285de99862c225371707c218c"
+    },
+    {
+      "path": "plot_results.py",
+      "bytes": 2020,
+      "sha256": "e2ddd1148c1e5967c66ff471ba6aba1d088fa19c049a8146376c8b2684d1fec7"
+    },
+    {
+      "path": "plots/window-features.png",
+      "bytes": 178462,
+      "sha256": "00fc7ad6e34da0f74b7562630b187d8a7ef3c15ed6c703c0e41b071fc617b547"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5119,
+      "sha256": "3faf99b78d3e9b4d4a474b1f8d1bbe9e67ed873c16af332c476b8cde9d90d778"
+    },
+    {
+      "path": "records/eval-idle-01/capture.json",
+      "bytes": 763,
+      "sha256": "1784dca8b4ab6f48d25b225741f8c0cc3a7c57f73e0d425ec9752b8f93a574ff"
+    },
+    {
+      "path": "records/eval-idle-01/features.csv",
+      "bytes": 1132,
+      "sha256": "f715ed3a7db0a8f0dba45493f3fcc828d5f1848b49fd06859311f1383f1a01a4"
+    },
+    {
+      "path": "records/eval-idle-01/README.md",
+      "bytes": 1346,
+      "sha256": "f79e6d716eed4bff109722dbea816e5909010a83f7fe88b85418f36675600acb"
+    },
+    {
+      "path": "records/eval-idle-01/serial.log",
+      "bytes": 51845,
+      "sha256": "d9e7a77a08ad6a601f8db491c035c94fcbefb611c485e215393a6c55ac85d5ab"
+    },
+    {
+      "path": "records/eval-idle-01/settings.json",
+      "bytes": 1799,
+      "sha256": "7175fb184a818ffdc094d2a4eff8daee664ee0f5f5daa34a66589e14ef588e04"
+    },
+    {
+      "path": "records/eval-running-01/capture.json",
+      "bytes": 756,
+      "sha256": "4c78551182b7d014a8157f8911fcc7e3fd81923f670e1c612bcd6694446c2e5d"
+    },
+    {
+      "path": "records/eval-running-01/features.csv",
+      "bytes": 1152,
+      "sha256": "f1237fd2217ce356aec66fd5a8732525d2acd2e246d0f2911ab7ccabbe23ccac"
+    },
+    {
+      "path": "records/eval-running-01/README.md",
+      "bytes": 1352,
+      "sha256": "7cd67ec259505f5d7856cad70d8000a621404b020ad12746e53f331e56b25620"
+    },
+    {
+      "path": "records/eval-running-01/serial.log",
+      "bytes": 51506,
+      "sha256": "6b46e30473c217e2369270cacbe6b640d5cc5cad983a4ac5252aa02cc54acccc"
+    },
+    {
+      "path": "records/eval-running-01/settings.json",
+      "bytes": 1799,
+      "sha256": "7175fb184a818ffdc094d2a4eff8daee664ee0f5f5daa34a66589e14ef588e04"
+    },
+    {
+      "path": "records/train-idle-02/capture.json",
+      "bytes": 747,
+      "sha256": "90136965f585d8f15b2f383ac63ec77a6ecdb0118a5b5526fedcb6875a7c9270"
+    },
+    {
+      "path": "records/train-idle-02/features.csv",
+      "bytes": 1122,
+      "sha256": "b2222ef0ff862bf9bd958146377d301cda85f88c10bd63a6e30710532fdec651"
+    },
+    {
+      "path": "records/train-idle-02/README.md",
+      "bytes": 1302,
+      "sha256": "407d2eb7ee7120f3947bf0556401a689c3bf971d535630f984dda9e3ce80ef00"
+    },
+    {
+      "path": "records/train-idle-02/serial.log",
+      "bytes": 51196,
+      "sha256": "ac351f1326983970736df7e087df163052feee43b4e670f3a42c70bb63e113eb"
+    },
+    {
+      "path": "records/train-idle-02/settings.json",
+      "bytes": 1799,
+      "sha256": "7175fb184a818ffdc094d2a4eff8daee664ee0f5f5daa34a66589e14ef588e04"
+    },
+    {
+      "path": "records/train-running-01/capture.json",
+      "bytes": 806,
+      "sha256": "bd9c9def7a097f9f07a189ce639e2901d6cb352f6fe31c185e1e1610ccec8c45"
+    },
+    {
+      "path": "records/train-running-01/features.csv",
+      "bytes": 1137,
+      "sha256": "481605c68ba2f584412f44ac6e38ea17496f7117e4846efe4227a5d7d576d5c5"
+    },
+    {
+      "path": "records/train-running-01/README.md",
+      "bytes": 1308,
+      "sha256": "0973894777e7f707d2df32e88ece986d12c20e8c19f930b233a7f4063cb4575b"
+    },
+    {
+      "path": "records/train-running-01/serial.log",
+      "bytes": 51323,
+      "sha256": "c33869f487a570e9d850cb5197f2a95af3293c3a726c16e0bc3b72b7363870d2"
+    },
+    {
+      "path": "records/train-running-01/settings.json",
+      "bytes": 1799,
+      "sha256": "7175fb184a818ffdc094d2a4eff8daee664ee0f5f5daa34a66589e14ef588e04"
+    },
+    {
+      "path": "requirements-plot.txt",
+      "bytes": 20,
+      "sha256": "12e3d3c71d6161926b7ce4fac2ca20ff83fc55bc2721c53dd002d084c6c532db"
+    },
+    {
+      "path": "sessions.json",
+      "bytes": 945,
+      "sha256": "7eb503a2a71db8b82d4d36a7612b49e93835da3df3da8f1cb4086d0d96ee3e00"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 7485,
+      "sha256": "67635612e1f6fb28246b4b7a8a5093a7648045077bcdf490d579c9b5ea067a49"
+    }
+  ]
+}

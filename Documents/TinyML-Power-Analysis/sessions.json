@@ -1,0 +1,38 @@
+[
+  {
+    "session": "train-idle-02",
+    "role": "Training",
+    "label": "idle",
+    "windows": 9,
+    "mean_voltage": 242.56983333333332,
+    "mean_current": 0.008079666666666667,
+    "current_cv": 0.0017114444444444445
+  },
+  {
+    "session": "train-running-01",
+    "role": "Training",
+    "label": "running",
+    "windows": 9,
+    "mean_voltage": 242.08777777777777,
+    "mean_current": 1.3699173333333334,
+    "current_cv": 0.00020622222222222222
+  },
+  {
+    "session": "eval-idle-01",
+    "role": "Evaluation",
+    "label": "idle",
+    "windows": 9,
+    "mean_voltage": 241.8788,
+    "mean_current": 0.008079333333333332,
+    "current_cv": 0.0016317777777777778
+  },
+  {
+    "session": "eval-running-01",
+    "role": "Evaluation",
+    "label": "running",
+    "windows": 9,
+    "mean_voltage": 240.96355555555556,
+    "mean_current": 1.364078111111111,
+    "current_cv": 0.0003517777777777778
+  }
+]

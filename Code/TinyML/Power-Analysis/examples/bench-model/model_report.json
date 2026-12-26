@@ -1,0 +1,100 @@
+{
+  "training_sources": [
+    {
+      "file": "features.csv",
+      "sha256": "b2222ef0ff862bf9bd958146377d301cda85f88c10bd63a6e30710532fdec651",
+      "session": "train-idle-02",
+      "label": "idle",
+      "recording_id": "fb6b70ed-c978-4e0c-a926-0cd597ff02a6"
+    },
+    {
+      "file": "features.csv",
+      "sha256": "481605c68ba2f584412f44ac6e38ea17496f7117e4846efe4227a5d7d576d5c5",
+      "session": "train-running-01",
+      "label": "running",
+      "recording_id": "061b2183-b998-48e3-b6cc-e3fb0d1e42d4"
+    }
+  ],
+  "evaluation_sources": [
+    {
+      "file": "features.csv",
+      "sha256": "f715ed3a7db0a8f0dba45493f3fcc828d5f1848b49fd06859311f1383f1a01a4",
+      "session": "eval-idle-01",
+      "label": "idle",
+      "recording_id": "75a1039d-5f3a-4ade-afe9-e2d25493936a"
+    },
+    {
+      "file": "features.csv",
+      "sha256": "f1237fd2217ce356aec66fd5a8732525d2acd2e246d0f2911ab7ccabbe23ccac",
+      "session": "eval-running-01",
+      "label": "running",
+      "recording_id": "8f9fcd34-15ab-454b-aa3f-abf57e03c7e5"
+    }
+  ],
+  "training_windows": 18,
+  "evaluation_windows": 18,
+  "held_out_counts": {
+    "idle": {
+      "idle": 9,
+      "running": 0,
+      "unknown": 0
+    },
+    "running": {
+      "idle": 0,
+      "running": 9,
+      "unknown": 0
+    }
+  },
+  "current_threshold_baseline_A": 0.6889985000000001,
+  "threshold_running_above": true,
+  "threshold_held_out_counts": {
+    "idle": {
+      "idle": 9,
+      "running": 0
+    },
+    "running": {
+      "idle": 0,
+      "running": 9
+    }
+  },
+  "status": "PC evaluation passed; physical deployment validation remains separate",
+  "model_sha256": "b5dd62f39825a7d36c0cdffc016c2853cf711b595c68c7a59d118908f2299d5a",
+  "model_bytes": 796,
+  "trained": true,
+  "feature_order": [
+    "mean_voltage",
+    "mean_current",
+    "current_cv"
+  ],
+  "mean": [
+    242.32880555555556,
+    0.6889985000000001,
+    0.0009588333333333333
+  ],
+  "scale": [
+    10.0,
+    0.05,
+    0.02
+  ],
+  "normalised_centres": [
+    [
+      0.02410277777777594,
+      -13.618376666666666,
+      0.037630555555555556
+    ],
+    [
+      -0.024102777777778785,
+      13.618376666666666,
+      -0.037630555555555556
+    ]
+  ],
+  "settings_id": "6179cc44",
+  "labels": [
+    "idle",
+    "running"
+  ],
+  "method": "nearest centroid encoded as float FullyConnected + Softmax",
+  "distance_limit_squared": 25,
+  "minimum_distance_gap": 2,
+  "note": "Softmax scores are not calibrated confidence probabilities. Unknown gates are heuristic, not safety guarantees."
+}

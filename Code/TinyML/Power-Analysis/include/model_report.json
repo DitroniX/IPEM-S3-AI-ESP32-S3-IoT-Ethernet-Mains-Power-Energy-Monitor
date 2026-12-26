@@ -1,0 +1,42 @@
+{
+  "status": "UNTRAINED template; firmware must not classify measurements with this file",
+  "model_sha256": "d7770ebc03f8e2c7b2b50f0ac2b976564f56e731bb98bb7641f0caf6aa7df7bb",
+  "model_bytes": 796,
+  "trained": false,
+  "feature_order": [
+    "mean_voltage",
+    "mean_current",
+    "current_cv"
+  ],
+  "mean": [
+    240,
+    0,
+    0
+  ],
+  "scale": [
+    10,
+    0.05,
+    0.02
+  ],
+  "normalised_centres": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "settings_id": "",
+  "labels": [
+    "idle",
+    "running"
+  ],
+  "method": "nearest centroid encoded as float FullyConnected + Softmax",
+  "distance_limit_squared": 25,
+  "minimum_distance_gap": 2,
+  "note": "Softmax scores are not calibrated confidence probabilities. Unknown gates are heuristic, not safety guarantees."
+}

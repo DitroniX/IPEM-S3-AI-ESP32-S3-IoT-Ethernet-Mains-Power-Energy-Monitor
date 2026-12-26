@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "recording_id": "061b2183-b998-48e3-b6cc-e3fb0d1e42d4",
+  "label": "running",
+  "started_utc": "2026-12-26T17:27:23.418735+00:00",
+  "notes": "Two 360 ohm resistors in parallel, nominal total 180 ohm; CT1 load on; same clamp as bring-up; current multiplier 4.4666667 transfers documented bring-up gain/DPGA/scaling; voltage multiplier unity",
+  "duration_seconds": 45,
+  "settle_seconds": 10,
+  "clean_windows": 9,
+  "settings_id": "6179cc44",
+  "quality_ok": true,
+  "failure": null,
+  "serial_sha256": "c33869f487a570e9d850cb5197f2a95af3293c3a726c16e0bc3b72b7363870d2",
+  "time_basis": "Host reception time; not independently timed ADC samples",
+  "calibration": "Existing E36 gain registers plus recorded S3 multipliers; independent calibration is a separate check"
+}

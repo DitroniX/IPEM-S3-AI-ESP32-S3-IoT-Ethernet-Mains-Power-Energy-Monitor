@@ -1,0 +1,216 @@
+{
+  "version": "0.1.0-dev.4",
+  "contents": "Commented source, untrained template, separate documented bench model, tools and guides; no executable build",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 54,
+      "sha256": "34005f6acb69bd8451528b257e4b57f8a56ff44099890ca49f98608e7dc6bad3"
+    },
+    {
+      "path": "BUILD_VALIDATION.json",
+      "bytes": 1774,
+      "sha256": "445a908eaa0e42ba4ccd51a6275fb39ad9466b94dbbcdfaf6b9cef7850b2f837"
+    },
+    {
+      "path": "docs/MODEL.md",
+      "bytes": 3913,
+      "sha256": "99a78395710a3332c3ad40eb92d635165062880d2f8a8ce9789e01d264464fd5"
+    },
+    {
+      "path": "docs/OUTPUT.md",
+      "bytes": 4972,
+      "sha256": "5a0e5cbbd5aef94806d8c37ce961ecc3e2931f7785d872a88b0c19c80e262c4d"
+    },
+    {
+      "path": "docs/SCALING.md",
+      "bytes": 3508,
+      "sha256": "c384c84618ef4af4d61ee4cd9eb22cf93b2320def4117221b3525bc6be3f5f5a"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 3362,
+      "sha256": "449a5a9a3432835c9ab3a0913cb09dfe69a075e716f7c10cdfd82af6ef4fcfd0"
+    },
+    {
+      "path": "examples/bench-model/model.tflite",
+      "bytes": 796,
+      "sha256": "b5dd62f39825a7d36c0cdffc016c2853cf711b595c68c7a59d118908f2299d5a"
+    },
+    {
+      "path": "examples/bench-model/model_data.h",
+      "bytes": 5029,
+      "sha256": "ba7400a7afbe1d0fc4059ec9bbf204cc812c0380bb5ad895d856fb68f414ee6d"
+    },
+    {
+      "path": "examples/bench-model/model_report.json",
+      "bytes": 2619,
+      "sha256": "66a05677ced61b7cf3ae7fb855d0a3e9bac9607285de99862c225371707c218c"
+    },
+    {
+      "path": "examples/bench-model/README.md",
+      "bytes": 1438,
+      "sha256": "323e6b4f550f175e226034b3f0ce3fed9d2c4e5a9cd698a691953ea72c648509"
+    },
+    {
+      "path": "examples/ILLUSTRATIONS.json",
+      "bytes": 966,
+      "sha256": "276f0e7fc68a20d756b457ff2887a28590b48de5c967afa7b17237cd69eedee3"
+    },
+    {
+      "path": "examples/README.md",
+      "bytes": 1218,
+      "sha256": "e07372e5596429b9adbab0c8e9621b0942bab85a6a0737bbea593188b3ab13e2"
+    },
+    {
+      "path": "examples/TinyML-E36-Integration-Prompt.md",
+      "bytes": 3157,
+      "sha256": "94dee8f6c3ea17e46300ee0cc8b191929f02f67fcb11accfd88a4d9ba25223e7"
+    },
+    {
+      "path": "examples/TinyML-E36-Integration.png",
+      "bytes": 1772103,
+      "sha256": "596fef956147274cf02e6f9bc94d6ef7e8318f77f3e1f71178e5f8550f850e34"
+    },
+    {
+      "path": "examples/TinyML-Power-Analysis-Flow.png",
+      "bytes": 1756996,
+      "sha256": "c35ea2295b8ee2e6cc383fc8c32867896a3cfba66cd71c3709ffa8429453452f"
+    },
+    {
+      "path": "examples/TinyML-Power-Analysis-Illustration-Prompt.md",
+      "bytes": 3144,
+      "sha256": "7539a5431a6cf531fd0db8924850a615f3b08246b07e92c9024f2c5fa0afb0fd"
+    },
+    {
+      "path": "examples/TinyML-Test-Summary-Prompt.md",
+      "bytes": 3928,
+      "sha256": "8584b43ea52dc48034afda33dda98186468dff5b519ab4dc16d9f6427207bee2"
+    },
+    {
+      "path": "examples/TinyML-Test-Summary.png",
+      "bytes": 1705318,
+      "sha256": "704a06743d2c4bd71540b3f5b78722f6ce101843b28c81c09fb508e45ac6a87e"
+    },
+    {
+      "path": "include/board_config.h",
+      "bytes": 1642,
+      "sha256": "0045f47c7ed7159c6dfe73e54c0c01fe6815fa16fd82813b5640df7b020dbb7f"
+    },
+    {
+      "path": "include/dashboard_html.h",
+      "bytes": 13909,
+      "sha256": "4d11d9d4254900f3378da8d3813f542a559811a294727d2b0eacd4df8825c232"
+    },
+    {
+      "path": "include/meter_spi.h",
+      "bytes": 4477,
+      "sha256": "ffd447506216ee0f2652508cd334cab4dd7e3f0eb0bc24728729ba33ec0dcff2"
+    },
+    {
+      "path": "include/model.tflite",
+      "bytes": 796,
+      "sha256": "d7770ebc03f8e2c7b2b50f0ac2b976564f56e731bb98bb7641f0caf6aa7df7bb"
+    },
+    {
+      "path": "include/model_data.h",
+      "bytes": 5019,
+      "sha256": "5615811cf6b3467cfba24331e93676ed963151722e519dff6b7cd75c92dd02b2"
+    },
+    {
+      "path": "include/model_report.json",
+      "bytes": 864,
+      "sha256": "55d502949822cef9d03bff98e484b9f7fad86258aae0affda8d77f93d14dcc57"
+    },
+    {
+      "path": "include/model_runner.h",
+      "bytes": 2301,
+      "sha256": "0f304a2354b787d41d22b80e8789c0160e2bdbc7997a25b9c59594fd9ef535a5"
+    },
+    {
+      "path": "include/power_math.h",
+      "bytes": 1909,
+      "sha256": "a78e20a46f95b44e88c1c3a8485afc042b0cea8a1a96b461d00528bc0f237170"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "platformio.ini",
+      "bytes": 864,
+      "sha256": "1c52297cb689c119328ea95f589cd63088f14a04e5804aaecf8be557448085f7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 17364,
+      "sha256": "e2e692484841202c4a88969c0b3bfb07e6a341771125ec282f4008fe7ab6b4d6"
+    },
+    {
+      "path": "scripts/capture.py",
+      "bytes": 4948,
+      "sha256": "e3d85e38f1a5ee669934d7c90466ded5286500ba9aec0221a823938949497a65"
+    },
+    {
+      "path": "scripts/create_archive.py",
+      "bytes": 1470,
+      "sha256": "c4ea257597eb083d6bf39812b6e610a27a3cfe4cf085d863df226e7905d6d955"
+    },
+    {
+      "path": "scripts/embed_dashboard.py",
+      "bytes": 569,
+      "sha256": "a36663e008def002718b0d0d99abe0d041f69d97b748c0b3fbb363290d11080f"
+    },
+    {
+      "path": "scripts/requirements-model.txt",
+      "bytes": 149,
+      "sha256": "e803e0e6488a701b18ce3a0dbd03fdff701d4043450713ab78d7fbc70074d62b"
+    },
+    {
+      "path": "scripts/train_model.py",
+      "bytes": 10306,
+      "sha256": "0e7da656c8595263f0efac7767aa8eee53247dad90e6486b9b1a076ccddb09a2"
+    },
+    {
+      "path": "src/main.cpp",
+      "bytes": 20394,
+      "sha256": "e656e00e2142eee161440ec50da5cff7ebc9c269fee37a16c5ff602d60665e91"
+    },
+    {
+      "path": "tests/README.md",
+      "bytes": 1272,
+      "sha256": "7e1e6f045b907fa10a0170a1e4f4dd4599dc38440dc4e2968b69aebdd4b0334a"
+    },
+    {
+      "path": "tests/replay_model.cpp",
+      "bytes": 994,
+      "sha256": "67ebe3166e7ee957970b63a418b4f351a0acdb5dda9a2ca5777be9f571cd3aa3"
+    },
+    {
+      "path": "tests/test_dashboard.mjs",
+      "bytes": 2791,
+      "sha256": "735cd4192b601de11e6491c7c8ea89f590c79052da151989e2fb1d562c17e4ff"
+    },
+    {
+      "path": "tests/test_math.cpp",
+      "bytes": 1473,
+      "sha256": "d6dd701ad43a530a8780f163fecbdbfaef191d40fb61b4e2dfcfe41ad285c4a4"
+    },
+    {
+      "path": "tests/test_model.cpp",
+      "bytes": 1027,
+      "sha256": "0d359974438b06609a3e5338e9b429bec6ad51844820ce18dbe829ea313c0b76"
+    },
+    {
+      "path": "VERSION.md",
+      "bytes": 1974,
+      "sha256": "4ff451c26bbbeedfe01ed71d829145500bff5974bdeb7909cbd0e48cc4379ed8"
+    },
+    {
+      "path": "web/dashboard.html",
+      "bytes": 13658,
+      "sha256": "31b62a2d64a4da95fa00019af29e61285afd0e692e5016b50b22bc651fe8d12e"
+    }
+  ]
+}

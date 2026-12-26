@@ -1,5 +1,7 @@
 # IPEM S3-AI DMA development examples
 
+**Firmware suite 0.1.0-wip.1.** [Firmware example revision history](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/_files/VERSION.md/). Send `version` to read the board identifier.
+
 [Transformer analysis and plots](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) · [Dedicated transformer utility in Tools](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Tools/Transformer-Analysis/) · [Saved test data and settings](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Documents/AC-Mains-Transformer-Analysis/)
 
 
@@ -77,7 +79,6 @@ WIP/
 ```
 <!-- /ditronix-project-tree -->
 
-**Example suite version: 0.1.0-wip.1.** Send `version` to read the firmware identifier. See [release notes](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/_files/VERSION.md/).
 
 Learn the hardware setup in [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode), then follow [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples). The **S3 repository is the home for all DMA firmware**; [Home Assistant / ESPHome](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) links here rather than duplicating it.
 

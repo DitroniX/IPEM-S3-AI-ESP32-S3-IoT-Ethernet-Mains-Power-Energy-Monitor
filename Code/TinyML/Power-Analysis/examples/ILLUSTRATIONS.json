@@ -1,0 +1,23 @@
+[
+  {
+    "file": "TinyML-Power-Analysis-Flow.png",
+    "method": "built-in image generation",
+    "sha256": "c35ea2295b8ee2e6cc383fc8c32867896a3cfba66cd71c3709ffa8429453452f",
+    "prompt": "TinyML-Power-Analysis-Illustration-Prompt.md",
+    "purpose": "educational illustration, not measurement data or a wiring diagram"
+  },
+  {
+    "file": "TinyML-E36-Integration.png",
+    "method": "built-in image generation",
+    "sha256": "596fef956147274cf02e6f9bc94d6ef7e8318f77f3e1f71178e5f8550f850e34",
+    "prompt": "TinyML-E36-Integration-Prompt.md",
+    "purpose": "educational illustration, not measurement data or a wiring diagram"
+  },
+  {
+    "file": "TinyML-Test-Summary.png",
+    "method": "built-in image generation",
+    "sha256": "704a06743d2c4bd71540b3f5b78722f6ce101843b28c81c09fb508e45ac6a87e",
+    "prompt": "TinyML-Test-Summary-Prompt.md",
+    "purpose": "educational illustration, not measurement data or a wiring diagram"
+  }
+]

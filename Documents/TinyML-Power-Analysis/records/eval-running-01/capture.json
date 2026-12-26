@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "recording_id": "8f9fcd34-15ab-454b-aa3f-abf57e03c7e5",
+  "label": "running",
+  "started_utc": "2026-12-26T17:30:12.724127+00:00",
+  "notes": "Independent repeated on-state after intervening load-off recording; two 360 ohm parallel resistors; same settings 6179cc44; reserved for evaluation",
+  "duration_seconds": 45,
+  "settle_seconds": 10,
+  "clean_windows": 9,
+  "settings_id": "6179cc44",
+  "quality_ok": true,
+  "failure": null,
+  "serial_sha256": "6b46e30473c217e2369270cacbe6b640d5cc5cad983a4ac5252aa02cc54acccc",
+  "time_basis": "Host reception time; not independently timed ADC samples",
+  "calibration": "Existing E36 gain registers plus recorded S3 multipliers; independent calibration is a separate check"
+}

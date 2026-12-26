@@ -1,0 +1,53 @@
+{
+  "version": "0.1.0-dev.4",
+  "platform": "espressif32@6.9.0",
+  "framework": "Arduino-ESP32 2.0.17",
+  "target": "ESP32-S3 8MB, no PSRAM",
+  "environments": {
+    "tinyml_power": {
+      "build": "PASS",
+      "RAM_bytes": 31116,
+      "flash_bytes": 425365,
+      "firmware_sha256": "9ee59e12f87e1e0d446ecded22b7bedcd4b587fa614f9c10b526951480067de8",
+      "uploaded": false
+    },
+    "tinyml_power_bench": {
+      "build": "PASS",
+      "RAM_bytes": 31132,
+      "flash_bytes": 426369,
+      "firmware_sha256": "02bc6a36d8233375648dd2248ae63b854086ff5241a94e6dccfc22b61fc9fcbc",
+      "uploaded": true
+    }
+  },
+  "physical_bench_model": {
+    "original_capture_firmware": "0.1.0-dev.1",
+    "model_bytes": 796,
+    "model_sha256": "b5dd62f39825a7d36c0cdffc016c2853cf711b595c68c7a59d118908f2299d5a",
+    "arena_reserved": 8192,
+    "arena_used": 624,
+    "settings_id": "6179cc44",
+    "training_windows": 18,
+    "held_out_windows": 18,
+    "model_correct": 18,
+    "threshold_correct": 18,
+    "calibration_verified": false
+  },
+  "latest_board_check": {
+    "version": "0.1.0-dev.4",
+    "trained_model_identity": "PASS",
+    "settings_unchanged": "PASS",
+    "no_voltage_inference_suppression": "PASS",
+    "voltage_display_cutoff_V": 10,
+    "raw_voltage_retained": "PASS",
+    "raw_current_retained": "PASS",
+    "current_squelch_on_off": "PASS",
+    "NVS_persistence": "PASS",
+    "invalid_threshold_commands": "PASS"
+  },
+  "host_checks": {
+    "RMS_window_threshold_boundaries": "PASS",
+    "dashboard_rendering_synthetic": "PASS",
+    "real_TFLM_held_out_replay": "PASS"
+  },
+  "latest_input_scope": "No-input threshold/configuration check. Original physical Idle/Running records retained separately."
+}

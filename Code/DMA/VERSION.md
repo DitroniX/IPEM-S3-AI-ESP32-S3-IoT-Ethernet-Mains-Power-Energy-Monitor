@@ -1,4 +1,8 @@
-# DMA example suite 0.1.0-wip.1
+# DMA example suite revision history
+
+The list below records firmware changes and their validation scope. Documentation refinements are kept separate from runtime changes.
+
+## 0.1.0-wip.1
 
 Released: 25 December 2026. First unloaded physical-test baseline; development prerelease.
 

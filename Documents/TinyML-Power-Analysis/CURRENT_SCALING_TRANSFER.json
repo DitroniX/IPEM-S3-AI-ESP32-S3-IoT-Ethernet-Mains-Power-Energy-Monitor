@@ -1,0 +1,176 @@
+{
+  "method": "Transfer the existing bring-up current scaling to the unchanged 1x E36 hardware configuration; not independent calibration",
+  "reference": {
+    "MMode1": "0x5555",
+    "I1_analogue_PGA": 2,
+    "current_DPGA": 2,
+    "IgainA": 16750,
+    "S3_current_scale": 2
+  },
+  "actual": {
+    "MMode1": "0x0000",
+    "I1_analogue_PGA": 1,
+    "current_DPGA": 1,
+    "IgainA": 30000
+  },
+  "formula": "(2 * 2 * 16750 * 2) / (1 * 1 * 30000)",
+  "software_multiplier": 4.4666667,
+  "data": {
+    "version": "0.1.0-dev.1",
+    "schema": 1,
+    "seq": 742,
+    "uptime_ms": 374158,
+    "age_ms": 436,
+    "valid": true,
+    "voltage_present": true,
+    "calibration_verified": false,
+    "phase": 1,
+    "settings_id": "6179cc44",
+    "voltage": [
+      242.4572,
+      242.5455,
+      242.7602
+    ],
+    "current": [
+      1.3743,
+      0.0081,
+      0.0081
+    ],
+    "frequency": 49.92,
+    "apparent_va": 333.22,
+    "feature_ready": false,
+    "feature_id": 60,
+    "feature_age_ms": 5966,
+    "mean_voltage": 242.1185,
+    "mean_current": 0.307279,
+    "current_cv": 0.000346,
+    "window_samples": 8,
+    "model_trained": false,
+    "model_state": "Not trained",
+    "score_idle": null,
+    "score_running": null,
+    "inference_us": null
+  },
+  "settings": {
+    "settings_id": "6179cc44",
+    "voltage_scale": 1.0,
+    "current_scale": 4.4666667,
+    "phase": 1,
+    "verified": false,
+    "mode": "SPI register polling; no DMA",
+    "registers": [
+      {
+        "address": 48,
+        "value": 34661
+      },
+      {
+        "address": 49,
+        "value": 2145
+      },
+      {
+        "address": 50,
+        "value": 50280
+      },
+      {
+        "address": 51,
+        "value": 135
+      },
+      {
+        "address": 52,
+        "value": 0
+      },
+      {
+        "address": 53,
+        "value": 0
+      },
+      {
+        "address": 54,
+        "value": 0
+      },
+      {
+        "address": 55,
+        "value": 0
+      },
+      {
+        "address": 56,
+        "value": 0
+      },
+      {
+        "address": 57,
+        "value": 0
+      },
+      {
+        "address": 58,
+        "value": 0
+      },
+      {
+        "address": 59,
+        "value": 16924
+      },
+      {
+        "address": 96,
+        "value": 34661
+      },
+      {
+        "address": 97,
+        "value": 39638
+      },
+      {
+        "address": 98,
+        "value": 30000
+      },
+      {
+        "address": 99,
+        "value": 0
+      },
+      {
+        "address": 100,
+        "value": 0
+      },
+      {
+        "address": 101,
+        "value": 39909
+      },
+      {
+        "address": 102,
+        "value": 30000
+      },
+      {
+        "address": 103,
+        "value": 0
+      },
+      {
+        "address": 104,
+        "value": 0
+      },
+      {
+        "address": 105,
+        "value": 39898
+      },
+      {
+        "address": 106,
+        "value": 30000
+      },
+      {
+        "address": 107,
+        "value": 0
+      },
+      {
+        "address": 108,
+        "value": 0
+      },
+      {
+        "address": 109,
+        "value": 30000
+      },
+      {
+        "address": 110,
+        "value": 0
+      },
+      {
+        "address": 111,
+        "value": 29689
+      }
+    ]
+  }
+}

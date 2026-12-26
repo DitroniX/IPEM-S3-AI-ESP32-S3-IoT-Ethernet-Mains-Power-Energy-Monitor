@@ -1,0 +1,41 @@
+{
+  "version": "0.1.0-dev.4",
+  "result": "PASS",
+  "setting_units": "Final inferred mains RMS volts, after gain/software scaling",
+  "display_voltage_cutoff_v": 10,
+  "raw_voltage": [
+    0.0181,
+    0.0181,
+    0.0181
+  ],
+  "display_voltage": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "raw_current": [
+    0.0081,
+    0.0081,
+    0.0081
+  ],
+  "display_current": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "current_display_squelch": true,
+  "settings_id": "6179cc44",
+  "model_sha256": "b5dd62f39825a7d36c0cdffc016c2853cf711b595c68c7a59d118908f2299d5a",
+  "checks": {
+    "disabled_cutoff_preserves_raw": "PASS",
+    "persistent_settings_after_S3_reset": "PASS",
+    "invalid_values_rejected": 4,
+    "current_squelch_on_off": "PASS",
+    "raw_model_input_unchanged": "PASS"
+  },
+  "raw_current_RMS_offset_registers": {
+    "0x64": "0x0000",
+    "0x68": "0x0000",
+    "0x6C": "0x0000"
+  }
+}
