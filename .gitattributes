@@ -1,0 +1,4 @@
+
+# Preserve exact bytes for published evidence and checksummed source packages.
+/Documents/AC-Mains-Transformer-Analysis/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/Code/Tools/Transformer-Analysis/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
