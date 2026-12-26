@@ -1,0 +1,10 @@
+{
+  "name": "TensorFlow official horizontal logo",
+  "asset_url": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/tensorflow/images/lockup.svg",
+  "source_page": "https://www.tensorflow.org/",
+  "brand_guidelines": "https://www.tensorflow.org/extras/tensorflow_brand_guidelines.pdf",
+  "sha256": "fc30d69f62efb8cb8b1935cc986be4631e876a3dfdb4a65cb8909def8077b8c5",
+  "modifications": "None; unchanged official SVG",
+  "usage": "Software reference for TensorFlow Lite Micro; not TensorBoard or foundation branding",
+  "attribution": "TensorFlow, the TensorFlow logo and any related marks are trademarks of Google Inc."
+}

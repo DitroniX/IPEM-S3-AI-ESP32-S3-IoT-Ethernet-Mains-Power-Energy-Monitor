@@ -18,6 +18,16 @@ The ESP32-S3 runs the application and interface checks while the ATM90E36A provi
 
 [Board under test guide](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Under-Test) · [Bring-Up Test firmware and instructions](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/PlatformIO/IPEM%20S3-AI%20ESP32-S3%20Bring%20Up%20Test/)
 
+## TinyML code and tools
+
+![TinyML Code and Tools workshop](TinyML/assets/TinyML-Code-and-Tools.png)
+
+[![TensorFlow](TinyML/assets/TensorFlow-Official-Logo.svg)](https://www.tensorflow.org/lite/microcontrollers)
+
+Explore [TinyML Code & Tools](TinyML/), beginning with [the standalone model](TinyML/Getting-Started/) and progressing to [real E36 measurements](TinyML/Power-Analysis/).
+
+
+
 ## Reference documents
 
 - [Board devices and functions](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions)
@@ -198,6 +208,13 @@ Code/
 │   │   └── README.md
 │   └── README.md
 ├── TinyML/
+│   ├── assets/
+│   │   ├── BRAND_SOURCES.json
+│   │   ├── ILLUSTRATIONS.json
+│   │   ├── README.md
+│   │   ├── TensorFlow-Official-Logo.svg
+│   │   ├── TinyML-Code-and-Tools-Prompt.md
+│   │   └── TinyML-Code-and-Tools.png
 │   ├── Getting-Started/
 │   │   ├── docs/
 │   │   │   ├── CODE_GUIDE.md
@@ -384,3 +401,5 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
 
 DitroniX.net
+
+*TensorFlow, the TensorFlow logo and any related marks are trademarks of Google Inc.*

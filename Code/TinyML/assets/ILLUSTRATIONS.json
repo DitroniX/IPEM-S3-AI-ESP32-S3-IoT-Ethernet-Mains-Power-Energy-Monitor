@@ -1,0 +1,12 @@
+{
+  "file": "TinyML-Code-and-Tools.png",
+  "method": "built-in image generation and image editing",
+  "sha256": "bae105f876ba7c92f737c7a8c5810a3f0467dfcc8be899469badcce215112331",
+  "pixels": [
+    1672,
+    941
+  ],
+  "prompt": "TinyML-Code-and-Tools-Prompt.md",
+  "reference": "User-provided IPEM S3-AI photograph for connector orientation only",
+  "purpose": "Educational illustration, not measured data or a wiring diagram"
+}

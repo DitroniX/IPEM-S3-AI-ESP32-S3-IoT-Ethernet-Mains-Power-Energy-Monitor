@@ -1,8 +1,14 @@
-# TinyML examples - IPEM S3-AI
+# TinyML Code & Tools - IPEM S3-AI
+
+[![TensorFlow](assets/TensorFlow-Official-Logo.svg)](https://www.tensorflow.org/lite/microcontrollers)
 
 Start with [TinyML Getting Started](Getting-Started/). It explains the terms, installation, upload, serial commands and example results from a small model.
 
 TinyML means running a small machine-learning model on a microcontroller. This section keeps each example's firmware, model, instructions and outputs together. Arduino and PlatformIO use the same sketch in the first example.
+
+
+
+![TinyML Code and Tools workshop: firmware, models, PC tools and guides](assets/TinyML-Code-and-Tools.png)
 
 | Example | What you learn |
 |---|---|
@@ -18,6 +24,13 @@ Revision history: [Getting Started](Getting-Started/VERSION.md) · [Power Analys
 <!-- ditronix-project-tree -->
 ```text
 TinyML/
+├── assets/
+│   ├── BRAND_SOURCES.json
+│   ├── ILLUSTRATIONS.json
+│   ├── README.md
+│   ├── TensorFlow-Official-Logo.svg
+│   ├── TinyML-Code-and-Tools-Prompt.md
+│   └── TinyML-Code-and-Tools.png
 ├── Getting-Started/
 │   ├── docs/
 │   │   ├── CODE_GUIDE.md
@@ -122,3 +135,5 @@ TinyML/
 <!-- /ditronix-project-tree -->
 
 DitroniX.net
+
+*TensorFlow, the TensorFlow logo and any related marks are trademarks of Google Inc.*
