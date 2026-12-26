@@ -124,8 +124,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "2c972119df8ce06a30294f9e072aa128ee6bef55a8c0377f2c956ca6b84ecfb9",
-      "bytes": 21591
+      "sha256": "ec51bb3443a2365c6575ec2ed4a9034ccadbfa9d0d09b2924907e8052e3b26e3",
+      "bytes": 21284
     },
     {
       "path": "scripts/build_host.py",
