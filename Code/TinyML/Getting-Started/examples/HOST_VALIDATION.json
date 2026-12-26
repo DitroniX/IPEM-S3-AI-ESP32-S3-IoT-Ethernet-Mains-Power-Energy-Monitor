@@ -1,0 +1,16 @@
+{
+  "version": "0.1.4",
+  "mode": "host verification; not a physical IPEM capture",
+  "checks": {
+    "startup_and_commands": "PASS",
+    "arena_bounds": "PASS",
+    "int8_input_bounds": "PASS",
+    "17_point_sweep_and_endpoint_saturation": "PASS",
+    "model_predictions": "PASS",
+    "invalid_text_nonfinite_and_range_rejection": "PASS",
+    "CRLF_and_overlong_line_recovery": "PASS",
+    "heartbeat_RGB_timing_and_dim_levels": "PASS"
+  },
+  "sweep_max_absolute_error": 0.118325,
+  "sweep_mean_absolute_error": 0.030530294117647058
+}

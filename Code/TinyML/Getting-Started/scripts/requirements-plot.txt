@@ -1,0 +1,2 @@
+# Optional maintainer plotting only; not required to run the board example.
+matplotlib==3.11.2

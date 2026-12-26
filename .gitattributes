@@ -2,3 +2,8 @@
 # Preserve exact bytes for published evidence and checksummed source packages.
 /Documents/AC-Mains-Transformer-Analysis/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /Code/Tools/Transformer-Analysis/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+/Code/TinyML/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Retain the upstream model header, including its original whitespace.
+/Code/TinyML/Getting-Started/TinyML_Sine/model.h -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol

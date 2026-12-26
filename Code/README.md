@@ -1,7 +1,7 @@
 # IPEM S3-AI firmware and examples
 
 <!-- ditronix-code-introduction -->
-Use this folder to explore the code and firmware for **IPEM S3-AI**. The available folders include `Arduino`, `DMA`, `PlatformIO` and `Tools`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+Use this folder to explore the code and firmware for **IPEM S3-AI**. The available folders include `Arduino`, `DMA`, `PlatformIO`, `TinyML` and `Tools`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
 <!-- /ditronix-code-introduction -->
 
 <!-- ditronix-guide-links -->
@@ -38,6 +38,7 @@ Read the chosen example’s README, configuration and source header before build
 | [Arduino](Arduino/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
 | [DMA](DMA/) | A self-contained development and testing area for raw waveform capture, including Arduino-framework and ESPHome examples, shared drivers, PC tools and test notes. Start with [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode). |
 | [PlatformIO](PlatformIO/) | PlatformIO projects with a platformio.ini for target board, libraries, upload and serial settings. |
+| [TinyML](TinyML/) | Beginner machine-learning examples with installation steps, pre-trained models, commented firmware and explained outputs. Start with [TinyML Getting Started](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Basics). |
 | [Tools](Tools/) | Task-focused utilities, starting with transformer comparison and calibration. Each tool includes its firmware, PC helpers and instructions. |
 <!-- /ditronix-code-index -->
 
@@ -79,14 +80,14 @@ Code/
 │   │   └── Panel_Test.ino
 │   ├── RGB_LED_Test/
 │   │   └── RGB_LED_Test.ino
-│   ├── RS-485_EN_Toggle_Test/
-│   │   └── RS-485_EN_Toggle_Test.ino
 │   ├── RS_485_Comms_Bi-Directional/
 │   │   └── RS_485_Comms_Bi-Directional.ino
 │   ├── RS_485_Comms_RX_Test/
 │   │   └── RS_485_Comms_RX_Test.ino
 │   ├── RS_485_Comms_TX_Test/
 │   │   └── RS_485_Comms_TX_Test.ino
+│   ├── RS-485_EN_Toggle_Test/
+│   │   └── RS-485_EN_Toggle_Test.ino
 │   ├── SPI_Port/
 │   │   └── SPI_Port.ino
 │   ├── TMP102_Test/
@@ -105,7 +106,6 @@ Code/
 │   │   │   ├── JP9_MODE_CONTROL.md
 │   │   │   └── PROTOCOL.md
 │   │   ├── ESPHome/
-│   │   │   ├── .gitignore
 │   │   │   ├── esphome_wip.h
 │   │   │   ├── ha-dashboard.yaml
 │   │   │   ├── ipem-dma-passive.yaml
@@ -149,23 +149,22 @@ Code/
 │   │   │   ├── src/
 │   │   │   │   └── main.cpp
 │   │   │   └── platformio.ini
-│   │   ├── .gitignore
+│   │   ├── validation/
+│   │   │   ├── BUILD_VALIDATION.md
+│   │   │   ├── check_text_encoding.py
+│   │   │   ├── LAB_VALIDATION_2026-12-25.md
+│   │   │   └── test_text_encoding.py
 │   │   └── README.md
+│   ├── LICENSE
 │   ├── README.md
 │   └── VERSION.md
 ├── PlatformIO/
 │   ├── IPEM S3-AI ESP32-S3 Basic/
 │   │   ├── src/
 │   │   │   └── main.cpp
-│   │   ├── .gitignore
 │   │   ├── platformio.ini
 │   │   └── README.md
 │   ├── IPEM S3-AI ESP32-S3 Bring Up Test/
-│   │   ├── .vscode/
-│   │   │   ├── extensions.json
-│   │   │   ├── settings.json
-│   │   │   ├── task-buttons.json
-│   │   │   └── tasks.json
 │   │   ├── include/
 │   │   │   ├── ATM90E36A.h
 │   │   │   ├── BoardConfig.h
@@ -182,7 +181,6 @@ Code/
 │   │   │   └── SensorTests.cpp
 │   │   ├── tools/
 │   │   │   └── flash_existing.ps1
-│   │   ├── .gitignore
 │   │   ├── Output.md
 │   │   ├── platformio.ini
 │   │   ├── README.md
@@ -194,11 +192,59 @@ Code/
 │   │   ├── src/
 │   │   │   ├── ATM90E3x.cpp
 │   │   │   └── main.cpp
-│   │   ├── .gitignore
 │   │   ├── Configuration Header Examples.md
 │   │   ├── Example Output E36.md
 │   │   ├── platformio.ini
 │   │   └── README.md
+│   └── README.md
+├── TinyML/
+│   ├── Getting-Started/
+│   │   ├── docs/
+│   │   │   ├── CODE_GUIDE.md
+│   │   │   ├── MODEL_AND_LICENCES.md
+│   │   │   ├── OUTPUT.md
+│   │   │   └── VALIDATION.md
+│   │   ├── examples/
+│   │   │   ├── BOARD_VALIDATION.json
+│   │   │   ├── board-output.txt
+│   │   │   ├── board-sine-comparison.png
+│   │   │   ├── board-sweep.csv
+│   │   │   ├── HOST_VALIDATION.json
+│   │   │   ├── host-output.txt
+│   │   │   ├── host-sweep.csv
+│   │   │   ├── ILLUSTRATION_PROVENANCE.json
+│   │   │   ├── IPEM-S3AI-TinyML-OLED-Demonstration.jpg
+│   │   │   ├── README.md
+│   │   │   ├── sine-model-comparison.png
+│   │   │   ├── TinyML-Illustration-Prompt.md
+│   │   │   └── TinyML-Training-and-Inference.png
+│   │   ├── LICENSES/
+│   │   │   ├── Apache-2.0.txt
+│   │   │   └── GyverOLED-MIT.txt
+│   │   ├── scripts/
+│   │   │   ├── build_host.py
+│   │   │   ├── create_archive.py
+│   │   │   ├── plot_output.py
+│   │   │   ├── requirements-plot.txt
+│   │   │   └── verify_output.py
+│   │   ├── tests/
+│   │   │   ├── host/
+│   │   │   │   ├── Arduino.h
+│   │   │   │   ├── main.cpp
+│   │   │   │   └── Wire.h
+│   │   │   └── README.md
+│   │   ├── TinyML_Sine/
+│   │   │   ├── model.h
+│   │   │   ├── README.md
+│   │   │   └── TinyML_Sine.ino
+│   │   ├── BUILD_VALIDATION.json
+│   │   ├── LICENSE
+│   │   ├── MODEL_PROVENANCE.json
+│   │   ├── PACKAGE_MANIFEST.json
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   └── VERSION.md
+│   ├── IPEM-S3AI-TinyML-Getting-Started.zip
 │   └── README.md
 ├── Tools/
 │   ├── Transformer-Analysis/
@@ -231,13 +277,14 @@ Code/
 │   │   ├── src/
 │   │   │   └── transformer_compare.cpp
 │   │   ├── tests/
+│   │   │   ├── fixtures/
+│   │   │   │   └── native-protocol.log
 │   │   │   ├── stubs/
 │   │   │   │   ├── Arduino.h
 │   │   │   │   └── atm_core.h
 │   │   │   ├── test_restore_settings.py
-│   │   │   ├── test_transformer.cpp
-│   │   │   └── test_transformer_reference.py
-│   │   ├── .gitignore
+│   │   │   ├── test_transformer_reference.py
+│   │   │   └── test_transformer.cpp
 │   │   ├── LICENSE
 │   │   ├── PACKAGE_MANIFEST.json
 │   │   ├── platformio.ini

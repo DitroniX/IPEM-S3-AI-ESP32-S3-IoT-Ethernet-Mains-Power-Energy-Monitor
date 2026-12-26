@@ -1,0 +1,9 @@
+{
+  "model_bytes": 2488,
+  "model_sha256": "b8ba5f16b2427f043058c4ee9d22558dc31a7f162a0e2f053712118088d524dc",
+  "source_repository": "spaziochirale/Chirale_TensorFlowLite",
+  "source_commit": "46da2f989205a9216229d38cd3d1c657d79d6781",
+  "source_path": "examples/hello_world/model.h",
+  "array_bytes_modified": false,
+  "licence": "Apache-2.0"
+}

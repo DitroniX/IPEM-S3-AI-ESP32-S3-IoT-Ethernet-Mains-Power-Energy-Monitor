@@ -1,0 +1,48 @@
+{
+  "version": "0.1.4",
+  "mode": "physical IPEM S3-AI on COM11, USB only",
+  "input_setup": "User confirmed external power and sensing inputs disconnected; no sensors sampled",
+  "previous_firmware": "TinyML Sine 0.1.3",
+  "original_test_firmware": "Transformer comparison 0.1.5-wip.1",
+  "checks": {
+    "upload": "PASS",
+    "startup": "PASS",
+    "info_and_version": "PASS",
+    "manual_predictions": "PASS",
+    "two_17_point_sweeps": "PASS",
+    "invalid_input_rejection": "PASS",
+    "help": "PASS",
+    "optional_OLED_detection_and_photo": "PASS"
+  },
+  "model_bytes": 2488,
+  "arena_reserved": 8192,
+  "arena_used": 836,
+  "prediction_rows": 37,
+  "invoke_us_min": 38,
+  "invoke_us_max": 130,
+  "sweep_mean_absolute_error": 0.030530294117647058,
+  "sweep_max_absolute_error": 0.118325,
+  "raw_serial_sha256": "c0e4981b7388fd674f8b19bbe8a5f1fff2d310b7e354c71179aaeb827040ca32",
+  "timing_scope": "Invoke only; this board/build/run, not guaranteed throughput or full application latency",
+  "indicators": {
+    "heartbeat_pin": 2,
+    "heartbeat_active_low": true,
+    "heartbeat_period_ms": 2000,
+    "heartbeat_on_ms": 100,
+    "heartbeat_visually_confirmed": true,
+    "RGB_pin": 48,
+    "RGB_max_channel": 8,
+    "RGB_idle": "off",
+    "RGB_brightness_user_approved": true,
+    "note": "User confirmed heartbeat and approved brighter RGB setting after the 2/255 setting was too dim. LED cues do not validate metering measurements."
+  },
+  "OLED": {
+    "detected_address": "0x3C",
+    "configured_controller": "SSD1306_128x32",
+    "SDA_GPIO": 8,
+    "SCL_GPIO": 9,
+    "connection": "optional user display panel connected to expansion port",
+    "readability_confirmed_by_user_photo": true,
+    "photo": "IPEM-S3AI-TinyML-OLED-Demonstration.jpg"
+  }
+}

@@ -1,0 +1,81 @@
+PHYSICAL IPEM S3-AI USB-ONLY TEST | DitroniX.net
+No voltage/current inputs sampled. Raw serial text follows; ROM boot lines may precede the application.
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x29 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+
+IPEM TinyML Sine 0.1.4 starting
+IPEM TinyML Sine 0.1.4 | TensorFlow Lite Micro
+heartbeat=enabled pin=GPIO2 active_low pulse_ms=100 period_ms=2000
+rgb=enabled pin=GPIO48 max_channel=8 idle=off
+oled=detected address=0x3C configured=SSD1306_128x32 sda=8 scl=9
+model_bytes=2488 arena_reserved=8192 arena_used=836
+input=int8 scale=0.024573976 zero_point=-128
+output=int8 scale=0.008472035 zero_point=4
+No sensors sampled. Inference runs locally on the ESP32-S3.
+Commands: predict <radians> | sweep | info | version | help
+Example: predict 1.57   (accepted range: 0 to 6.283185 radians)
+Use Newline or Both NL & CR in the serial monitor, 115200 baud.
+SWEEP: 17 synthetic inputs across one mathematical cycle; not a measured AC waveform.
+RESULT x=0.000000 used=0.000000 q=-128 predicted=0.000000 sin_used=0.000000 abs_error=0.000000 invoke_us=130 clipped=no
+RESULT x=0.392699 used=0.393184 q=-112 predicted=0.423602 sin_used=0.383131 abs_error=0.040471 invoke_us=38 clipped=no
+RESULT x=0.785398 used=0.786367 q=-96 predicted=0.720123 sin_used=0.707792 abs_error=0.012331 invoke_us=62 clipped=no
+RESULT x=1.178097 used=1.179551 q=-80 predicted=0.948868 sin_used=0.924435 abs_error=0.024433 invoke_us=67 clipped=no
+RESULT x=1.570796 used=1.572734 q=-64 predicted=1.042060 sin_used=0.999998 abs_error=0.042062 invoke_us=68 clipped=no
+RESULT x=1.963495 used=1.965918 q=-48 predicted=0.931924 sin_used=0.922950 abs_error=0.008974 invoke_us=57 clipped=no
+RESULT x=2.356194 used=2.359102 q=-32 predicted=0.737067 sin_used=0.705048 abs_error=0.032019 invoke_us=74 clipped=no
+RESULT x=2.748894 used=2.752285 q=-16 predicted=0.364297 sin_used=0.379548 abs_error=0.015250 invoke_us=62 clipped=no
+RESULT x=3.141593 used=3.145469 q=0 predicted=0.008472 sin_used=-0.003876 abs_error=0.012348 invoke_us=73 clipped=no
+RESULT x=3.534292 used=3.538653 q=16 predicted=-0.372770 sin_used=-0.386709 abs_error=0.013939 invoke_us=63 clipped=no
+RESULT x=3.926991 used=3.931836 q=32 predicted=-0.720123 sin_used=-0.710525 abs_error=0.009598 invoke_us=68 clipped=no
+RESULT x=4.319690 used=4.325020 q=48 predicted=-0.914980 sin_used=-0.925906 abs_error=0.010926 invoke_us=62 clipped=no
+RESULT x=4.712389 used=4.718204 q=64 predicted=-1.118309 sin_used=-0.999983 abs_error=0.118325 invoke_us=72 clipped=no
+RESULT x=5.105088 used=5.111387 q=80 predicted=-0.906508 sin_used=-0.921451 abs_error=0.014943 invoke_us=72 clipped=no
+RESULT x=5.497787 used=5.504570 q=96 predicted=-0.652347 sin_used=-0.702294 abs_error=0.049947 invoke_us=65 clipped=no
+RESULT x=5.890486 used=5.897754 q=112 predicted=-0.355825 sin_used=-0.375959 abs_error=0.020133 invoke_us=69 clipped=no
+RESULT x=6.283185 used=6.266364 q=127 predicted=-0.110136 sin_used=-0.016820 abs_error=0.093316 invoke_us=65 clipped=yes
+END SWEEP
+0.1.4
+IPEM TinyML Sine 0.1.4 | TensorFlow Lite Micro
+heartbeat=enabled pin=GPIO2 active_low pulse_ms=100 period_ms=2000
+rgb=enabled pin=GPIO48 max_channel=8 idle=off
+oled=detected address=0x3C configured=SSD1306_128x32 sda=8 scl=9
+model_bytes=2488 arena_reserved=8192 arena_used=836
+input=int8 scale=0.024573976 zero_point=-128
+output=int8 scale=0.008472035 zero_point=4
+No sensors sampled. Inference runs locally on the ESP32-S3.
+RESULT x=1.570000 used=1.572734 q=-64 predicted=1.042060 sin_used=0.999998 abs_error=0.042062 invoke_us=121 clipped=no
+RESULT x=4.710000 used=4.718204 q=64 predicted=-1.118309 sin_used=-0.999983 abs_error=0.118325 invoke_us=113 clipped=no
+SWEEP: 17 synthetic inputs across one mathematical cycle; not a measured AC waveform.
+RESULT x=0.000000 used=0.000000 q=-128 predicted=0.000000 sin_used=0.000000 abs_error=0.000000 invoke_us=116 clipped=no
+RESULT x=0.392699 used=0.393184 q=-112 predicted=0.423602 sin_used=0.383131 abs_error=0.040471 invoke_us=45 clipped=no
+RESULT x=0.785398 used=0.786367 q=-96 predicted=0.720123 sin_used=0.707792 abs_error=0.012331 invoke_us=63 clipped=no
+RESULT x=1.178097 used=1.179551 q=-80 predicted=0.948868 sin_used=0.924435 abs_error=0.024433 invoke_us=66 clipped=no
+RESULT x=1.570796 used=1.572734 q=-64 predicted=1.042060 sin_used=0.999998 abs_error=0.042062 invoke_us=71 clipped=no
+RESULT x=1.963495 used=1.965918 q=-48 predicted=0.931924 sin_used=0.922950 abs_error=0.008974 invoke_us=68 clipped=no
+RESULT x=2.356194 used=2.359102 q=-32 predicted=0.737067 sin_used=0.705048 abs_error=0.032019 invoke_us=77 clipped=no
+RESULT x=2.748894 used=2.752285 q=-16 predicted=0.364297 sin_used=0.379548 abs_error=0.015250 invoke_us=70 clipped=no
+RESULT x=3.141593 used=3.145469 q=0 predicted=0.008472 sin_used=-0.003876 abs_error=0.012348 invoke_us=70 clipped=no
+RESULT x=3.534292 used=3.538653 q=16 predicted=-0.372770 sin_used=-0.386709 abs_error=0.013939 invoke_us=71 clipped=no
+RESULT x=3.926991 used=3.931836 q=32 predicted=-0.720123 sin_used=-0.710525 abs_error=0.009598 invoke_us=70 clipped=no
+RESULT x=4.319690 used=4.325020 q=48 predicted=-0.914980 sin_used=-0.925906 abs_error=0.010926 invoke_us=73 clipped=no
+RESULT x=4.712389 used=4.718204 q=64 predicted=-1.118309 sin_used=-0.999983 abs_error=0.118325 invoke_us=71 clipped=no
+RESULT x=5.105088 used=5.111387 q=80 predicted=-0.906508 sin_used=-0.921451 abs_error=0.014943 invoke_us=71 clipped=no
+RESULT x=5.497787 used=5.504570 q=96 predicted=-0.652347 sin_used=-0.702294 abs_error=0.049947 invoke_us=71 clipped=no
+RESULT x=5.890486 used=5.897754 q=112 predicted=-0.355825 sin_used=-0.375959 abs_error=0.020133 invoke_us=73 clipped=no
+RESULT x=6.283185 used=6.266364 q=127 predicted=-0.110136 sin_used=-0.016820 abs_error=0.093316 invoke_us=70 clipped=yes
+END SWEEP
+ERROR: enter a finite value from 0 to 6.283185 radians.
+ERROR: enter a finite value from 0 to 6.283185 radians.
+ERROR: use predict followed by one number, e.g. predict 1.57
+Commands: predict <radians> | sweep | info | version | help
+Example: predict 1.57   (accepted range: 0 to 6.283185 radians)
+Use Newline or Both NL & CR in the serial monitor, 115200 baud.
+RESULT x=1.570000 used=1.572734 q=-64 predicted=1.042060 sin_used=0.999998 abs_error=0.042062 invoke_us=120 clipped=no

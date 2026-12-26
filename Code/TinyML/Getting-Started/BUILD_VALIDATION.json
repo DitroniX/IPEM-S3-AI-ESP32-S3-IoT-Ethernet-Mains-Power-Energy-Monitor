@@ -1,0 +1,15 @@
+{
+  "version": "0.1.4",
+  "target": "ESP32-S3; generic esp32-s3-devkitc-1 8MB, no PSRAM",
+  "platform": "espressif32@6.9.0",
+  "framework": "Arduino-ESP32 2.0.17",
+  "runtime": "Chirale_TensorFLowLite 2.0.0, pinned GitHub commit",
+  "build_status": "PASS",
+  "flash_bytes": 349741,
+  "static_ram_bytes": 29068,
+  "firmware_bin_sha256": "e21b7f2a4ed98c31be963f5fb848d1bf35d96d2b456bd3965c784d761487d351",
+  "physical_upload_or_test": true,
+  "separate_arduino_ide_validation": false,
+  "physical_validation": "examples/BOARD_VALIDATION.json",
+  "display_library": "GyverOLED 1.6.4 at commit 0daa8ab214b891e3fb805d3178be116fd7739a1f"
+}

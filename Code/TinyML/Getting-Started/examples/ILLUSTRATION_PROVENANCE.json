@@ -1,0 +1,12 @@
+{
+  "file": "TinyML-Training-and-Inference.png",
+  "method": "built-in image generation",
+  "purpose": "Illustration of computer training and ESP32-S3 inference; not a measured waveform or physical wiring diagram",
+  "numbers": "Rounded values from the verified sine example",
+  "sha256": "b552c04d310062d2887af01698c5e14ec11d761e3d45ae321b1ba2f55f21e70d",
+  "dimensions": [
+    1568,
+    1003
+  ],
+  "source_prompt_file": "TinyML-Illustration-Prompt.md"
+}
