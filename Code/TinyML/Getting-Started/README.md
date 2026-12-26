@@ -247,6 +247,10 @@ If Library Manager cannot download the library, use **Sketch > Include Library >
 
 The included [model provenance and licences](docs/MODEL_AND_LICENCES.md) identify the third-party model and runtime. Replacing the model requires checking its input format and supported operations; it is not enough to paste different bytes into `model.h`.
 
+## Next: real measurements
+
+Continue with [TinyML Power Analysis](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Voltage-and-Current) and its [firmware and PC tools](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/TinyML/Power-Analysis/). The [Test Summary](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Test-Summary) connects the full learning journey to the [recorded results](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Documents/TinyML-Power-Analysis/).
+
 ## Complete firmware tree
 
 <!-- ditronix-project-tree -->

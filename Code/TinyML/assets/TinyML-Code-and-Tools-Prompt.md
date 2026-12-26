@@ -28,4 +28,12 @@ Correct only the connector layout on the central illustrated board: remove the i
 
 Preserve the rest of the first illustration: composition, robot holding the book, cogs, four cards, title, colours, typography, rounded panels and footer. Preserve exact text "TinyML Code & Tools", "Firmware", "Models", "PC tools", "Guides", "IPEM S3-AI", "DitroniX.net", and "Learn • build • explore". Do not put any photographic content into the final illustration. Keep the original playful technical cartoon style.
 
+## Outer-corner preparation and final mask
+
+Built-in image edit prompt:
+
+Precise edge-only edit of the supplied TinyML Code & Tools graphic for subsequent standard corner masking. Keep ALL interior content and lettering unchanged, including the corrected outward-facing Ethernet jack on the left PCB edge, robot, four cards, board, text and footer. Make the image a FULL-BLEED OPAQUE RECTANGLE with SQUARE OUTER CORNERS: fill only the tiny off-white areas outside the current oversized rounded edges with an extension of the immediately adjoining artwork colours (purple workshop background at top corners; deep purple footer at bottom corners). No white border, no rounded outside corners, no transparent margin, no shadow. Entire rectangle opaque edge to edge. Preserve original landscape proportions, full composition and exact words 'TinyML Code & Tools', 'Firmware', 'Models', 'PC tools', 'Guides', 'IPEM S3-AI', 'DitroniX.net', 'Learn • build • explore'. Do not add logos or alter the illustration. This is a mechanical outer-corner fill, not a redesign.
+
+The selected opaque export is followed by the requested deterministic corner mask: uniform 16px native radius, 4x4 edge coverage, transparent exterior and fully opaque interior. The website retains its shared 0.5rem image rounding. The earlier direct transparent generation was rejected because its interior was partially transparent.
+
 DitroniX.net

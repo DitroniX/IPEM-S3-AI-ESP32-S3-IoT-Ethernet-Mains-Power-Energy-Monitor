@@ -151,4 +151,8 @@ The uploaded application starts, accepts commands and produces model results on 
 
 This is an **entered number → prediction → output** demonstration. Applying voltage or current would not change it. A later no-input/voltage/current demonstration requires a separate measurement pipeline and a model designed for those inputs.
 
+## Related TinyML pages
+
+[Example instructions](../README.md) · [TinyML Basics](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Basics) · [Next: Power Analysis](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Voltage-and-Current)
+
 DitroniX.net

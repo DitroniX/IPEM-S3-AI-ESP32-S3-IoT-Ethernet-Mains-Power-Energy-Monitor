@@ -13,6 +13,6 @@ The first ten seconds settle before accepted windows. We use separate recording 
 
 [Feature CSV](features.csv) · [Register settings](settings.json) · [Capture manifest](capture.json) · [Raw serial log](serial.log)
 
-[Compare all sessions](../../README.md) · [Full practical guide](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Voltage-and-Current) · [Firmware and tools](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/TinyML/Power-Analysis/)
+[Test Summary](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Test-Summary) · [Compare all sessions](../../README.md) · [Full practical guide](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Voltage-and-Current) · [Firmware and tools](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/TinyML/Power-Analysis/)
 
 DitroniX.net

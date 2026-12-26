@@ -65,4 +65,8 @@ Before doing that, define the sample rate, channel order, window length, scaling
 
 That is a further example. This sine model has not learned appliance signatures, power measurements, normal/abnormal mains behaviour or NILM.
 
+## Related TinyML pages
+
+[Example instructions](../README.md) · [TinyML Basics](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Basics) · [Next: Power Analysis](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Voltage-and-Current)
+
 DitroniX.net

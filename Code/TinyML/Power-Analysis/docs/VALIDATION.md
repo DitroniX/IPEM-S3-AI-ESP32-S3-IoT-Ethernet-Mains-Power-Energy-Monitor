@@ -1,6 +1,6 @@
 # Validation status
 
-Version 0.1.0-dev.1.
+The acquisition and trained-model checks below use **0.1.0-dev.1**. The later display-setting checks use **0.1.0-dev.4**; see the [revision history](../VERSION.md) and [display-setting validation](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Documents/TinyML-Power-Analysis/DISPLAY_THRESHOLD_VALIDATION.json).
 
 - ESP32-S3 target compilation: passed; detailed final build evidence is retained with the private bench session.
 - Real native TensorFlow Lite Micro execution: passed for the untrained graph and a separately labelled synthetic trained fixture. The fixture is not bench data.
@@ -34,5 +34,9 @@ The recorded evidence retains:
 7. Network interruptions, invalid-input handling and stale-data behaviour.
 
 The first development build reads an already configured E36. A full meter initialization/calibration workflow is separate and must not silently inherit an undocumented prior bench setup.
+
+## Related TinyML pages
+
+[Firmware and training instructions](../README.md) · [E36 Integration](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-E36-Integration) · [Test Summary](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Test-Summary) · [Recorded results](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Documents/TinyML-Power-Analysis/)
 
 DitroniX.net

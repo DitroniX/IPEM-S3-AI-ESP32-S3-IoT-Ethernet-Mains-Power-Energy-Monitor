@@ -49,4 +49,8 @@ The 80% check is a development gate, not an accuracy claim. The report must reta
 
 Dependency sources and versions are pinned in `platformio.ini` and `scripts/requirements-model.txt`. Preserve their notices when redistributing library source. The generated model report records model bytes, hash, feature transforms and recording hashes.
 
+## Related TinyML pages
+
+[Firmware and training instructions](../README.md) · [E36 Integration](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-E36-Integration) · [Test Summary](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Test-Summary) · [Recorded results](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Documents/TinyML-Power-Analysis/)
+
 DitroniX.net

@@ -32,4 +32,8 @@ Keep the project header, links, version, licence and third-party attribution wit
 
 `PACKAGE_MANIFEST.json` records the source-file hashes in the distributed ZIP. `MODEL_PROVENANCE.json` records the model-byte hash and source commit. See [validation](VALIDATION.md) for the exact checks and their limits.
 
+## Related TinyML pages
+
+[Example instructions](../README.md) · [TinyML Basics](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Basics) · [Next: Power Analysis](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Voltage-and-Current)
+
 DitroniX.net

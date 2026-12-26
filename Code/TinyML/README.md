@@ -7,7 +7,6 @@ Start with [TinyML Getting Started](Getting-Started/). It explains the terms, in
 TinyML means running a small machine-learning model on a microcontroller. This section keeps each example's firmware, model, instructions and outputs together. Arduino and PlatformIO use the same sketch in the first example.
 
 
-
 ![TinyML Code and Tools workshop: firmware, models, PC tools and guides](assets/TinyML-Code-and-Tools.png)
 
 | Example | What you learn |
@@ -18,6 +17,14 @@ TinyML means running a small machine-learning model on a microcontroller. This s
 [TinyML basics guide](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Basics) · [Complete code index](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/) · [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode)
 
 Revision history: [Getting Started](Getting-Started/VERSION.md) · [Power Analysis](Power-Analysis/VERSION.md).
+
+## Follow the TinyML guides
+
+- [Basics](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Basics): start with a typed number and a small sine model.
+- [Power Analysis](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Voltage-and-Current): use real E36 measurements and the OLED/Ethernet outputs.
+- [E36 Integration](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-E36-Integration): follow the code's measurement, feature and model paths.
+- [Test Summary](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Test-Summary): review what we test and what the results establish.
+- [Recorded results](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Documents/TinyML-Power-Analysis/): inspect the separate training/evaluation sessions, settings and downloads.
 
 ## Complete firmware tree
 

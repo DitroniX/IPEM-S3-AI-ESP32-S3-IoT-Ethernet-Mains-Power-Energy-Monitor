@@ -14,23 +14,23 @@
     },
     {
       "path": "docs/CODE_GUIDE.md",
-      "sha256": "5726c2008e2e1026148afc1b4bb949bcae073661f8990455e289aa482d88272d",
-      "bytes": 5327
+      "sha256": "626181fbf89c47811d1d372cbac3abc517cefdc5804656dd85fec1e7be5b6255",
+      "bytes": 5574
     },
     {
       "path": "docs/MODEL_AND_LICENCES.md",
-      "sha256": "8d44080707ae37c5f340dcbf49d83794024cde9a0ed844d65d864c1d82d6e5e3",
-      "bytes": 2807
+      "sha256": "03519f00512fbbf6ed3a352db5cd1444839b04164808cf16878745a574ead672",
+      "bytes": 3054
     },
     {
       "path": "docs/OUTPUT.md",
-      "sha256": "dec145ae0e9d01831730d62076565d28c30f01a426f8c421f7fc4e0c0392ba90",
-      "bytes": 10073
+      "sha256": "0fa370e5da507e818e5c617d9a10b0c5b64b5dfdca13d08ad73181465221fad8",
+      "bytes": 10320
     },
     {
       "path": "docs/VALIDATION.md",
-      "sha256": "812fb7d2cb2ff4b018ebce5b731457836666ea359e6238909c7056512458ac6a",
-      "bytes": 4033
+      "sha256": "7cab742607b4aa2b8589ec4817bc6c01e5affa2385cc3ab330b301577aed989c",
+      "bytes": 4280
     },
     {
       "path": "examples/board-output.txt",
@@ -124,8 +124,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "22e6fcef2f01f2d08dc3af962829496f3252eef8c64e1d922fd67c3334b83b2e",
-      "bytes": 20717
+      "sha256": "2c972119df8ce06a30294f9e072aa128ee6bef55a8c0377f2c956ca6b84ecfb9",
+      "bytes": 21591
     },
     {
       "path": "scripts/build_host.py",

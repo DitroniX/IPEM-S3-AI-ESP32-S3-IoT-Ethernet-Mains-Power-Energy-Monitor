@@ -27,7 +27,6 @@ The ESP32-S3 runs the application and interface checks while the ATM90E36A provi
 Explore [TinyML Code & Tools](TinyML/), beginning with [the standalone model](TinyML/Getting-Started/) and progressing to [real E36 measurements](TinyML/Power-Analysis/).
 
 
-
 ## Reference documents
 
 - [Board devices and functions](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions)

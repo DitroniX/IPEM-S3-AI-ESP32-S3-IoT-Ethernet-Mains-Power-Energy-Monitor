@@ -49,4 +49,8 @@ The separate host output is labelled **HOST VERIFICATION**. Its time measurement
 
 The physical test confirms this standalone numerical example on IPEM S3-AI. Neither that test nor host verification validates capture continuity, AC voltage, transformer behaviour, appliance recognition or a production monitoring application.
 
+## Related TinyML pages
+
+[Example instructions](../README.md) · [TinyML Basics](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Basics) · [Next: Power Analysis](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Voltage-and-Current)
+
 DitroniX.net

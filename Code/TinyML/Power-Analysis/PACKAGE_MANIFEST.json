@@ -14,23 +14,23 @@
     },
     {
       "path": "docs/MODEL.md",
-      "bytes": 3913,
-      "sha256": "99a78395710a3332c3ad40eb92d635165062880d2f8a8ce9789e01d264464fd5"
+      "bytes": 4369,
+      "sha256": "d5d7853fa76a3937e7616cd8b013da1a26120a3bc483e65e993cd383726e318b"
     },
     {
       "path": "docs/OUTPUT.md",
-      "bytes": 4972,
-      "sha256": "5a0e5cbbd5aef94806d8c37ce961ecc3e2931f7785d872a88b0c19c80e262c4d"
+      "bytes": 5434,
+      "sha256": "fd36a00a4f6b9b41e2ca86edff11d5cc1e49e69825b483b5b13c02e6393383a5"
     },
     {
       "path": "docs/SCALING.md",
-      "bytes": 3508,
-      "sha256": "c384c84618ef4af4d61ee4cd9eb22cf93b2320def4117221b3525bc6be3f5f5a"
+      "bytes": 3971,
+      "sha256": "0ecc86423907e6287a25736e4c9df3951843472b5ab629ac9a6f9e3400bf7658"
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 3362,
-      "sha256": "449a5a9a3432835c9ab3a0913cb09dfe69a075e716f7c10cdfd82af6ef4fcfd0"
+      "bytes": 4139,
+      "sha256": "548b06ea5642a57b66bc9f80d116eea6cd61431c6bdab006e476315126b32e2c"
     },
     {
       "path": "examples/bench-model/model.tflite",

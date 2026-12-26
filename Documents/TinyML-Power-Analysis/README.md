@@ -4,6 +4,8 @@ We test **one known resistive load** on the IPEM S3-AI: two BR200W360 360-ohm re
 
 [Practical guide](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Voltage-and-Current) · [Test summary](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Test-Summary) · [Firmware and tools](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/TinyML/Power-Analysis/)
 
+[TinyML Basics](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Basics) · [E36 Integration](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-E36-Integration) · [Code & Tools](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/TinyML/)
+
 ## The four recordings
 
 | Recording | Clean windows | Mean voltage (V RMS) | Mean current (A RMS) |
@@ -50,10 +52,6 @@ The manual DMM reference is 242.7 V during the voltage-only check. Mains varies 
 ## User display setting
 
 The example uses an adjustable 10 V voltage cutoff after gain/scaling. The [configuration check](DISPLAY_THRESHOLD_VALIDATION.json) records raw and displayed values, the optional current display squelch and persistence after restart. The original recordings and learned features retain their raw values.
-
-## User display setting
-
-The example uses an adjustable 10 V voltage cutoff after gain/scaling. The [configuration check](DISPLAY_THRESHOLD_VALIDATION.json) records raw and displayed values, independent current and persistence after restart. The original recordings and learned features retain their raw values.
 
 ## Photographic record
 
