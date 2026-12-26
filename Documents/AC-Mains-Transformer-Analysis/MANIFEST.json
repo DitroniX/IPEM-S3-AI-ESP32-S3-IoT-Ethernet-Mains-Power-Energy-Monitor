@@ -1,5 +1,5 @@
 {
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.1.1",
   "status": "publication approved",
   "capture_folders": 24,
   "captured_files_copied_unchanged": {
@@ -240,6 +240,18 @@
       "bytes": 60119,
       "sha256": "82babe06b5975b2fecaf859788ae769e4af659036f6827060919cfb102773038"
     },
+    "captures/BL_12v1000_12V_PGA1_live_01/capture-channels.png": {
+      "bytes": 190607,
+      "sha256": "ec92cd1403dc57b213a467470ed29e27d2c7728351f4ef9f5a446fbb42dd98e6"
+    },
+    "captures/BL_12v1000_12V_PGA1_live_01/capture-waveform.png": {
+      "bytes": 170552,
+      "sha256": "53698130997bd067fb94ebad29c1a4ba2d7d452c8ba44e98886c61884aae7314"
+    },
+    "captures/BL_12v1000_12V_PGA1_live_01/README.md": {
+      "bytes": 2247,
+      "sha256": "2b2b07be8aac12210136121902950d8e02952114fb71105d78e8da518f7d7261"
+    },
     "captures/BL_12v1000_12V_PGA1_live_01/reference.json": {
       "bytes": 8045,
       "sha256": "480bb4546a0f8d5d24a0f9609883fb80f369f59a0aef4c6122eb9057f2797941"
@@ -251,6 +263,10 @@
     "captures/BL_12v1000_12V_PGA1_live_01/registers.json": {
       "bytes": 4194,
       "sha256": "c72aa13aa8d11bee19960991aa274502da99a57b3e8dc182719eccb8224645b2"
+    },
+    "captures/BL_12v1000_12V_PGA1_live_01/results-comparison.png": {
+      "bytes": 249207,
+      "sha256": "24b350c6809d06eea06de2d8f7332a855b74356d98b168e662db38cad4753063"
     },
     "captures/BL_12v1000_12V_PGA1_live_01/run.json": {
       "bytes": 1132,
@@ -276,9 +292,21 @@
       "bytes": 60547,
       "sha256": "704eedd054051d2a228bbcdfdd444131deb4d766ed4e2987f78b0a6795c78c54"
     },
+    "captures/BLOCK_VB035112_NO_SECONDARY_DMM_PGA1_DIAGNOSTIC_01/capture-channels.png": {
+      "bytes": 178517,
+      "sha256": "3df0de55470545b15271dc72f672bc8178f2d554e3d984cab34d9bb43e71f7bf"
+    },
+    "captures/BLOCK_VB035112_NO_SECONDARY_DMM_PGA1_DIAGNOSTIC_01/capture-waveform.png": {
+      "bytes": 161382,
+      "sha256": "be2bd6f88f7e32ee225d86ba4e531f830ce0dd297d2913180a9e2b7c180bad86"
+    },
     "captures/BLOCK_VB035112_NO_SECONDARY_DMM_PGA1_DIAGNOSTIC_01/diagnostic.json": {
       "bytes": 1143,
       "sha256": "74879de33ccdda3febc10f70d609d799fdad7a526a8db44263af4509d400eaff"
+    },
+    "captures/BLOCK_VB035112_NO_SECONDARY_DMM_PGA1_DIAGNOSTIC_01/README.md": {
+      "bytes": 2422,
+      "sha256": "16aebc0c37230dcef48fffa621ca859ebf1512713d80a03a00a6802d9fe74146"
     },
     "captures/BLOCK_VB035112_NO_SECONDARY_DMM_PGA1_DIAGNOSTIC_01/registers.csv": {
       "bytes": 693,
@@ -287,6 +315,10 @@
     "captures/BLOCK_VB035112_NO_SECONDARY_DMM_PGA1_DIAGNOSTIC_01/registers.json": {
       "bytes": 5591,
       "sha256": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+    },
+    "captures/BLOCK_VB035112_NO_SECONDARY_DMM_PGA1_DIAGNOSTIC_01/results-comparison.png": {
+      "bytes": 252192,
+      "sha256": "0b1c810c10ba5b55c66e46d62fc89531d3fe98ddfae7cdde83ddc37b81e83b4b"
     },
     "captures/BLOCK_VB035112_NO_SECONDARY_DMM_PGA1_DIAGNOSTIC_01/serial.log": {
       "bytes": 59221,
@@ -304,6 +336,14 @@
       "bytes": 59993,
       "sha256": "0b81d77d09be6f87f9d080b3cb3d757558ba2704d38699e45dd55145638e1a2c"
     },
+    "captures/BLOCK_VB035112_PGA1_DIAGNOSTIC_01/capture-channels.png": {
+      "bytes": 178653,
+      "sha256": "c9fa6dbe952e68c7e6ca83f5e12bc5a5e4a3a9ca6ef55cf85dda7357c73b6323"
+    },
+    "captures/BLOCK_VB035112_PGA1_DIAGNOSTIC_01/capture-waveform.png": {
+      "bytes": 165289,
+      "sha256": "5dce92b4fefb35190658a6e72385cb6bb4738d1518e38a7bb7ca1911d644a235"
+    },
     "captures/BLOCK_VB035112_PGA1_DIAGNOSTIC_01/diagnostic.json": {
       "bytes": 1104,
       "sha256": "837f787c714fd17d999e61cca7bfdaa4279ca6cbf7875bd1fa9f05a4adf3c218"
@@ -312,6 +352,10 @@
       "bytes": 1800,
       "sha256": "94ba00dd2ce1e78dc9505d06ad7f90f54026c85d3089304b861860ba52277250"
     },
+    "captures/BLOCK_VB035112_PGA1_DIAGNOSTIC_01/README.md": {
+      "bytes": 2350,
+      "sha256": "76577330d54262c75e630ea809cff95812745f0b76f3db2e8edd2e9b100b4276"
+    },
     "captures/BLOCK_VB035112_PGA1_DIAGNOSTIC_01/registers.csv": {
       "bytes": 693,
       "sha256": "24c78c5428edeca62fda844274a78bf712c6123d711452895447fa80559fd61b"
@@ -319,6 +363,10 @@
     "captures/BLOCK_VB035112_PGA1_DIAGNOSTIC_01/registers.json": {
       "bytes": 5591,
       "sha256": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+    },
+    "captures/BLOCK_VB035112_PGA1_DIAGNOSTIC_01/results-comparison.png": {
+      "bytes": 252192,
+      "sha256": "0b1c810c10ba5b55c66e46d62fc89531d3fe98ddfae7cdde83ddc37b81e83b4b"
     },
     "captures/BLOCK_VB035112_PGA1_DIAGNOSTIC_01/serial.log": {
       "bytes": 59159,
@@ -336,9 +384,21 @@
       "bytes": 59942,
       "sha256": "a82d0258e7f62b3c91795dc730160ab609666a903ed554d7cb0e1c57fd6165a6"
     },
+    "captures/BLOCK_VB035112_SECONDARY_DMM_RECONNECTED_PGA1_DIAGNOSTIC_01/capture-channels.png": {
+      "bytes": 181057,
+      "sha256": "75bf710f82d476b84090f92fda4315754669e2e841368a7d3704a6f017870793"
+    },
+    "captures/BLOCK_VB035112_SECONDARY_DMM_RECONNECTED_PGA1_DIAGNOSTIC_01/capture-waveform.png": {
+      "bytes": 167064,
+      "sha256": "359c084770d024940240026581292d8e0e3d0741f12b684da95b5b69515e6eea"
+    },
     "captures/BLOCK_VB035112_SECONDARY_DMM_RECONNECTED_PGA1_DIAGNOSTIC_01/diagnostic.json": {
       "bytes": 1149,
       "sha256": "5dafc579063ade41b13f4c98dddcf631376cd2fb7d21a30a1f2d7cdab2920d27"
+    },
+    "captures/BLOCK_VB035112_SECONDARY_DMM_RECONNECTED_PGA1_DIAGNOSTIC_01/README.md": {
+      "bytes": 2381,
+      "sha256": "ccbd3a5e646bacd90bcd929977bfed99233999bd1c5a276dde9b3b31a6d27ee0"
     },
     "captures/BLOCK_VB035112_SECONDARY_DMM_RECONNECTED_PGA1_DIAGNOSTIC_01/registers.csv": {
       "bytes": 693,
@@ -347,6 +407,10 @@
     "captures/BLOCK_VB035112_SECONDARY_DMM_RECONNECTED_PGA1_DIAGNOSTIC_01/registers.json": {
       "bytes": 5591,
       "sha256": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+    },
+    "captures/BLOCK_VB035112_SECONDARY_DMM_RECONNECTED_PGA1_DIAGNOSTIC_01/results-comparison.png": {
+      "bytes": 252192,
+      "sha256": "0b1c810c10ba5b55c66e46d62fc89531d3fe98ddfae7cdde83ddc37b81e83b4b"
     },
     "captures/BLOCK_VB035112_SECONDARY_DMM_RECONNECTED_PGA1_DIAGNOSTIC_01/serial.log": {
       "bytes": 59271,
@@ -372,6 +436,18 @@
       "bytes": 60159,
       "sha256": "48d2181844992faf614a9051fd6da7266b37c364e1b73a2e0f713b836a1ba869"
     },
+    "captures/CX_4120_12V_PGA1_live_02/capture-channels.png": {
+      "bytes": 190923,
+      "sha256": "1e56db7c681793c81188d5718d420f4754fe34214528a61e210ce247e302d63a"
+    },
+    "captures/CX_4120_12V_PGA1_live_02/capture-waveform.png": {
+      "bytes": 174650,
+      "sha256": "4201e679ae12160e4cbc1ec858775a7602bc2a5e01c918c823f2fe9c04234451"
+    },
+    "captures/CX_4120_12V_PGA1_live_02/README.md": {
+      "bytes": 2241,
+      "sha256": "64aff0e558e5ac55a0e66f2e6f951e714fca81ebdd0a1b475f9ff47b84b001d8"
+    },
     "captures/CX_4120_12V_PGA1_live_02/reference.json": {
       "bytes": 8170,
       "sha256": "b450747cd2f8d83b6e1248167844778baa55b6db4b02063beb1b894cdfc32cf2"
@@ -383,6 +459,10 @@
     "captures/CX_4120_12V_PGA1_live_02/registers.json": {
       "bytes": 4194,
       "sha256": "9b9ababe28b78ce290656460610b6df48980e73827735048b4582cf8f9943981"
+    },
+    "captures/CX_4120_12V_PGA1_live_02/results-comparison.png": {
+      "bytes": 235004,
+      "sha256": "89a85080a0a224c6f7501aafc7d58256f612e6933e3993c02818a58127210640"
     },
     "captures/CX_4120_12V_PGA1_live_02/run.json": {
       "bytes": 1129,
@@ -416,6 +496,18 @@
       "bytes": 34518,
       "sha256": "6fcfb91f2b667f26016b4b710b20abd9d1724aeab04fb888a46992396962a515"
     },
+    "captures/DAT01A_CAL_AC1_only_live_01/capture-channels.png": {
+      "bytes": 168793,
+      "sha256": "d0b0387c31fd2ae1dc1e239763fcc057b514373c23e400c73e205962fb1cda78"
+    },
+    "captures/DAT01A_CAL_AC1_only_live_01/capture-waveform.png": {
+      "bytes": 170988,
+      "sha256": "8c8307c03a23cbe00eed0f8029aa34b33163c98dc0c2004796beda642e407815"
+    },
+    "captures/DAT01A_CAL_AC1_only_live_01/README.md": {
+      "bytes": 2278,
+      "sha256": "d761d956a13326662457bfe1c96a3326dc9a90650ed3d8e3fe6ad5df497b94af"
+    },
     "captures/DAT01A_CAL_AC1_only_live_01/reference.json": {
       "bytes": 4283,
       "sha256": "665ce6fb4d303ccb22fac142b13aae470c1aeb60dd2a010da31aec0edd3b8c73"
@@ -427,6 +519,10 @@
     "captures/DAT01A_CAL_AC1_only_live_01/registers.json": {
       "bytes": 4194,
       "sha256": "2207c368480fbab0018d0e75991c7463f6a7ee6f626d3ded1051cb0abade5c41"
+    },
+    "captures/DAT01A_CAL_AC1_only_live_01/results-comparison.png": {
+      "bytes": 212441,
+      "sha256": "844f7c096f53d9891156aaedfcc4fcb6e3b49863e07340e990ad344c09c4de27"
     },
     "captures/DAT01A_CAL_AC1_only_live_01/run.json": {
       "bytes": 1123,
@@ -452,6 +548,18 @@
       "bytes": 34527,
       "sha256": "c85f7c4cdbad228f6b61e2e7b8f5e73e5e9c6e48dd6a2faf1a1993dbd4c54637"
     },
+    "captures/DAT01A_CAL_live_01/capture-channels.png": {
+      "bytes": 188587,
+      "sha256": "c3bcbbb4654b1b6e6b61177ea9809aadba3d8263f9309173625dfb72ff3784c3"
+    },
+    "captures/DAT01A_CAL_live_01/capture-waveform.png": {
+      "bytes": 168536,
+      "sha256": "b3d38507b539910223b055edecbecbe8caa9a28fd50e09dfe6dccfd42d0a0380"
+    },
+    "captures/DAT01A_CAL_live_01/README.md": {
+      "bytes": 2158,
+      "sha256": "0a65e24d13d9b97867c055e706bf3a4e70dbb4ff4a8eacba866c25eece989f43"
+    },
     "captures/DAT01A_CAL_live_01/reference.json": {
       "bytes": 6487,
       "sha256": "b2e4a132d0bc455b745d6b4347244930b1ecb6f97e053787083855e22db5a265"
@@ -463,6 +571,10 @@
     "captures/DAT01A_CAL_live_01/registers.json": {
       "bytes": 4194,
       "sha256": "5707674d759d3e1e3511fd9611c288ff08143dc5d747d6446b99006f4867313f"
+    },
+    "captures/DAT01A_CAL_live_01/results-comparison.png": {
+      "bytes": 212441,
+      "sha256": "844f7c096f53d9891156aaedfcc4fcb6e3b49863e07340e990ad344c09c4de27"
     },
     "captures/DAT01A_CAL_live_01/run.json": {
       "bytes": 649,
@@ -488,6 +600,18 @@
       "bytes": 60996,
       "sha256": "2837a0bfbb68cdbc846f44d593e27eb946b0d2c7ce991ddab723eebd9b0e2f07"
     },
+    "captures/DAT01A_CAL_live_02/capture-channels.png": {
+      "bytes": 187028,
+      "sha256": "4ec8abe306d982ccc72eed2f21b5dac1b5e9c99504d7c4edbc65711ef2a2018a"
+    },
+    "captures/DAT01A_CAL_live_02/capture-waveform.png": {
+      "bytes": 168278,
+      "sha256": "247743126400583b57a91a8533d81a2a518a0466e78576b6080035af7f314d79"
+    },
+    "captures/DAT01A_CAL_live_02/README.md": {
+      "bytes": 2267,
+      "sha256": "353941041c24a3ad2c72cbbf3358785b84273022a842340bbe515ac78dff906d"
+    },
     "captures/DAT01A_CAL_live_02/reference.json": {
       "bytes": 7909,
       "sha256": "e007817bc9a37f3a775fca48abf0f8752dd22cbeb8c8e0d587e8f24607521075"
@@ -499,6 +623,10 @@
     "captures/DAT01A_CAL_live_02/registers.json": {
       "bytes": 4194,
       "sha256": "b3f07d2b70e6389451c87bd50a7474ebc09d396956fad8748f8448d6fed85cf5"
+    },
+    "captures/DAT01A_CAL_live_02/results-comparison.png": {
+      "bytes": 212441,
+      "sha256": "844f7c096f53d9891156aaedfcc4fcb6e3b49863e07340e990ad344c09c4de27"
     },
     "captures/DAT01A_CAL_live_02/run.json": {
       "bytes": 737,
@@ -532,6 +660,18 @@
       "bytes": 61000,
       "sha256": "2c1d1cd644868baebcc8a6b9020716ed42c1b016b9fb5fd0ba32530a8782d155"
     },
+    "captures/DAT01A_CAL_live_03/capture-channels.png": {
+      "bytes": 187655,
+      "sha256": "8e2fb5fdf5ed43c2d11c74b524aab12c4abbbf9fcffcda4e6825490120a6f040"
+    },
+    "captures/DAT01A_CAL_live_03/capture-waveform.png": {
+      "bytes": 167247,
+      "sha256": "2245eddbe54c478b2ecb5e786db137d95185ba5ee8f9e213602c35b32259b47a"
+    },
+    "captures/DAT01A_CAL_live_03/README.md": {
+      "bytes": 2270,
+      "sha256": "bb993435bf2d9f9ff459e9bd0bde92b1a84e1e54f63fdd40a278fc60b3207d75"
+    },
     "captures/DAT01A_CAL_live_03/reference.json": {
       "bytes": 7916,
       "sha256": "91de78d73efdf75a2ea49e027e32b41bc1b01b1a6d1605eac69e0a0b9d5463af"
@@ -543,6 +683,10 @@
     "captures/DAT01A_CAL_live_03/registers.json": {
       "bytes": 4194,
       "sha256": "b198724abe90815aa9ca214a64d8a0226682a10172ed2c3b0545b4bc382eb39d"
+    },
+    "captures/DAT01A_CAL_live_03/results-comparison.png": {
+      "bytes": 212441,
+      "sha256": "844f7c096f53d9891156aaedfcc4fcb6e3b49863e07340e990ad344c09c4de27"
     },
     "captures/DAT01A_CAL_live_03/run.json": {
       "bytes": 1073,
@@ -576,6 +720,18 @@
       "bytes": 61641,
       "sha256": "548a8a51dbdfd43f18e3226637a125ddf751b3e9884f1d8246290b95a3564150"
     },
+    "captures/DAT01A_CAL_PGA2_live_03/capture-channels.png": {
+      "bytes": 190025,
+      "sha256": "3572799d521f4ad795ba2b6ab61319e9279c3164216f1c854883bb1217dfbc52"
+    },
+    "captures/DAT01A_CAL_PGA2_live_03/capture-waveform.png": {
+      "bytes": 170684,
+      "sha256": "f7a44466b72acd11ec6efc423f073063ca7b71c4cba465a4668d660411b5b3c0"
+    },
+    "captures/DAT01A_CAL_PGA2_live_03/README.md": {
+      "bytes": 2275,
+      "sha256": "49e925161adad87a6cbfba37ea67710ae7c276ae6ed7108604e195b6a5515c28"
+    },
     "captures/DAT01A_CAL_PGA2_live_03/reference.json": {
       "bytes": 8051,
       "sha256": "07f3ba014d7dd6bc45c83863b01ca3d902c2d28d755071c9b425148e3c6ea969"
@@ -587,6 +743,10 @@
     "captures/DAT01A_CAL_PGA2_live_03/registers.json": {
       "bytes": 4194,
       "sha256": "0632ba2f8c7fc2a6225aef2a67cddcf7952f03a99d84b1aff35439dbafdc9ac1"
+    },
+    "captures/DAT01A_CAL_PGA2_live_03/results-comparison.png": {
+      "bytes": 212441,
+      "sha256": "844f7c096f53d9891156aaedfcc4fcb6e3b49863e07340e990ad344c09c4de27"
     },
     "captures/DAT01A_CAL_PGA2_live_03/run.json": {
       "bytes": 754,
@@ -620,6 +780,18 @@
       "bytes": 60585,
       "sha256": "6e740844a82327d84e9189a22246777227eba63024bacfb03347055df250fb7e"
     },
+    "captures/DAT01A_CAL_shared_restored_live_01/capture-channels.png": {
+      "bytes": 188761,
+      "sha256": "36e367d4404146b943c7e3ae41a1b9cc93267f6296cd5ee5bbe250e4b9d6edb9"
+    },
+    "captures/DAT01A_CAL_shared_restored_live_01/capture-waveform.png": {
+      "bytes": 172477,
+      "sha256": "5dbeec64911e01b96303044651d972694b6d7f2222a53baf17f1a8073abedc1e"
+    },
+    "captures/DAT01A_CAL_shared_restored_live_01/README.md": {
+      "bytes": 2283,
+      "sha256": "841388c001a7cff198402c4f454d859f6fed13fc8bd825d76e3298fe97cd13ab"
+    },
     "captures/DAT01A_CAL_shared_restored_live_01/reference.json": {
       "bytes": 6875,
       "sha256": "8b31140cdfc66e66e50d2933777337d28c02062e7af21672390e9203f88a21e8"
@@ -631,6 +803,10 @@
     "captures/DAT01A_CAL_shared_restored_live_01/registers.json": {
       "bytes": 4194,
       "sha256": "2207c368480fbab0018d0e75991c7463f6a7ee6f626d3ded1051cb0abade5c41"
+    },
+    "captures/DAT01A_CAL_shared_restored_live_01/results-comparison.png": {
+      "bytes": 212441,
+      "sha256": "844f7c096f53d9891156aaedfcc4fcb6e3b49863e07340e990ad344c09c4de27"
     },
     "captures/DAT01A_CAL_shared_restored_live_01/run.json": {
       "bytes": 1117,
@@ -656,9 +832,17 @@
       "bytes": 60602,
       "sha256": "e7fbf27f3c7c41eaa999475a06135475426bb87b9ecb6b20c6418d1259b6a7e4"
     },
+    "captures/DAT01A_SWITCH_OFF_PGA1_RAW_01/capture-waveform.png": {
+      "bytes": 239190,
+      "sha256": "f133c40d64459a648c4136703faa6991bb52065700fcd44c44fa75c23a920321"
+    },
     "captures/DAT01A_SWITCH_OFF_PGA1_RAW_01/diagnostic.json": {
       "bytes": 716,
       "sha256": "d827f14cd5ade2ec4f79b45e26b269de813a8aef2a77f86ffe64f1434b17111e"
+    },
+    "captures/DAT01A_SWITCH_OFF_PGA1_RAW_01/README.md": {
+      "bytes": 2162,
+      "sha256": "80783d0dc8957de13c333b460eea0689833afde7e5a1d2b4c257c78e065bd4aa"
     },
     "captures/DAT01A_SWITCH_OFF_PGA1_RAW_01/registers.csv": {
       "bytes": 693,
@@ -667,6 +851,10 @@
     "captures/DAT01A_SWITCH_OFF_PGA1_RAW_01/registers.json": {
       "bytes": 5591,
       "sha256": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+    },
+    "captures/DAT01A_SWITCH_OFF_PGA1_RAW_01/results-comparison.png": {
+      "bytes": 337633,
+      "sha256": "63e741502339f1613a5fc5d48e0fddf153777d41dec5199b5d19d13830c40a4b"
     },
     "captures/DAT01A_SWITCH_OFF_PGA1_RAW_01/serial.log": {
       "bytes": 40768,
@@ -680,9 +868,17 @@
       "bytes": 41607,
       "sha256": "033d91f62705028e6e7ca1f43708dba361e670244287c115ef530c2ba965892d"
     },
+    "captures/DAT01A_SWITCH_OFF_PGA4_RAW_01/capture-waveform.png": {
+      "bytes": 207251,
+      "sha256": "29b872367aa7e709e59ab72f2ad7599854d58f9436420e736d5096bdb044187c"
+    },
     "captures/DAT01A_SWITCH_OFF_PGA4_RAW_01/diagnostic.json": {
       "bytes": 716,
       "sha256": "65a976bd7a52f18561a83adf3a138b5fcb87c37e998a7fb2a004240ec9d5c9c2"
+    },
+    "captures/DAT01A_SWITCH_OFF_PGA4_RAW_01/README.md": {
+      "bytes": 2162,
+      "sha256": "206c832011eeab38937a9d0e28b0dc8659a102a7bec3b9c2799551f819f9636e"
     },
     "captures/DAT01A_SWITCH_OFF_PGA4_RAW_01/registers.csv": {
       "bytes": 693,
@@ -691,6 +887,10 @@
     "captures/DAT01A_SWITCH_OFF_PGA4_RAW_01/registers.json": {
       "bytes": 5591,
       "sha256": "8773fdcba20b1bd3416e3f5ce2ad296f7333da6629b9006aabf492d041729cca"
+    },
+    "captures/DAT01A_SWITCH_OFF_PGA4_RAW_01/results-comparison.png": {
+      "bytes": 278647,
+      "sha256": "4eed9bfddc5ef7afc0eff15a364aa85d50dcf1f85ac3eabc478a41486c58f2e7"
     },
     "captures/DAT01A_SWITCH_OFF_PGA4_RAW_01/serial.log": {
       "bytes": 42044,
@@ -712,6 +912,18 @@
       "bytes": 59684,
       "sha256": "d78c6d4aea8c4269f8470b9c5afc3eabdb0b26c48da6fede218e223002a83c3f"
     },
+    "captures/DAT01A_SWITCHED_6V_PGA2_live_01/capture-channels.png": {
+      "bytes": 193581,
+      "sha256": "a8a94f943d2719a6c8f786a6e99c3c5cfde39c20ea3fee592695ff30c9c2df9d"
+    },
+    "captures/DAT01A_SWITCHED_6V_PGA2_live_01/capture-waveform.png": {
+      "bytes": 178489,
+      "sha256": "5073c729720c78b7f88f7c1ec48897449066e236a1c684c90ef029c3714c9df4"
+    },
+    "captures/DAT01A_SWITCHED_6V_PGA2_live_01/README.md": {
+      "bytes": 2439,
+      "sha256": "025e0d18d048628ebe8e42779f8a748fd09baad942dfe198300e87d11a3b527a"
+    },
     "captures/DAT01A_SWITCHED_6V_PGA2_live_01/reference.json": {
       "bytes": 8051,
       "sha256": "c1c49863f5dbd7d995a75ac6fea1581717aff5c8ff9c009b83a0e7f20def7653"
@@ -723,6 +935,10 @@
     "captures/DAT01A_SWITCHED_6V_PGA2_live_01/registers.json": {
       "bytes": 4194,
       "sha256": "472d9136f07a762b3c5c92cf7f5e5ee7267338320c291499ccd534b5ea66187a"
+    },
+    "captures/DAT01A_SWITCHED_6V_PGA2_live_01/results-comparison.png": {
+      "bytes": 253632,
+      "sha256": "e4d443cee237db300ea46b93724c50bfe45ce05853c3502a7fdbd8f5c7c39ea8"
     },
     "captures/DAT01A_SWITCHED_6V_PGA2_live_01/run.json": {
       "bytes": 1128,
@@ -760,6 +976,18 @@
       "bytes": 60971,
       "sha256": "c42a8bf31ba86195477bd9f97bae7ddebd48b96dfba3f6764d6cc07c4a3b1281"
     },
+    "captures/DAT01A_SWITCHED_6V_PGA4_live_01/capture-channels.png": {
+      "bytes": 189760,
+      "sha256": "e27a74abe00374784eded4dfc6f9f53a9236e84e4f2b42facc642f9d9b1ae0b1"
+    },
+    "captures/DAT01A_SWITCHED_6V_PGA4_live_01/capture-waveform.png": {
+      "bytes": 176717,
+      "sha256": "02807351ddafda995b6b391dc45610199a52f467425ce73a3f771baad848af4b"
+    },
+    "captures/DAT01A_SWITCHED_6V_PGA4_live_01/README.md": {
+      "bytes": 2439,
+      "sha256": "046b3ee11699f1a20e4bbf3532dc91c52bacae1f2f4dffcda67cb501a229592d"
+    },
     "captures/DAT01A_SWITCHED_6V_PGA4_live_01/reference.json": {
       "bytes": 8176,
       "sha256": "333ea3d523200bf3659dea4ba7dab5b6b7a6b9e2e559859d6dabf55c196f1049"
@@ -771,6 +999,10 @@
     "captures/DAT01A_SWITCHED_6V_PGA4_live_01/registers.json": {
       "bytes": 4194,
       "sha256": "c23db13193d10e6122e61afeed03affd2496b9aa0e33e595e19adb6d056c2c2e"
+    },
+    "captures/DAT01A_SWITCHED_6V_PGA4_live_01/results-comparison.png": {
+      "bytes": 253632,
+      "sha256": "e4d443cee237db300ea46b93724c50bfe45ce05853c3502a7fdbd8f5c7c39ea8"
     },
     "captures/DAT01A_SWITCHED_6V_PGA4_live_01/run.json": {
       "bytes": 1128,
@@ -808,6 +1040,18 @@
       "bytes": 60571,
       "sha256": "009dd03f4ad015653bc4beff8cd519cf91fe5843d19147fd9603e917c739abc1"
     },
+    "captures/DAT01A_SWITCHED_live_02/capture-channels.png": {
+      "bytes": 188246,
+      "sha256": "4372a331924f6465a64ab64442bcd998c7d26a7ccb57828fdf33769d8d70d0cf"
+    },
+    "captures/DAT01A_SWITCHED_live_02/capture-waveform.png": {
+      "bytes": 171222,
+      "sha256": "1f1234ad65236c743c0248821afde11930128e398e18a5c1ed9711e2633e29cb"
+    },
+    "captures/DAT01A_SWITCHED_live_02/README.md": {
+      "bytes": 2390,
+      "sha256": "6d0e1d4e3073f2d202295b06abe0245f2e94ce3060c8bfe2a6e3aa7ef1450010"
+    },
     "captures/DAT01A_SWITCHED_live_02/reference.json": {
       "bytes": 8181,
       "sha256": "6125a49629992115588dd46abbe62b90251fa7cf2ea3f9fac7c94e784c87d7b6"
@@ -819,6 +1063,10 @@
     "captures/DAT01A_SWITCHED_live_02/registers.json": {
       "bytes": 4194,
       "sha256": "65af09e7e710d7ad3061e6afad4143eaada2e407f5ca372731fefd27e0ae74a1"
+    },
+    "captures/DAT01A_SWITCHED_live_02/results-comparison.png": {
+      "bytes": 253632,
+      "sha256": "e4d443cee237db300ea46b93724c50bfe45ce05853c3502a7fdbd8f5c7c39ea8"
     },
     "captures/DAT01A_SWITCHED_live_02/run.json": {
       "bytes": 1116,
@@ -852,6 +1100,18 @@
       "bytes": 60340,
       "sha256": "f12eaf910059794e11a428fcc5abf3d122c164ef634551ca83d29788eccd9200"
     },
+    "captures/FUSEBOX_ABTR_12V_PGA1_live_02/capture-channels.png": {
+      "bytes": 188299,
+      "sha256": "41847b97ad235fcdca8f3ea24c9b9d1dbe887cb6439698b8245be16f0283eb6d"
+    },
+    "captures/FUSEBOX_ABTR_12V_PGA1_live_02/capture-waveform.png": {
+      "bytes": 171675,
+      "sha256": "deb202206177412633efcd42662ae852523fc1735fcd3357fbb1f7692942908e"
+    },
+    "captures/FUSEBOX_ABTR_12V_PGA1_live_02/README.md": {
+      "bytes": 2254,
+      "sha256": "d0ec16aae20d6732ef8b0f1d9771397d5580648cadc34fff09b8e7a25ce7af4e"
+    },
     "captures/FUSEBOX_ABTR_12V_PGA1_live_02/reference.json": {
       "bytes": 8045,
       "sha256": "9f8a531fe56140b15f491ed62e31ba323fd9fb94c17f37bb7e2e2d7736373a3d"
@@ -863,6 +1123,10 @@
     "captures/FUSEBOX_ABTR_12V_PGA1_live_02/registers.json": {
       "bytes": 4194,
       "sha256": "321d41a0293110bef61563751515e76601c16ecb5471f257c88f36860bba5577"
+    },
+    "captures/FUSEBOX_ABTR_12V_PGA1_live_02/results-comparison.png": {
+      "bytes": 225176,
+      "sha256": "7d3b560665771d9d891398ecd16c3ce54f47dc69e671ed882bc203a9c020bd0a"
     },
     "captures/FUSEBOX_ABTR_12V_PGA1_live_02/run.json": {
       "bytes": 1132,
@@ -896,6 +1160,18 @@
       "bytes": 59496,
       "sha256": "978f6274478a716d4710dff8d2163a751e68d79dd58f8e27212a7366ebf6dba1"
     },
+    "captures/FUSEBOX_ABTR_8V_PGA1_live_02/capture-channels.png": {
+      "bytes": 191763,
+      "sha256": "d47705c14d311f279f84537f350aacee3287108c9d530d081946dfaab3dc0591"
+    },
+    "captures/FUSEBOX_ABTR_8V_PGA1_live_02/capture-waveform.png": {
+      "bytes": 171834,
+      "sha256": "9b323b9ae97e5c604350d962cf20fa91bbe326779ea4f7769ca7817556304f13"
+    },
+    "captures/FUSEBOX_ABTR_8V_PGA1_live_02/README.md": {
+      "bytes": 2252,
+      "sha256": "69672f49008524d6e1ba0bcc27ff29ba9753e9523300e1e899e762c5e881f7f6"
+    },
     "captures/FUSEBOX_ABTR_8V_PGA1_live_02/reference.json": {
       "bytes": 8046,
       "sha256": "adad79e229cd74c47fcc775f423ca5a6729b22d1c6d4c3520220ea2bac3c61a0"
@@ -907,6 +1183,10 @@
     "captures/FUSEBOX_ABTR_8V_PGA1_live_02/registers.json": {
       "bytes": 4194,
       "sha256": "7308a838150ac20cd62542b13f6ee162be0a76e82d6d7fcdc95d9922302909eb"
+    },
+    "captures/FUSEBOX_ABTR_8V_PGA1_live_02/results-comparison.png": {
+      "bytes": 225176,
+      "sha256": "7d3b560665771d9d891398ecd16c3ce54f47dc69e671ed882bc203a9c020bd0a"
     },
     "captures/FUSEBOX_ABTR_8V_PGA1_live_02/run.json": {
       "bytes": 1129,
@@ -932,9 +1212,17 @@
       "bytes": 60543,
       "sha256": "33a1450d9d247e6c2ef6c93f48825bbe74bfa0b752b3f179d8a78d08e294feb2"
     },
+    "captures/NO_AC_INPUT_PGA1_RAW_01/capture-waveform.png": {
+      "bytes": 335095,
+      "sha256": "da69f90052ae491a13863743445bffdd9ccf680ef43ab86fbb33748a21b9bbad"
+    },
     "captures/NO_AC_INPUT_PGA1_RAW_01/diagnostic.json": {
       "bytes": 703,
       "sha256": "ebdfc917ad0853aa161cb337a65cb5d04a302487188a2a6cbd1a9911af0eac9c"
+    },
+    "captures/NO_AC_INPUT_PGA1_RAW_01/README.md": {
+      "bytes": 2202,
+      "sha256": "e145af89d1afd001e0051e2b0b5d704f73ae7f97d7af1eb187850daedb2496f1"
     },
     "captures/NO_AC_INPUT_PGA1_RAW_01/registers.csv": {
       "bytes": 693,
@@ -943,6 +1231,10 @@
     "captures/NO_AC_INPUT_PGA1_RAW_01/registers.json": {
       "bytes": 5591,
       "sha256": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+    },
+    "captures/NO_AC_INPUT_PGA1_RAW_01/results-comparison.png": {
+      "bytes": 337633,
+      "sha256": "63e741502339f1613a5fc5d48e0fddf153777d41dec5199b5d19d13830c40a4b"
     },
     "captures/NO_AC_INPUT_PGA1_RAW_01/serial.log": {
       "bytes": 38184,
@@ -956,9 +1248,17 @@
       "bytes": 39029,
       "sha256": "2ac7c9688e5cd4fb2c6fbb7b16316bff7783e7a25321ebdb26f21407a310605d"
     },
+    "captures/NO_AC_INPUT_PGA4_RAW_01/capture-waveform.png": {
+      "bytes": 282531,
+      "sha256": "58417a0d31e55a5e886b2bc16cd5172004e0f9e8e861279edd02213f70795446"
+    },
     "captures/NO_AC_INPUT_PGA4_RAW_01/diagnostic.json": {
       "bytes": 703,
       "sha256": "c9bc9c58cae2f4613bd1abe715cb94d9e0c6ce24a7a9f3c9b3fcd1c562708aff"
+    },
+    "captures/NO_AC_INPUT_PGA4_RAW_01/README.md": {
+      "bytes": 2202,
+      "sha256": "bf050b735f8f116967259cecd49bf29de6d1c3416028a1e6a926b142b07f93cc"
     },
     "captures/NO_AC_INPUT_PGA4_RAW_01/registers.csv": {
       "bytes": 693,
@@ -967,6 +1267,10 @@
     "captures/NO_AC_INPUT_PGA4_RAW_01/registers.json": {
       "bytes": 5591,
       "sha256": "8773fdcba20b1bd3416e3f5ce2ad296f7333da6629b9006aabf492d041729cca"
+    },
+    "captures/NO_AC_INPUT_PGA4_RAW_01/results-comparison.png": {
+      "bytes": 278647,
+      "sha256": "4eed9bfddc5ef7afc0eff15a364aa85d50dcf1f85ac3eabc478a41486c58f2e7"
     },
     "captures/NO_AC_INPUT_PGA4_RAW_01/serial.log": {
       "bytes": 39240,
@@ -988,6 +1292,18 @@
       "bytes": 59966,
       "sha256": "c7080b76c70b43a0a4ad46465876a4d05b2b6a0c7432bffec75d9ff1c7f3f158"
     },
+    "captures/UNBRANDED_12V_60mA_PGA1_live_02/capture-channels.png": {
+      "bytes": 175777,
+      "sha256": "fc6cbfc1bf6c27b45bd940db2b4f979bc389f68b6c2adbe21929a7c2e0ee4361"
+    },
+    "captures/UNBRANDED_12V_60mA_PGA1_live_02/capture-waveform.png": {
+      "bytes": 160897,
+      "sha256": "8513681633c78ec2566edd0acb25e724d9eb92e1672cc2317e326b4209b40429"
+    },
+    "captures/UNBRANDED_12V_60mA_PGA1_live_02/README.md": {
+      "bytes": 2269,
+      "sha256": "eac3bc07b50fc23ef710cc0836ca26420fa7550dfaa66de3bc8129bbc8fce779"
+    },
     "captures/UNBRANDED_12V_60mA_PGA1_live_02/reference.json": {
       "bytes": 8051,
       "sha256": "3e66835b94b126fc19c7361c9f6dbfe5ed41c292e20c3023d2b939f9339cdc4a"
@@ -999,6 +1315,10 @@
     "captures/UNBRANDED_12V_60mA_PGA1_live_02/registers.json": {
       "bytes": 4194,
       "sha256": "b1f044ec2f684054c4f1f2bb63d8d67830904143fbf84dda23ee1f56b780e45c"
+    },
+    "captures/UNBRANDED_12V_60mA_PGA1_live_02/results-comparison.png": {
+      "bytes": 205217,
+      "sha256": "25ca67ee84a80a9370433f82fc252841591df3c4ab461e8819310c76d377b9f9"
     },
     "captures/UNBRANDED_12V_60mA_PGA1_live_02/run.json": {
       "bytes": 1131,
@@ -1032,6 +1352,18 @@
       "bytes": 59923,
       "sha256": "97f183c334278fcccc10116ea3619885ae754ac0214aa8f6ad9fa685a1eae741"
     },
+    "captures/WENZHOU_12V_1VA_PGA1_fixed_01/capture-channels.png": {
+      "bytes": 177452,
+      "sha256": "f29e95161513ef46d2c2a534360698a33ea5d89ded23ee89d1814d09b7c38851"
+    },
+    "captures/WENZHOU_12V_1VA_PGA1_fixed_01/capture-waveform.png": {
+      "bytes": 161369,
+      "sha256": "a81316a4efa71aeec6c2be2976cfef70baa623417b08d1c8c314724b8761f46d"
+    },
+    "captures/WENZHOU_12V_1VA_PGA1_fixed_01/README.md": {
+      "bytes": 2261,
+      "sha256": "cf0f1d4fb228a051717a3ec713a4cb695adb538b3cc88f1825c699b9b88d0924"
+    },
     "captures/WENZHOU_12V_1VA_PGA1_fixed_01/reference.json": {
       "bytes": 48,
       "sha256": "13f8fe375c6435b26fc316dddf8aef20184dc0bf02f2d517880ba6dd349dcfac"
@@ -1043,6 +1375,10 @@
     "captures/WENZHOU_12V_1VA_PGA1_fixed_01/registers.json": {
       "bytes": 4194,
       "sha256": "bc089dadd8f2a579392c3190754255ccf64fc315bc8bd097c3abe6ea9796f43f"
+    },
+    "captures/WENZHOU_12V_1VA_PGA1_fixed_01/results-comparison.png": {
+      "bytes": 224839,
+      "sha256": "520b4142cc286cd2a88d427944aa810f482ea7edb8f457cc8f5e0daddfd48e11"
     },
     "captures/WENZHOU_12V_1VA_PGA1_fixed_01/run.json": {
       "bytes": 1023,
@@ -1076,6 +1412,18 @@
       "bytes": 59916,
       "sha256": "c3fd575212c88c9851e9247cdacbc1fb584a87c9b2a87a415a42d9701662c500"
     },
+    "captures/WENZHOU_12V_2VA_PGA1_fixed_01/capture-channels.png": {
+      "bytes": 180755,
+      "sha256": "af525f8470ecb0a3c5c9b4ac44eaad5d728a9dce7f2a40b58f0263bea9259d61"
+    },
+    "captures/WENZHOU_12V_2VA_PGA1_fixed_01/capture-waveform.png": {
+      "bytes": 162732,
+      "sha256": "a72fe351aeca117289b3780da219c73caa3a267cdf6e0beff0e8b05d5329af1a"
+    },
+    "captures/WENZHOU_12V_2VA_PGA1_fixed_01/README.md": {
+      "bytes": 2261,
+      "sha256": "b66a7a60f116274bf7e06b993ae3cc5b608c617ec6c8deb99f78218df2a63e79"
+    },
     "captures/WENZHOU_12V_2VA_PGA1_fixed_01/reference.json": {
       "bytes": 48,
       "sha256": "121e3f6e9486eff65048998609f69321596ad3ce8d918cc8aa6e1d8cf41a67c8"
@@ -1087,6 +1435,10 @@
     "captures/WENZHOU_12V_2VA_PGA1_fixed_01/registers.json": {
       "bytes": 4194,
       "sha256": "f89802d5f1d9197a0abbb962cdd7489b1f7fa151611bf6ce7804a89b306361e1"
+    },
+    "captures/WENZHOU_12V_2VA_PGA1_fixed_01/results-comparison.png": {
+      "bytes": 196684,
+      "sha256": "154bacd05f149a26b69a4b727bb99a88308e952d46806d8928dc547574973bbe"
     },
     "captures/WENZHOU_12V_2VA_PGA1_fixed_01/run.json": {
       "bytes": 1023,
@@ -1112,9 +1464,21 @@
       "bytes": 60570,
       "sha256": "83dd1cded04675e508fc6749b41de5627d2fa62379660658715ffa05ee51ea56"
     },
+    "captures/ZETTLER_BV33287_W1_PGA1_DIAGNOSTIC_01/capture-channels.png": {
+      "bytes": 190358,
+      "sha256": "208411518480c672407ad0ef819005c7595904d15bab365bd2453bdb116444f3"
+    },
+    "captures/ZETTLER_BV33287_W1_PGA1_DIAGNOSTIC_01/capture-waveform.png": {
+      "bytes": 215162,
+      "sha256": "61e0b833eeec4c0de06d1f45921394d9253354ce13c3b59d8f66eae65e71f63e"
+    },
     "captures/ZETTLER_BV33287_W1_PGA1_DIAGNOSTIC_01/diagnostic.json": {
       "bytes": 1033,
       "sha256": "57133dc6254fe7833b4ab559b40f0138760a982ccc4a7f77f15d15402af3d157"
+    },
+    "captures/ZETTLER_BV33287_W1_PGA1_DIAGNOSTIC_01/README.md": {
+      "bytes": 2454,
+      "sha256": "48fc3885830a542e7e15f6597d8817d527fc6c35f83824ea308e6c039dad42c7"
     },
     "captures/ZETTLER_BV33287_W1_PGA1_DIAGNOSTIC_01/registers.csv": {
       "bytes": 693,
@@ -1123,6 +1487,10 @@
     "captures/ZETTLER_BV33287_W1_PGA1_DIAGNOSTIC_01/registers.json": {
       "bytes": 5591,
       "sha256": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+    },
+    "captures/ZETTLER_BV33287_W1_PGA1_DIAGNOSTIC_01/results-comparison.png": {
+      "bytes": 215162,
+      "sha256": "61e0b833eeec4c0de06d1f45921394d9253354ce13c3b59d8f66eae65e71f63e"
     },
     "captures/ZETTLER_BV33287_W1_PGA1_DIAGNOSTIC_01/serial.log": {
       "bytes": 60096,
@@ -1140,13 +1508,9 @@
       "bytes": 60878,
       "sha256": "c1c53c1b5f0cd7b9bfbf1fa25f9fd73299bfa72137fddea512d130dc9d21f23a"
     },
-    "FILES.md": {
-      "bytes": 27165,
-      "sha256": "00c4a6fcedd40b50adefb986513c27d4a3a47f93b1c742d2562017a9ab17f14d"
-    },
     "README.md": {
-      "bytes": 18070,
-      "sha256": "4468b27f2030299906c61eb62bb25e57ee35393a6b97d893f23f6abdc040dfca"
+      "bytes": 19286,
+      "sha256": "1c0d4037fd2007ddc270f3570c8277c7fc8bc2516fa5960ced19716d199e547d"
     },
     "reproduction/analyze_waveform.py": {
       "bytes": 8278,
@@ -1187,6 +1551,10 @@
     "TRANSFORMER_REVIEW.json": {
       "bytes": 16665,
       "sha256": "1783ff8e8102b192419af4215e8a612d52d7a27b6b4409e018bb6d4a3f907b75"
+    },
+    "FILES.md": {
+      "bytes": 38405,
+      "sha256": "109736f55b1ba6977fd1797f8a32fb2616ab7a22b9cdc79f50e723bd882a3361"
     }
   }
 }
