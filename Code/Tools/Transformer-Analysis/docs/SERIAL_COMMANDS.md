@@ -1,4 +1,4 @@
-# Serial commands — Transformer Analysis 0.1.5
+# Serial commands — Transformer Analysis 0.1.6
 
 These commands go to the running board in a serial terminal, **not** to PowerShell/bash. Prefer the PC capture and restoration helpers for a recorded test. Close one serial owner before opening another; avoid resetting the board before restoring its saved snapshot.
 

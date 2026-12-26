@@ -1,6 +1,6 @@
 # IPEM S3-AI Transformer Analysis utility
 
-**Package 0.1.5 — source package.** Firmware and PC tools carry the same utility version. This folder is self-contained and has no dependency on `Code/DMA/WIP`.
+**Package 0.1.6 — source package.** Firmware and PC tools carry the same utility version. This folder is self-contained and has no dependency on `Code/DMA/WIP`.
 
 This utility helps compare the **transformers**, their output levels, calibration settings and recorded waveforms. It uses the board's SPI and DMA facilities to perform that investigation. It is not primarily a DMA example or a general-purpose power-monitoring application.
 
@@ -186,6 +186,54 @@ Compare two saved runs without connecting hardware:
 - THD/harmonic estimates cover a short preview and the whole sensing path. Lower THD does not alone prove a more faithful mains waveform.
 - See the [analysis page](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) for plot examples, ordinary-monitoring context, input qualifications and measured comparisons.
 
+## Example calibration output
+
+The fixed-reference option is a **manual-input voltage calibration helper**: enter the mains RMS voltage measured by your DMM, and retain the resulting register codes.
+
+The following **illustrative V1-only example** starts at UgainA = 40000, reads 200 V against a 240 V reference, and finishes at 48000. It shows the output format, not settings to copy unchanged into a board.
+
+```text
+TC_CAL_RESULT,UgainA=48000,UgainB=52800,UgainC=52800,reference_V=240.000000,selection=V1,volatile_only=1
+TC_CAL_REGISTER,name=MMode1,address=0x0034,value_dec=0,value_hex=0x0000,voltage_PGA=1
+TC_CAL_REGISTER,name=UgainA,address=0x0061,value_dec=48000,value_hex=0xBB80,PGA_multiplier=1,digital_vs_default=0.909090909,digital_from_start=1.200000000,check_reference_over_measured=1.000000000
+```
+
+| Output value | Meaning | Where it goes |
+|---|---|---|
+| `MMode1`, address `0x0034`, value `0x0000` here | Complete mode word; this example selects 1x voltage PGA with other fields zero. | The target firmware's ATM90E36A mode/PGA initialization. Use the **actual complete word** printed for your run. |
+| `UgainA`, address `0x0061`, `48000` / `0xBB80` here | Final V1 digital correction code. Decimal and hex represent the same number. | The target firmware's V1 voltage-gain setting, using its register/API conventions. |
+| `UgainB` / `UgainC`, addresses `0x0065` / `0x0069` | V2/V3 corrections. In this V1-only example they remain at 52800 and are **not calibrated**. | For shared3 runs, use each channel's own printed result; additional register-report lines are emitted. |
+| `PGA_multiplier=1` | Analogue gain of 1x; available choices are 1x, 2x and 4x. | It is encoded in MMode1, not applied as an extra voltage multiplication. |
+| `digital_vs_default=0.909090909` | 48000 / 52800, relative to the default digital coefficient. | Explanation only; not another register or extra multiplier. |
+| `digital_from_start=1.2` | 48000 / 40000: total digital correction during this attempt. | Explanation only; already included in the final code. |
+| `check_reference_over_measured=1` | Final reference/reading check ratio after convergence. | Verification only, not another calibration setting. |
+| `volatile_only=1` | The utility does not save these settings to flash. | Retain the result and deliberately integrate it into your own firmware. |
+
+**Why the correction must not be applied twice:** the new Ugain code changes a 200 V reading to 240 V in this example. Multiplying that corrected reading by 1.2 again would display **288 V**, 20% too high. Software power/energy calculations can also be wrong if they use that wrongly scaled voltage. Once the final Ugain code is applied, do not repeat the same correction in a display, filter or application multiplier.
+
+### Arduino and PlatformIO
+
+Both use the same register values when running the same Arduino-framework application. PlatformIO is the build environment; it does not change the calibration maths. For the illustrative V1-only result above, a configuration header might retain:
+
+```cpp
+#include <stdint.h>
+constexpr uint16_t voltage_mode_word = 0x0000;
+constexpr uint16_t voltage_gain_v1 = 0xBB80; // 48000 decimal
+```
+
+These constants **do not write the meter by themselves**. Map them to the existing meter-initialization settings/API in the target application. Preserve unrelated mode fields and use the required protected-block/checksum handling. Repeat the meter check after installation.
+
+### YAML / ESPHome
+
+YAML calibration fields belong to the component being used. There is no universal `UgainA` or `MMode1` YAML key. A field may accept a raw register code, a library-specific coefficient or a software output multiplier; those meanings are different.
+
+- For a component exposing raw meter gain/mode settings, use its documented mapping and units for the printed register values.
+- A software `multiply` filter changes a reported reading; it does not configure the analogue PGA or necessarily write Ugain.
+- Do not apply the same voltage correction both in the meter and again in a software filter.
+- The supplied [ESPHome DMA examples](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/ESPHome/) remain development examples. This calibration utility is separate Arduino-framework firmware; its values require deliberate integration, not flashing both firmwares at once.
+
+Read [the calculation and register guide](docs/CALIBRATION.md) for the exact formula, PGA bit fields, rounding, limits and verification steps. The `TC_CAL_RESULT` and `TC_CAL_REGISTER` lines precede restoration; a later restored snapshot contains the original values, not the calibration you intend to retain.
+
 ## Files saved by a run
 
 | File | Meaning |
@@ -215,6 +263,7 @@ The full receive lasts approximately one second; its preview retains up to 1,600
 Transformer-Analysis/
 ├── docs/
 │   ├── BOARD_COMPATIBILITY.md
+│   ├── CALIBRATION.md
 │   ├── CODE_GUIDE.md
 │   ├── SERIAL_COMMANDS.md
 │   └── VALIDATION.md
@@ -268,6 +317,6 @@ Transformer-Analysis/
 
 ## Licence and status
 
-The repository's [GPL licence](LICENSE) is included unchanged. Package 0.1.5 has been prepared from the bench-tested `0.1.5-wip.1` controller; it is not yet published or flashed as a new build. See [VERSION.md](VERSION.md) for the exact checks and remaining limits.
+The repository's [GPL licence](LICENSE) is included unchanged. Package 0.1.6 has been prepared from the bench-tested `0.1.5-wip.1` controller; it is not yet published or flashed as a new build. See [VERSION.md](VERSION.md) for the exact checks and remaining limits.
 
 DitroniX.net

@@ -1,6 +1,6 @@
 /*
  * Dave Williams, DitroniX 2019-2026 | https://ditronix.net
- * IPEM S3-AI Transformer Analysis utility | package 0.1.5
+ * IPEM S3-AI Transformer Analysis utility | package 0.1.6
  * Purpose: transformer comparison/calibration; SPI readings + DMA waveforms.
  * Analysis: https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis
  * Guide: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Transformer-Comparison
@@ -228,6 +228,22 @@ void tickCalibration(){
   if(converged){calibration.active=false;calibrated=true;
     Serial.printf("TC_CAL_RESULT,UgainA=%u,UgainB=%u,UgainC=%u,reference_V=%.6f,selection=%s,volatile_only=1\n",
       adjust.values[0],adjust.values[4],adjust.values[8],reference,selectedPhases==1?"V1":"shared3");
+    /*
+     * Copy report: keep each register address/value beside its meaning. The
+     * complete MMode1 word includes preserved fields; PGA 2x is not a word of 2.
+     * These are saved calibration results, not input protection or auto-ranging.
+     */
+    unsigned modeWord=unsigned(config.values[0x34-0x31]);
+    Serial.printf("TC_CAL_REGISTER,name=MMode1,address=0x0034,value_dec=%u,value_hex=0x%04X,voltage_PGA=%u\n",
+      modeWord,modeWord,voltagePga);
+    const char *gainNames[3]={"UgainA","UgainB","UgainC"};
+    for(unsigned c=0;c<3;++c)if(selected(c)){
+      unsigned code=unsigned(adjust.values[c*4]);
+      double fromStart=calibration.previousGain[c]?double(code)/calibration.previousGain[c]:NAN;
+      Serial.printf("TC_CAL_REGISTER,name=%s,address=0x%04X,value_dec=%u,value_hex=0x%04X,PGA_multiplier=%u,digital_vs_default=%.9f,digital_from_start=%.9f,check_reference_over_measured=%.9f\n",
+        gainNames[c],0x61U+c*4,code,code,voltagePga,double(code)/52800.0,fromStart,
+        reference/calibration.measured[c].mean());
+    }
     done("calibrate",true);return;}
   if(calibration.updates>=MAX_UPDATES){abortCalibration("maximum updates reached");return;}
   for(unsigned c=0;c<3;++c)if(selected(c))adjust.values[c*4]=next[c];

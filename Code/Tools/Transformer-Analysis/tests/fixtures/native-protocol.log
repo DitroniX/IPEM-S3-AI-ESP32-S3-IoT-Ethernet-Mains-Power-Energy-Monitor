@@ -64,9 +64,13 @@ TC_CAL_WINDOW,V2,measured_V=240.000000,reference_V=240.000000,error_pct=0.000000
 TC_CAL_STABILITY,V3,mean_V=240.000000,min_V=240.000000,max_V=240.000000,readings=8
 TC_CAL_WINDOW,V3,measured_V=240.000000,reference_V=240.000000,error_pct=0.000000,Ugain=38000,updates=1
 TC_CAL_RESULT,UgainA=36000,UgainB=37000,UgainC=38000,reference_V=240.000000,selection=shared3,volatile_only=1
+TC_CAL_REGISTER,name=MMode1,address=0x0034,value_dec=16469,value_hex=0x4055,voltage_PGA=1
+TC_CAL_REGISTER,name=UgainA,address=0x0061,value_dec=36000,value_hex=0x8CA0,PGA_multiplier=1,digital_vs_default=0.681818182,digital_from_start=1.200000000,check_reference_over_measured=1.000000000
+TC_CAL_REGISTER,name=UgainB,address=0x0065,value_dec=37000,value_hex=0x9088,PGA_multiplier=1,digital_vs_default=0.700757576,digital_from_start=28.179741051,check_reference_over_measured=1.000000000
+TC_CAL_REGISTER,name=UgainC,address=0x0069,value_dec=38000,value_hex=0x9470,PGA_multiplier=1,digital_vs_default=0.719696970,digital_from_start=27.838827839,check_reference_over_measured=1.000000000
 TC_DONE,calibrate,PASS
 TC_LIMITS,convergence_error_pct=0.100,ratio_range_limit_pct=0.5,fixed_voltage_range_limit_pct=0.5,window_readings=8,sample_interval_ms=400,max_gain_updates=3,max_quality_retries=3,calibration_timeout_ms=30000,live_ttl_ms=3000,digital_code_use_limit_pct=80,declared_adc_rms_reserve_pct=20
-TC_REPORT,profile=test,version=0.1.5,prepared=1,calibrated=1,fault=0,reference_V=240.000000,reference_live=0,reference_fresh=1,maxline_V=264.000,declared_max_adc_mVrms=400.000,selected_voltage_channels=7
+TC_REPORT,profile=test,version=0.1.6,prepared=1,calibrated=1,fault=0,reference_V=240.000000,reference_live=0,reference_fresh=1,maxline_V=264.000,declared_max_adc_mVrms=400.000,selected_voltage_channels=7
 TC_VOLTAGE,V1,Ugain=36000,measured_V=240.000000
 TC_RAW_SCALE,V1,V_per_count=0.000226274269361,reference_at_capture_V=240.000000,reference_not_synchronized=1
 TC_VOLTAGE,V2,Ugain=37000,measured_V=240.000000

@@ -1,5 +1,5 @@
 # Dave Williams, DitroniX 2019-2026 | https://ditronix.net
-# Transformer Analysis utility 0.1.5 | repository LICENSE applies.
+# Transformer Analysis utility 0.1.6 | repository LICENSE applies.
 """Create the standalone source download; excludes builds and measurements."""
 import hashlib
 import json
@@ -23,7 +23,7 @@ def main():
         if relative.name=='PACKAGE_MANIFEST.json':continue
         files.append(file)
     files.sort(key=lambda p:p.relative_to(root).as_posix())
-    manifest={'package_version':'0.1.5','status':'RELEASE SOURCE',
+    manifest={'package_version':'0.1.6','status':'RELEASE SOURCE',
               'files':{f.relative_to(root).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() for f in files}}
     manifest_path=root/'PACKAGE_MANIFEST.json'
     manifest_path.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')

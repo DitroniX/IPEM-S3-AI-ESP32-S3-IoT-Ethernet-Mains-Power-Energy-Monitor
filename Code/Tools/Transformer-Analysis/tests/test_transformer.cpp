@@ -1,6 +1,6 @@
 /*
  * Dave Williams, DitroniX 2019-2026 | https://ditronix.net
- * IPEM S3-AI Transformer Analysis utility | package 0.1.5
+ * IPEM S3-AI Transformer Analysis utility | package 0.1.6
  * Purpose: transformer comparison/calibration; SPI readings + DMA waveforms.
  * Analysis: https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis
  * Guide: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Transformer-Comparison
@@ -106,6 +106,11 @@ int main(int argc,char **argv){
   cmd("wave");assert(Serial.output.find("WAVE_BEGIN,16,4,1600,8000")!=std::string::npos);
   // Export the actual controller's protocol for the Python parser regression.
   fresh();cmd("registers");preparedTest();cmd("registers");cmd("calibrate");tick(12000);cmd("report");cmd("registers");cmd("wave");
+  assert(Serial.output.find("TC_CAL_REGISTER,name=MMode1,address=0x0034,")!=std::string::npos);
+  assert(Serial.output.find("name=UgainA,address=0x0061,value_dec=36000,value_hex=0x8CA0")!=std::string::npos);
+  assert(Serial.output.find("name=UgainB,address=0x0065,value_dec=37000,value_hex=0x9088")!=std::string::npos);
+  assert(Serial.output.find("name=UgainC,address=0x0069,value_dec=38000,value_hex=0x9470")!=std::string::npos);
+  assert(Serial.output.find("PGA_multiplier=1,digital_vs_default=")!=std::string::npos);
   if(argc>1){std::ofstream log(argv[1]);log<<Serial.output;}
   std::cout<<"PASS: calibration, protected block preservation/rollback, live-reference timeout, waveform and headroom tests\n";
 }

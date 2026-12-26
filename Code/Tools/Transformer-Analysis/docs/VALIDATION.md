@@ -1,4 +1,4 @@
-# Software validation — Transformer Analysis 0.1.5
+# Software validation — Transformer Analysis 0.1.6
 
 These checks do not use physical COM ports. They verify packaging, controller logic, parsing and restoration evidence. Hardware tests belong in the separate analysis records.
 
@@ -43,7 +43,7 @@ The native test creates `tests/native-protocol.log` for the actual-controller pa
 ## What remains separate
 
 - A build/test PASS is not an upload, hardware continuity test or certified accuracy result.
-- The original bench captures identify firmware 0.1.5-wip.1. This packaged 0.1.5 build has not been physically run during packaging.
+- The original bench captures identify firmware 0.1.5-wip.1. This packaged 0.1.6 build has not been physically run during packaging.
 - Keep measured reference modes, ADC pin limits, transformer ratings and capture provenance with each future hardware run.
 
 DitroniX.net

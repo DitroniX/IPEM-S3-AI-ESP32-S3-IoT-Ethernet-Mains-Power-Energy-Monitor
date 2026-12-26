@@ -1,5 +1,5 @@
 # Dave Williams, DitroniX 2019-2026 | https://ditronix.net
-# Transformer Analysis utility 0.1.5 | repository LICENSE applies.
+# Transformer Analysis utility 0.1.6 | repository LICENSE applies.
 """Refresh README trees from tracked inventory plus prepared Tools files.
 
 No Git writes, staging or publishing. Supports sparse checkouts through read-only

@@ -1,5 +1,5 @@
 {
-  "package_version": "0.1.5",
+  "package_version": "0.1.6",
   "status": "RELEASE SOURCE PROVENANCE",
   "hardware_predecessor_version": "0.1.5-wip.1",
   "hardware_logic": "Bench-tested controller/receive logic retained; comments, package identifier and paths updated. New package has not been uploaded.",

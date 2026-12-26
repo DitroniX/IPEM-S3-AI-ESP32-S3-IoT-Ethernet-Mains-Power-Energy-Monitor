@@ -1,4 +1,4 @@
-# Code guide — Transformer Analysis 0.1.5
+# Code guide — Transformer Analysis 0.1.6
 
 ## Start with the data flow
 
@@ -38,8 +38,12 @@ The transformer's actual secondary output and the board's analogue input conditi
 - Harmonic percentages are relative to the fundamental amplitude, not voltage-reading errors. A short-record THD estimate is not the chip's on-chip THD+N register reading.
 - `raw_wave` deliberately leaves calibration eligibility false. Successful framing of noise is not a valid mains calibration.
 
+## Calibration maths and exported values
+
+[Voltage calibration: calculation and copyable registers](CALIBRATION.md) explains the reference/reading ratio, rounding and rejection limits, MMode1/PGA fields, Ugain addresses and the meaning of the exported multipliers. The README includes a worked output example and Arduino/PlatformIO/YAML integration guidance.
+
 ## Further reading
 
-[Analysis and results](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) is the intended published companion. [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) explains the bus roles and visual jumper setup.
+[Analysis and results](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) is the measured companion. [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) explains the bus roles and visual jumper setup.
 
 DitroniX.net
