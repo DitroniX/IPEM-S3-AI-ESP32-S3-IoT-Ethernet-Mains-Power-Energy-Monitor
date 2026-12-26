@@ -1,0 +1,59 @@
+{
+  "scope": "Offline check of saved preview only; no new hardware access. Ten nominal 20 ms cycles, nominal 8 kHz/50 Hz; rectangular one-cycle DFT ratios are diagnostic, not certified THD.",
+  "consecutive_samples": true,
+  "sample_count": 1600,
+  "nominal_cycles": [
+    {
+      "cycle": 1,
+      "AC_RMS_counts": 1641672.6495513425,
+      "third_to_fundamental_pct": 28.895778761019812
+    },
+    {
+      "cycle": 2,
+      "AC_RMS_counts": 1641275.6659039177,
+      "third_to_fundamental_pct": 28.859071642034095
+    },
+    {
+      "cycle": 3,
+      "AC_RMS_counts": 1641748.3822369683,
+      "third_to_fundamental_pct": 28.909402535081945
+    },
+    {
+      "cycle": 4,
+      "AC_RMS_counts": 1641643.4657176158,
+      "third_to_fundamental_pct": 28.9113805173852
+    },
+    {
+      "cycle": 5,
+      "AC_RMS_counts": 1641684.2079872577,
+      "third_to_fundamental_pct": 28.891576165614953
+    },
+    {
+      "cycle": 6,
+      "AC_RMS_counts": 1641396.175982409,
+      "third_to_fundamental_pct": 28.876952139015444
+    },
+    {
+      "cycle": 7,
+      "AC_RMS_counts": 1642032.6174860226,
+      "third_to_fundamental_pct": 28.935589012916473
+    },
+    {
+      "cycle": 8,
+      "AC_RMS_counts": 1641671.0949172487,
+      "third_to_fundamental_pct": 28.887968290858446
+    },
+    {
+      "cycle": 9,
+      "AC_RMS_counts": 1641404.2079489965,
+      "third_to_fundamental_pct": 28.870837977083035
+    },
+    {
+      "cycle": 10,
+      "AC_RMS_counts": 1642039.19842184,
+      "third_to_fundamental_pct": 28.93912457565193
+    }
+  ],
+  "V1_V2_correlation": 0.9999999749850309,
+  "interpretation": "Repeated strong third-harmonic shape exists in the raw samples; plot rendering alone does not explain it. Source/path cause not isolated."
+}

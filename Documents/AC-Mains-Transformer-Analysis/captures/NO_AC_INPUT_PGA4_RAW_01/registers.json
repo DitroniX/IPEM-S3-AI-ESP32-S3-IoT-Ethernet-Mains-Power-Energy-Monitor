@@ -1,0 +1,250 @@
+[
+  {
+    "ConfigStart": {
+      "address": "0x0030",
+      "power_on_default": "0x6886",
+      "value": "0x8765"
+    },
+    "MMode0": {
+      "address": "0x0033",
+      "power_on_default": "0x0087",
+      "value": "0x0087"
+    },
+    "MMode1": {
+      "address": "0x0034",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "CS0": {
+      "address": "0x003B",
+      "power_on_default": "0x421C",
+      "value": "0x421C"
+    },
+    "AdjStart": {
+      "address": "0x0060",
+      "power_on_default": "0x6886",
+      "value": "0x8765"
+    },
+    "UgainA": {
+      "address": "0x0061",
+      "power_on_default": "0xCE40",
+      "value": "0x9AD6"
+    },
+    "UoffsetA": {
+      "address": "0x0063",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "UgainB": {
+      "address": "0x0065",
+      "power_on_default": "0xCE40",
+      "value": "0x9BE5"
+    },
+    "UoffsetB": {
+      "address": "0x0067",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "UgainC": {
+      "address": "0x0069",
+      "power_on_default": "0xCE40",
+      "value": "0x9BDA"
+    },
+    "UoffsetC": {
+      "address": "0x006B",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "CS3": {
+      "address": "0x006F",
+      "power_on_default": "0x8EBE",
+      "value": "0x73F9"
+    }
+  },
+  {
+    "ConfigStart": {
+      "address": "0x0030",
+      "power_on_default": "0x6886",
+      "value": "0x8765"
+    },
+    "MMode0": {
+      "address": "0x0033",
+      "power_on_default": "0x0087",
+      "value": "0x0087"
+    },
+    "MMode1": {
+      "address": "0x0034",
+      "power_on_default": "0x0000",
+      "value": "0x2A00"
+    },
+    "CS0": {
+      "address": "0x003B",
+      "power_on_default": "0x421C",
+      "value": "0x6846"
+    },
+    "AdjStart": {
+      "address": "0x0060",
+      "power_on_default": "0x6886",
+      "value": "0x8765"
+    },
+    "UgainA": {
+      "address": "0x0061",
+      "power_on_default": "0xCE40",
+      "value": "0x9AD6"
+    },
+    "UoffsetA": {
+      "address": "0x0063",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "UgainB": {
+      "address": "0x0065",
+      "power_on_default": "0xCE40",
+      "value": "0x9BE5"
+    },
+    "UoffsetB": {
+      "address": "0x0067",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "UgainC": {
+      "address": "0x0069",
+      "power_on_default": "0xCE40",
+      "value": "0x9BDA"
+    },
+    "UoffsetC": {
+      "address": "0x006B",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "CS3": {
+      "address": "0x006F",
+      "power_on_default": "0x8EBE",
+      "value": "0x73F9"
+    }
+  },
+  {
+    "ConfigStart": {
+      "address": "0x0030",
+      "power_on_default": "0x6886",
+      "value": "0x8765"
+    },
+    "MMode0": {
+      "address": "0x0033",
+      "power_on_default": "0x0087",
+      "value": "0x0087"
+    },
+    "MMode1": {
+      "address": "0x0034",
+      "power_on_default": "0x0000",
+      "value": "0x2A00"
+    },
+    "CS0": {
+      "address": "0x003B",
+      "power_on_default": "0x421C",
+      "value": "0x6846"
+    },
+    "AdjStart": {
+      "address": "0x0060",
+      "power_on_default": "0x6886",
+      "value": "0x8765"
+    },
+    "UgainA": {
+      "address": "0x0061",
+      "power_on_default": "0xCE40",
+      "value": "0x9AD6"
+    },
+    "UoffsetA": {
+      "address": "0x0063",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "UgainB": {
+      "address": "0x0065",
+      "power_on_default": "0xCE40",
+      "value": "0x9BE5"
+    },
+    "UoffsetB": {
+      "address": "0x0067",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "UgainC": {
+      "address": "0x0069",
+      "power_on_default": "0xCE40",
+      "value": "0x9BDA"
+    },
+    "UoffsetC": {
+      "address": "0x006B",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "CS3": {
+      "address": "0x006F",
+      "power_on_default": "0x8EBE",
+      "value": "0x73F9"
+    }
+  },
+  {
+    "ConfigStart": {
+      "address": "0x0030",
+      "power_on_default": "0x6886",
+      "value": "0x8765"
+    },
+    "MMode0": {
+      "address": "0x0033",
+      "power_on_default": "0x0087",
+      "value": "0x0087"
+    },
+    "MMode1": {
+      "address": "0x0034",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "CS0": {
+      "address": "0x003B",
+      "power_on_default": "0x421C",
+      "value": "0x421C"
+    },
+    "AdjStart": {
+      "address": "0x0060",
+      "power_on_default": "0x6886",
+      "value": "0x8765"
+    },
+    "UgainA": {
+      "address": "0x0061",
+      "power_on_default": "0xCE40",
+      "value": "0x9AD6"
+    },
+    "UoffsetA": {
+      "address": "0x0063",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "UgainB": {
+      "address": "0x0065",
+      "power_on_default": "0xCE40",
+      "value": "0x9BE5"
+    },
+    "UoffsetB": {
+      "address": "0x0067",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "UgainC": {
+      "address": "0x0069",
+      "power_on_default": "0xCE40",
+      "value": "0x9BDA"
+    },
+    "UoffsetC": {
+      "address": "0x006B",
+      "power_on_default": "0x0000",
+      "value": "0x0000"
+    },
+    "CS3": {
+      "address": "0x006F",
+      "power_on_default": "0x8EBE",
+      "value": "0x73F9"
+    }
+  }
+]

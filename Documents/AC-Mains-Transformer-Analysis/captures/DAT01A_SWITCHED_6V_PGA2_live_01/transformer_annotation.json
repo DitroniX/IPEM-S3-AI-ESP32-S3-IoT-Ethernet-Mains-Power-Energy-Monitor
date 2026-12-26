@@ -1,0 +1,9 @@
+{
+  "transformer": "DAT01A SWITCHED",
+  "display_name": "DAT01A SWITCHED 4 V tap (6.3 V measured)",
+  "corrected_tap_label_V": 4,
+  "measured_secondary_V_AC": 6.3,
+  "correction": "User corrected the initially stated six-volt tapping to the four-volt tapping after both captures. The measured 6.3 V AC remains unchanged.",
+  "capture_integrity": "Original run names, folders, logs and settings retained unchanged. Their 6V wording reflects the initial tap description, not the corrected tap marking.",
+  "publication": "local draft only"
+}

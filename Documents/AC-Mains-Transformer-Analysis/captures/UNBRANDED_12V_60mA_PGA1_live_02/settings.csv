@@ -1,0 +1,4 @@
+name,channel,selected_for_run,PGA_multiplier,Ugain_hex,Ugain_decimal,Ugain_vs_default_ratio,MMode1_hex,reference_mean_V,secondary_reported_V,proposed_secondary_ceiling_V
+Unbranded 12V 60mA,V1,True,1,0xC576,50550,0.9573863636363636,0x0000,241.3448758064516,14.92,
+Unbranded 12V 60mA,V2,True,1,0xC66A,50794,0.9620075757575758,0x0000,241.3448758064516,14.92,
+Unbranded 12V 60mA,V3,True,1,0xC65B,50779,0.9617234848484848,0x0000,241.3448758064516,14.92,

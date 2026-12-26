@@ -1,0 +1,4 @@
+name,channel,selected_for_run,PGA_multiplier,Ugain_hex,Ugain_decimal,Ugain_vs_default_ratio,MMode1_hex,reference_mean_V,secondary_reported_V,proposed_secondary_ceiling_V
+FuseBox ABTR 8V tap,V1,True,1,0xF846,63558,1.20375,0x0000,240.49295806451613,11.8,
+FuseBox ABTR 8V tap,V2,True,1,0xF9D5,63957,1.2113068181818183,0x0000,240.49295806451613,11.8,
+FuseBox ABTR 8V tap,V3,True,1,0xF9A6,63910,1.2104166666666667,0x0000,240.49295806451613,11.8,

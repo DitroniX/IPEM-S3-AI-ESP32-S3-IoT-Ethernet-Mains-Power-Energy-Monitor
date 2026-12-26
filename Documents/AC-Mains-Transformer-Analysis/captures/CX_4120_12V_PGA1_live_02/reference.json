@@ -1,0 +1,317 @@
+[
+  {
+    "time_utc": "2026-12-26T11:37:40.643409+00:00",
+    "voltage_V": 242.0448,
+    "acquired_monotonic": 755056.265
+  },
+  {
+    "time_utc": "2026-12-26T11:37:41.061826+00:00",
+    "voltage_V": 241.947,
+    "acquired_monotonic": 755056.671
+  },
+  {
+    "time_utc": "2026-12-26T11:37:41.473094+00:00",
+    "voltage_V": 242.047,
+    "acquired_monotonic": 755057.093
+  },
+  {
+    "time_utc": "2026-12-26T11:37:41.881262+00:00",
+    "voltage_V": 242.1258,
+    "acquired_monotonic": 755057.515
+  },
+  {
+    "time_utc": "2026-12-26T11:37:42.302202+00:00",
+    "voltage_V": 242.1057,
+    "acquired_monotonic": 755057.921
+  },
+  {
+    "time_utc": "2026-12-26T11:37:42.719329+00:00",
+    "voltage_V": 242.101,
+    "acquired_monotonic": 755058.343
+  },
+  {
+    "time_utc": "2026-12-26T11:37:43.138983+00:00",
+    "voltage_V": 242.0846,
+    "acquired_monotonic": 755058.765
+  },
+  {
+    "time_utc": "2026-12-26T11:37:43.554580+00:00",
+    "voltage_V": 242.0806,
+    "acquired_monotonic": 755059.187
+  },
+  {
+    "time_utc": "2026-12-26T11:37:43.961934+00:00",
+    "voltage_V": 242.0104,
+    "acquired_monotonic": 755059.593
+  },
+  {
+    "time_utc": "2026-12-26T11:37:44.387224+00:00",
+    "voltage_V": 242.0848,
+    "acquired_monotonic": 755060.015
+  },
+  {
+    "time_utc": "2026-12-26T11:37:44.846114+00:00",
+    "voltage_V": 242.0691,
+    "acquired_monotonic": 755060.468
+  },
+  {
+    "time_utc": "2026-12-26T11:37:45.268880+00:00",
+    "voltage_V": 242.0404,
+    "acquired_monotonic": 755060.89
+  },
+  {
+    "time_utc": "2026-12-26T11:37:45.700828+00:00",
+    "voltage_V": 242.105,
+    "acquired_monotonic": 755061.312
+  },
+  {
+    "time_utc": "2026-12-26T11:37:46.118489+00:00",
+    "voltage_V": 242.2275,
+    "acquired_monotonic": 755061.75
+  },
+  {
+    "time_utc": "2026-12-26T11:37:46.538603+00:00",
+    "voltage_V": 242.0988,
+    "acquired_monotonic": 755062.171
+  },
+  {
+    "time_utc": "2026-12-26T11:37:46.953012+00:00",
+    "voltage_V": 242.0076,
+    "acquired_monotonic": 755062.578
+  },
+  {
+    "time_utc": "2026-12-26T11:37:47.369366+00:00",
+    "voltage_V": 242.0832,
+    "acquired_monotonic": 755063.0
+  },
+  {
+    "time_utc": "2026-12-26T11:37:47.840479+00:00",
+    "voltage_V": 242.033,
+    "acquired_monotonic": 755063.468
+  },
+  {
+    "time_utc": "2026-12-26T11:37:48.245944+00:00",
+    "voltage_V": 242.009,
+    "acquired_monotonic": 755063.875
+  },
+  {
+    "time_utc": "2026-12-26T11:37:48.671724+00:00",
+    "voltage_V": 242.0628,
+    "acquired_monotonic": 755064.296
+  },
+  {
+    "time_utc": "2026-12-26T11:37:49.079298+00:00",
+    "voltage_V": 242.0427,
+    "acquired_monotonic": 755064.703
+  },
+  {
+    "time_utc": "2026-12-26T11:37:49.504567+00:00",
+    "voltage_V": 241.9198,
+    "acquired_monotonic": 755065.125
+  },
+  {
+    "time_utc": "2026-12-26T11:37:49.928481+00:00",
+    "voltage_V": 241.9224,
+    "acquired_monotonic": 755065.546
+  },
+  {
+    "time_utc": "2026-12-26T11:37:50.346005+00:00",
+    "voltage_V": 242.0101,
+    "acquired_monotonic": 755065.968
+  },
+  {
+    "time_utc": "2026-12-26T11:37:50.769768+00:00",
+    "voltage_V": 242.17,
+    "acquired_monotonic": 755066.39
+  },
+  {
+    "time_utc": "2026-12-26T11:37:51.191016+00:00",
+    "voltage_V": 242.1207,
+    "acquired_monotonic": 755066.812
+  },
+  {
+    "time_utc": "2026-12-26T11:37:51.612872+00:00",
+    "voltage_V": 242.1445,
+    "acquired_monotonic": 755067.234
+  },
+  {
+    "time_utc": "2026-12-26T11:37:52.023122+00:00",
+    "voltage_V": 242.1414,
+    "acquired_monotonic": 755067.64
+  },
+  {
+    "time_utc": "2026-12-26T11:37:52.485860+00:00",
+    "voltage_V": 242.0972,
+    "acquired_monotonic": 755068.109
+  },
+  {
+    "time_utc": "2026-12-26T11:37:52.907590+00:00",
+    "voltage_V": 242.0455,
+    "acquired_monotonic": 755068.531
+  },
+  {
+    "time_utc": "2026-12-26T11:37:53.320242+00:00",
+    "voltage_V": 242.0622,
+    "acquired_monotonic": 755068.953
+  },
+  {
+    "time_utc": "2026-12-26T11:37:53.736603+00:00",
+    "voltage_V": 242.091,
+    "acquired_monotonic": 755069.359
+  },
+  {
+    "time_utc": "2026-12-26T11:37:54.147259+00:00",
+    "voltage_V": 242.1076,
+    "acquired_monotonic": 755069.781
+  },
+  {
+    "time_utc": "2026-12-26T11:37:54.569867+00:00",
+    "voltage_V": 242.1572,
+    "acquired_monotonic": 755070.203
+  },
+  {
+    "time_utc": "2026-12-26T11:37:54.980257+00:00",
+    "voltage_V": 242.0264,
+    "acquired_monotonic": 755070.593
+  },
+  {
+    "time_utc": "2026-12-26T11:37:55.386546+00:00",
+    "voltage_V": 241.9917,
+    "acquired_monotonic": 755071.015
+  },
+  {
+    "time_utc": "2026-12-26T11:37:55.805821+00:00",
+    "voltage_V": 241.9803,
+    "acquired_monotonic": 755071.437
+  },
+  {
+    "time_utc": "2026-12-26T11:37:56.218349+00:00",
+    "voltage_V": 241.9926,
+    "acquired_monotonic": 755071.843
+  },
+  {
+    "time_utc": "2026-12-26T11:37:56.649627+00:00",
+    "voltage_V": 242.0315,
+    "acquired_monotonic": 755072.281
+  },
+  {
+    "time_utc": "2026-12-26T11:37:57.071358+00:00",
+    "voltage_V": 241.9663,
+    "acquired_monotonic": 755072.703
+  },
+  {
+    "time_utc": "2026-12-26T11:37:57.479724+00:00",
+    "voltage_V": 242.12,
+    "acquired_monotonic": 755073.109
+  },
+  {
+    "time_utc": "2026-12-26T11:37:57.908404+00:00",
+    "voltage_V": 242.0897,
+    "acquired_monotonic": 755073.531
+  },
+  {
+    "time_utc": "2026-12-26T11:37:58.322487+00:00",
+    "voltage_V": 242.0674,
+    "acquired_monotonic": 755073.953
+  },
+  {
+    "time_utc": "2026-12-26T11:37:58.785370+00:00",
+    "voltage_V": 242.236,
+    "acquired_monotonic": 755074.406
+  },
+  {
+    "time_utc": "2026-12-26T11:37:59.198594+00:00",
+    "voltage_V": 242.3221,
+    "acquired_monotonic": 755074.828
+  },
+  {
+    "time_utc": "2026-12-26T11:37:59.608959+00:00",
+    "voltage_V": 242.3274,
+    "acquired_monotonic": 755075.234
+  },
+  {
+    "time_utc": "2026-12-26T11:38:00.021004+00:00",
+    "voltage_V": 242.3351,
+    "acquired_monotonic": 755075.64
+  },
+  {
+    "time_utc": "2026-12-26T11:38:00.436712+00:00",
+    "voltage_V": 242.4185,
+    "acquired_monotonic": 755076.062
+  },
+  {
+    "time_utc": "2026-12-26T11:38:00.884457+00:00",
+    "voltage_V": 242.3755,
+    "acquired_monotonic": 755076.515
+  },
+  {
+    "time_utc": "2026-12-26T11:38:01.304128+00:00",
+    "voltage_V": 242.3766,
+    "acquired_monotonic": 755076.937
+  },
+  {
+    "time_utc": "2026-12-26T11:38:01.719942+00:00",
+    "voltage_V": 242.4467,
+    "acquired_monotonic": 755077.343
+  },
+  {
+    "time_utc": "2026-12-26T11:38:02.136707+00:00",
+    "voltage_V": 242.4374,
+    "acquired_monotonic": 755077.765
+  },
+  {
+    "time_utc": "2026-12-26T11:38:02.545241+00:00",
+    "voltage_V": 242.4015,
+    "acquired_monotonic": 755078.171
+  },
+  {
+    "time_utc": "2026-12-26T11:38:02.969519+00:00",
+    "voltage_V": 242.4035,
+    "acquired_monotonic": 755078.593
+  },
+  {
+    "time_utc": "2026-12-26T11:38:03.431858+00:00",
+    "voltage_V": 242.4808,
+    "acquired_monotonic": 755079.062
+  },
+  {
+    "time_utc": "2026-12-26T11:38:03.881213+00:00",
+    "voltage_V": 242.3965,
+    "acquired_monotonic": 755079.5
+  },
+  {
+    "time_utc": "2026-12-26T11:38:04.304683+00:00",
+    "voltage_V": 242.3932,
+    "acquired_monotonic": 755079.937
+  },
+  {
+    "time_utc": "2026-12-26T11:38:04.714633+00:00",
+    "voltage_V": 242.3831,
+    "acquired_monotonic": 755080.343
+  },
+  {
+    "time_utc": "2026-12-26T11:38:05.132557+00:00",
+    "voltage_V": 242.4592,
+    "acquired_monotonic": 755080.765
+  },
+  {
+    "time_utc": "2026-12-26T11:38:05.557049+00:00",
+    "voltage_V": 242.4851,
+    "acquired_monotonic": 755081.187
+  },
+  {
+    "time_utc": "2026-12-26T11:38:05.977026+00:00",
+    "voltage_V": 242.5233,
+    "acquired_monotonic": 755081.609
+  },
+  {
+    "time_utc": "2026-12-26T11:38:06.429541+00:00",
+    "voltage_V": 242.4451,
+    "acquired_monotonic": 755082.062
+  },
+  {
+    "time_utc": "2026-12-26T11:38:06.879335+00:00",
+    "voltage_V": 242.3243,
+    "acquired_monotonic": 755082.5
+  }
+]

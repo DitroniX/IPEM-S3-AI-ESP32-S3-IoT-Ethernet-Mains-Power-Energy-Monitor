@@ -1,0 +1,26 @@
+{
+  "tool_version": "0.1.0-wip.1",
+  "name": "DAT01A CAL",
+  "calibration_requested": true,
+  "hardware_test_status": "completed",
+  "arguments": {
+    "reference": null,
+    "owon_port": "COM62",
+    "probe_owon": false,
+    "port": "COM11",
+    "name": "DAT01A CAL",
+    "adc_max_mv": 200.0,
+    "max_mains": 245.0,
+    "frequency": 50,
+    "hardware_checked": true,
+    "dmm_normal_reading_confirmed": true,
+    "calibrate": true,
+    "out": "DMA\\local-session\\transformer-compare\\DAT01A_CAL_live_01"
+  },
+  "dmm": {
+    "manufacturer": "OWON",
+    "model": "XDM1041",
+    "firmware": "V4.4.0"
+  },
+  "success": true
+}

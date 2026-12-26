@@ -1,8 +1,10 @@
-# Understanding and adapting the DMA examples
+# How the DMA code works
 
 **New to the tools?** Follow [Computer Setup](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Computer-Setup) for Windows installation, Mac differences, the ZIP download and your first SPI check. It distinguishes computer terminal commands from board commands.
 
 Start with [DMA Basics and the hardware graphics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode), then follow [Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples). The examples are development code, with comments explaining the configuration, data path and limits.
+
+This guide is a walkthrough of the example code: how capture works, which files to read and where to make changes. `CODE_TOUR.md` is its source filename, not a program to run.
 
 ## Start with SPI, capture DMA, then check SPI again
 
@@ -42,3 +44,11 @@ The shared driver configures the ATM through SPI, releases the ESP master, queue
 ## Check your changes
 
 Build the matching PlatformIO policy, run the PC protocol/parser checks, then follow the bench procedure with known hardware settings. Host tests validate software formats; they do not validate a physical network or prove lossless ADC sampling. The [validation notes](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/validation/_files/BUILD_VALIDATION.md/) separate completed checks from pending work.
+
+
+## Example results
+
+- [DMA waveform comparisons](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Waveform-Comparisons) show the I1/V1 example outputs and downloadable captures.
+- [AC Mains Transformer Analysis](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) shows the separate voltage-only investigation, with its utility and downloadable results.
+
+DitroniX.net

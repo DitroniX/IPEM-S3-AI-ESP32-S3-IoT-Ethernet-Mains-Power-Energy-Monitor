@@ -15,3 +15,9 @@ The suite version identifies these examples. It is separate from the hardware re
 ## Educational refinement of this WIP baseline
 
 Expanded source/configuration comments and a code walkthrough explain the SPI-first workflow and modification points. Added loaded CT1 and rectifier-disconnected waveform examples, a configurable PC plot title and explicit UTF-8 text I/O. The firmware protocol and hardware-control logic remain at the tested 0.1.0-wip.1 baseline.
+
+## Dedicated Transformer Analysis utility 0.1.5
+
+The separate task-focused utility now lives in [Code/Tools/Transformer-Analysis](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Tools/Transformer-Analysis/), with its own version and source download. The original DMA suite keeps its tested protocol/version; this revision groups explanatory comments into blocks. See the [analysis and measured outputs](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis).
+
+DitroniX.net

@@ -1,5 +1,10 @@
 # IPEM S3-AI DMA development examples
 
+[Transformer analysis and plots](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) · [Dedicated transformer utility in Tools](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Tools/Transformer-Analysis/) · [Saved test data and settings](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Documents/AC-Mains-Transformer-Analysis/)
+
+
+[Transformer comparison and automatic voltage calibration](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Transformer-Comparison) — live OWON or fixed reference, shared three-channel calibration, voltage-only snapshots and recorded PGA/register settings.
+
 **New to the tools?** Follow [Computer Setup](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Computer-Setup) for Windows installation, Mac differences, the ZIP download and your first SPI check. It distinguishes computer terminal commands from board commands.
 
 ## Complete firmware tree

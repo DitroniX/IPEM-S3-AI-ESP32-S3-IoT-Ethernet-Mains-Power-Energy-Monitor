@@ -1,7 +1,7 @@
 # IPEM S3-AI firmware and examples
 
 <!-- ditronix-code-introduction -->
-Use this folder to explore the code and firmware for **IPEM S3-AI**. The available folders include `Arduino`, `DMA` and `PlatformIO`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+Use this folder to explore the code and firmware for **IPEM S3-AI**. The available folders include `Arduino`, `DMA`, `PlatformIO` and `Tools`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
 <!-- /ditronix-code-introduction -->
 
 <!-- ditronix-guide-links -->
@@ -38,53 +38,217 @@ Read the chosen example’s README, configuration and source header before build
 | [Arduino](Arduino/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
 | [DMA](DMA/) | A self-contained development and testing area for raw waveform capture, including Arduino-framework and ESPHome examples, shared drivers, PC tools and test notes. Start with [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode). |
 | [PlatformIO](PlatformIO/) | PlatformIO projects with a platformio.ini for target board, libraries, upload and serial settings. |
+| [Tools](Tools/) | Task-focused utilities, starting with transformer comparison and calibration. Each tool includes its firmware, PC helpers and instructions. |
 <!-- /ditronix-code-index -->
 
-## Firmware tree
+## Complete firmware tree
 
+<!-- ditronix-project-tree -->
 ```text
 Code/
 ├── Arduino/
-│   ├── ADS1115_ADC_Test/               ADS1115 ADC
-│   ├── DS3231SN_Test/                  RTC
-│   ├── EEPROM_ReadOnly_Test/           EEPROM read
-│   ├── EEPROM_WriteRead_Test/          EEPROM read/write
-│   ├── Ethernet_Basic_LAN_DHCP_Ping/   Ethernet DHCP and ping
-│   ├── Ethernet_Basic_LAN_Test/        Ethernet LAN
-│   ├── Ethernet_Basic_Test/            Ethernet basic
-│   ├── GetMAC_Serial_Test/             MAC address
-│   ├── I2C_Port_Scanner_Test/          I²C scanner
-│   ├── MicroSD_External_Test/          External microSD
-│   ├── MicroSD_OnBoard_Test/           On-board microSD
-│   ├── OLED_Test/                      OLED
-│   ├── OneWire_Temperature_Test/       DS18B20 OneWire
-│   ├── OPTO_PWM_Test/                  Opto PWM
-│   ├── Panel_Test/                     Panel interface
-│   ├── RGB_LED_Test/                   RGB LED
-│   ├── RS_485_Comms_Bi-Directional/    RS-485 bidirectional
-│   ├── RS_485_Comms_RX_Test/           RS-485 receive
-│   ├── RS_485_Comms_TX_Test/           RS-485 transmit
-│   ├── RS-485_EN_Toggle_Test/          RS-485 enable
-│   ├── SPI_Port/                       SPI port
-│   └── TMP102_Test/                    TMP102 temperature
-├── DMA/                             DMA development and testing
-│   └── WIP/
-│       ├── PlatformIO/              Arduino-framework DMA examples
-│       ├── ESPHome/                 ESPHome development variants
-│       ├── common/                  Shared ATM receive driver
-│       ├── PC/                      Capture and analysis tools
-│       ├── docs/                    Setup and testing instructions
-│       ├── examples/                Measured captures and plots
-│       └── validation/              Build and hardware test notes
-└── PlatformIO/
-    ├── IPEM S3-AI ESP32-S3 Basic/      Development starting point
-    ├── IPEM S3-AI ESP32-S3 Test/       GPIO and energy-meter tests
-    └── IPEM S3-AI ESP32-S3 Bring Up Test/
-        ├── include/                    Board and test configuration
-        ├── src/                        Bring-up test firmware
-        ├── Output.md                   Captured serial test output
-        └── platformio.ini              Build, upload and monitor settings
+│   ├── ADS1115_ADC_Test/
+│   │   └── ADS1115_ADC_Test.ino
+│   ├── DS3231SN_Test/
+│   │   └── DS3231SN_Test.ino
+│   ├── EEPROM_ReadOnly_Test/
+│   │   └── EEPROM_ReadOnly_Test.ino
+│   ├── EEPROM_WriteRead_Test/
+│   │   └── EEPROM_WriteRead_Test.ino
+│   ├── Ethernet_Basic_LAN_DHCP_Ping/
+│   │   └── Ethernet_Basic_LAN_DHCP_Ping.ino
+│   ├── Ethernet_Basic_LAN_Test/
+│   │   └── Ethernet_Basic_LAN_Test.ino
+│   ├── Ethernet_Basic_Test/
+│   │   └── Ethernet_Basic_Test.ino
+│   ├── GetMAC_Serial_Test/
+│   │   └── GetMAC_Serial_Test.ino
+│   ├── I2C_Port_Scanner_Test/
+│   │   └── I2C_Port_Scanner_Test.ino
+│   ├── MicroSD_External_Test/
+│   │   └── MicroSD_External_Test.ino
+│   ├── MicroSD_OnBoard_Test/
+│   │   └── MicroSD_OnBoard_Test.ino
+│   ├── OLED_Test/
+│   │   └── OLED_Test.ino
+│   ├── OneWire_Temperature_Test/
+│   │   └── OneWire_Temperature_Test.ino
+│   ├── OPTO_PWM_Test/
+│   │   └── OPTO_PWM_Test.ino
+│   ├── Panel_Test/
+│   │   └── Panel_Test.ino
+│   ├── RGB_LED_Test/
+│   │   └── RGB_LED_Test.ino
+│   ├── RS-485_EN_Toggle_Test/
+│   │   └── RS-485_EN_Toggle_Test.ino
+│   ├── RS_485_Comms_Bi-Directional/
+│   │   └── RS_485_Comms_Bi-Directional.ino
+│   ├── RS_485_Comms_RX_Test/
+│   │   └── RS_485_Comms_RX_Test.ino
+│   ├── RS_485_Comms_TX_Test/
+│   │   └── RS_485_Comms_TX_Test.ino
+│   ├── SPI_Port/
+│   │   └── SPI_Port.ino
+│   ├── TMP102_Test/
+│   │   └── TMP102_Test.ino
+│   └── README.md
+├── DMA/
+│   ├── WIP/
+│   │   ├── common/
+│   │   │   ├── atm_core.h
+│   │   │   └── version.h
+│   │   ├── docs/
+│   │   │   ├── CODE_TOUR.md
+│   │   │   ├── COMPUTER_SETUP.md
+│   │   │   ├── ENCODING_AND_GRAPHICS_RULES.md
+│   │   │   ├── GETTING_STARTED_DMA.md
+│   │   │   ├── JP9_MODE_CONTROL.md
+│   │   │   └── PROTOCOL.md
+│   │   ├── ESPHome/
+│   │   │   ├── .gitignore
+│   │   │   ├── esphome_wip.h
+│   │   │   ├── ha-dashboard.yaml
+│   │   │   ├── ipem-dma-passive.yaml
+│   │   │   ├── ipem-dma-switchable.yaml
+│   │   │   ├── ipem-register.yaml
+│   │   │   └── README.md
+│   │   ├── examples/
+│   │   │   ├── MEASURED_adc_only_usb_analysis.json
+│   │   │   ├── MEASURED_adc_only_usb_metadata.json
+│   │   │   ├── MEASURED_adc_only_usb_summary.json
+│   │   │   ├── MEASURED_adc_only_usb_waveform.png
+│   │   │   ├── MEASURED_adc_only_usb_waveforms.csv
+│   │   │   ├── MEASURED_analysis.json
+│   │   │   ├── MEASURED_dma_rates.png
+│   │   │   ├── MEASURED_loaded_ct1_analysis.json
+│   │   │   ├── MEASURED_loaded_ct1_metadata.json
+│   │   │   ├── MEASURED_loaded_ct1_summary.json
+│   │   │   ├── MEASURED_loaded_ct1_waveform.png
+│   │   │   ├── MEASURED_loaded_ct1_waveforms.csv
+│   │   │   ├── MEASURED_rectifier_feed_comparison.png
+│   │   │   ├── MEASURED_serial_waveform.png
+│   │   │   ├── MEASURED_spi_rates.png
+│   │   │   ├── MEASURED_voltage_harmonics.csv
+│   │   │   ├── MEASURED_voltage_harmonics.png
+│   │   │   ├── MEASURED_waveform_summary.json
+│   │   │   ├── MEASURED_waveforms.csv
+│   │   │   ├── SYNTHETIC_nilm_comparison.csv
+│   │   │   └── theoretical_speed.png
+│   │   ├── PC/
+│   │   │   ├── analyze_waveform.py
+│   │   │   ├── graphs.py
+│   │   │   ├── nilm.py
+│   │   │   ├── README.md
+│   │   │   ├── receive.py
+│   │   │   ├── requirements.txt
+│   │   │   ├── serial_capture.py
+│   │   │   ├── serial_waveform.py
+│   │   │   ├── test_protocol.py
+│   │   │   └── waveform.py
+│   │   ├── PlatformIO/
+│   │   │   ├── src/
+│   │   │   │   └── main.cpp
+│   │   │   └── platformio.ini
+│   │   ├── .gitignore
+│   │   └── README.md
+│   ├── README.md
+│   └── VERSION.md
+├── PlatformIO/
+│   ├── IPEM S3-AI ESP32-S3 Basic/
+│   │   ├── src/
+│   │   │   └── main.cpp
+│   │   ├── .gitignore
+│   │   ├── platformio.ini
+│   │   └── README.md
+│   ├── IPEM S3-AI ESP32-S3 Bring Up Test/
+│   │   ├── .vscode/
+│   │   │   ├── extensions.json
+│   │   │   ├── settings.json
+│   │   │   ├── task-buttons.json
+│   │   │   └── tasks.json
+│   │   ├── include/
+│   │   │   ├── ATM90E36A.h
+│   │   │   ├── BoardConfig.h
+│   │   │   ├── EthernetTest.h
+│   │   │   ├── FixtureTests.h
+│   │   │   ├── Hardware.h
+│   │   │   ├── SensorTests.h
+│   │   │   └── TestOutput.h
+│   │   ├── src/
+│   │   │   ├── ATM90E36A.cpp
+│   │   │   ├── EthernetTest.cpp
+│   │   │   ├── FixtureTests.cpp
+│   │   │   ├── main.cpp
+│   │   │   └── SensorTests.cpp
+│   │   ├── tools/
+│   │   │   └── flash_existing.ps1
+│   │   ├── .gitignore
+│   │   ├── Output.md
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   └── REVISIONS.md
+│   ├── IPEM S3-AI ESP32-S3 Test/
+│   │   ├── include/
+│   │   │   ├── ATM90E3x.h
+│   │   │   └── Hardware.h
+│   │   ├── src/
+│   │   │   ├── ATM90E3x.cpp
+│   │   │   └── main.cpp
+│   │   ├── .gitignore
+│   │   ├── Configuration Header Examples.md
+│   │   ├── Example Output E36.md
+│   │   ├── platformio.ini
+│   │   └── README.md
+│   └── README.md
+├── Tools/
+│   ├── Transformer-Analysis/
+│   │   ├── docs/
+│   │   │   ├── BOARD_COMPATIBILITY.md
+│   │   │   ├── CODE_GUIDE.md
+│   │   │   ├── SERIAL_COMMANDS.md
+│   │   │   └── VALIDATION.md
+│   │   ├── include/
+│   │   │   ├── atm_core.h
+│   │   │   ├── transformer_analysis.h
+│   │   │   └── version.h
+│   │   ├── PC/
+│   │   │   ├── _version.py
+│   │   │   ├── analyze_waveform.py
+│   │   │   ├── capture_diagnostic.py
+│   │   │   ├── plot_residual.py
+│   │   │   ├── plot_transformers.py
+│   │   │   ├── plot_voltage_channels.py
+│   │   │   ├── requirements.txt
+│   │   │   ├── restore_settings.py
+│   │   │   ├── serial_waveform.py
+│   │   │   ├── transformer_compare.py
+│   │   │   ├── transformer_record.py
+│   │   │   └── transformer_reference.py
+│   │   ├── scripts/
+│   │   │   ├── create_source_archive.py
+│   │   │   └── update_firmware_tree.py
+│   │   ├── src/
+│   │   │   └── transformer_compare.cpp
+│   │   ├── tests/
+│   │   │   ├── stubs/
+│   │   │   │   ├── Arduino.h
+│   │   │   │   └── atm_core.h
+│   │   │   ├── test_restore_settings.py
+│   │   │   ├── test_transformer.cpp
+│   │   │   └── test_transformer_reference.py
+│   │   ├── .gitignore
+│   │   ├── LICENSE
+│   │   ├── PACKAGE_MANIFEST.json
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── SOURCE_PROVENANCE.json
+│   │   └── VERSION.md
+│   ├── IPEM-S3AI-Transformer-Analysis.zip
+│   └── README.md
+├── README.md
+└── REVISIONS.md
 ```
+<!-- /ditronix-project-tree -->
 
 The current production bring-up firmware is **v1.2612.04**. It checks the ATM90E36A, I²C devices, OneWire, microSD, Ethernet, supply voltage and board fixture connections.
 
@@ -119,15 +283,4 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
 
-<!-- codex-code-tree -->
-## Code tree
-
-```text
-Code/
-├── Arduino/
-├── DMA/
-└── PlatformIO/
-```
-
-This tree lists the firmware and example areas in this repository.
-<!-- /codex-code-tree -->
+DitroniX.net

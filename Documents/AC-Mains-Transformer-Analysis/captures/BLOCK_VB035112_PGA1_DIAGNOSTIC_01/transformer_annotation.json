@@ -1,0 +1,10 @@
+{
+  "display_name": "BLOCK - secondary DMM on (OOR)",
+  "classification": "Out-of-range testing",
+  "reported_OCV_V_RMS": 20.26,
+  "prior_OCV_reference_V_RMS": null,
+  "secondary_DMM_connected": true,
+  "mains_DMM_connected": true,
+  "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; no new secondary reading while meter removed.",
+  "interpretation": "Recorded waveform is not an operating-range qualification. Source/gain configuration unchanged; time and voltage variation prevent assigning THD changes solely to DMM state."
+}

@@ -1,0 +1,35 @@
+{
+  "tool_version": "0.1.4-wip.1",
+  "name": "Unbranded 12V 60mA",
+  "calibration_requested": true,
+  "hardware_test_status": "completed",
+  "arguments": {
+    "reference": null,
+    "owon_port": "COM62",
+    "probe_owon": false,
+    "port": "COM11",
+    "name": "Unbranded 12V 60mA",
+    "adc_max_mv": 165.0,
+    "max_mains": 245.0,
+    "frequency": 50,
+    "channels": "shared3",
+    "voltage_pga": 1,
+    "secondary_v": 14.92,
+    "secondary_test_ceiling_v": null,
+    "hardware_checked": true,
+    "dmm_normal_reading_confirmed": true,
+    "calibrate": true,
+    "out": "DMA\\local-session\\transformer-compare\\UNBRANDED_12V_60mA_PGA1_live_02"
+  },
+  "capture_pc_source_sha256": {
+    "transformer_compare.py": "441c56d0eab5ffbf89412225c1e3ea26960c798d987bf824a5af58cc23d324bb",
+    "transformer_reference.py": "36e3f6d4140d8465a5d2727d761229eec003565bf82f2447767d99195bc58d02",
+    "transformer_record.py": "42a68cdf15c5ffe11530f21cb4113a83e9d554492ad99a86fefdf1f62af50168"
+  },
+  "dmm": {
+    "manufacturer": "OWON",
+    "model": "XDM1041",
+    "firmware": "V4.4.0"
+  },
+  "success": true
+}

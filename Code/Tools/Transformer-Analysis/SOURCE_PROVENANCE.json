@@ -1,0 +1,25 @@
+{
+  "package_version": "0.1.5",
+  "status": "RELEASE SOURCE PROVENANCE",
+  "hardware_predecessor_version": "0.1.5-wip.1",
+  "hardware_logic": "Bench-tested controller/receive logic retained; comments, package identifier and paths updated. New package has not been uploaded.",
+  "source_sha256": {
+    "bench-controller-and-pc/transformer_compare.cpp": "fbcd3986aedea0b048ecf179477837ffd26663c626b23de1f0185c38efccfe80",
+    "bench-controller-and-pc/transformer_analysis.h": "0993728b0c11d3ba987dcfaae289381d561be1eaf7ee131616d46d2abf6bbfc1",
+    "shared-receive/atm_core.h": "95c5861a35afdf397abedc45cc29c7da481b278a3954a7e289215a8ddc8a1c28",
+    "bench-controller-and-pc/transformer_compare.py": "441c56d0eab5ffbf89412225c1e3ea26960c798d987bf824a5af58cc23d324bb",
+    "bench-controller-and-pc/transformer_reference.py": "36e3f6d4140d8465a5d2727d761229eec003565bf82f2447767d99195bc58d02",
+    "bench-controller-and-pc/transformer_record.py": "42a68cdf15c5ffe11530f21cb4113a83e9d554492ad99a86fefdf1f62af50168",
+    "bench-controller-and-pc/plot_transformers.py": "6c06aff3ef9f574ac0925f793b4a5be9527692ef8a6341f7011d465d850cdf10",
+    "bench-controller-and-pc/plot_voltage_channels.py": "e9ad905cc7bee0af7bbd3b787281650cf21282b6fa8c3f4f61f3cb44e9bdf585",
+    "bench-controller-and-pc/plot_residual.py": "02347bad79b2904964946735a3c86c83ac7cde684f8b35b2b5f5742a5dbedfb8",
+    "bench-controller-and-pc/capture_residual.py": "98f82840b537a817dcbfecb88b8159afd45ad43c28562fd8b8a502c32a2b3cc4",
+    "bench-controller-and-pc/serial_waveform.py": "76cfaf0c7e9bf168e5ff7780680f1476efc26fb70dfb98d0f5ea481c5e66ff68",
+    "bench-controller-and-pc/analyze_waveform.py": "3db9ddc4647a386bb53f8cd46d09790fc6889c672cfe11f2c5796b2974747edc",
+    "bench-controller-and-pc/test_transformer.cpp": "c48b4f518ed8955a9dce8e6c73b7e3a59d0102db40bca66bd57db1595381486d",
+    "bench-controller-and-pc/test_transformer_reference.py": "9081ed3880dadde96c26dbf504b7e0b799f0917cc774ebae53bc0792b9816927",
+    "native-stubs/Arduino.h": "01dae2e3f33ccba9a03d820ca9fb166c0ef1e20f4095bbbf4c6a1c0ae2eff008",
+    "native-stubs/atm_core.h": "9dd982a5f7ed29071b3972042e8c44226904e4a9b66d7c9a60db615bd8abfa1c"
+  },
+  "source_license": "LICENSE copied unchanged from the S3-AI repository"
+}

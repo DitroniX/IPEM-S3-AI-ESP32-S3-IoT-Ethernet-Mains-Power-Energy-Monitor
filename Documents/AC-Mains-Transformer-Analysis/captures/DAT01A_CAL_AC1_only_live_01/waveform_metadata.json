@@ -1,0 +1,11 @@
+{
+  "mask": 16,
+  "width_bytes": 4,
+  "frames": 1600,
+  "nominal_sample_rate_hz": 8000,
+  "channels": [
+    "V1"
+  ],
+  "units": "uncalibrated ADC counts",
+  "timing": "nominal 8 kHz; independent continuity not established"
+}

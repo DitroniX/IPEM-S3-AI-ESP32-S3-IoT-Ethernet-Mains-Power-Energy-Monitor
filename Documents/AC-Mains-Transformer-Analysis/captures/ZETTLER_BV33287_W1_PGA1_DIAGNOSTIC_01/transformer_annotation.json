@@ -1,0 +1,8 @@
+{
+  "display_name": "Zettler BV33287 - OUT-OF-RANGE TESTING",
+  "classification": "Out-of-range testing",
+  "reported_open_circuit_V_RMS_each_winding": 22.4,
+  "secondary_marking": "14-0-14 V",
+  "interpretation": "User confirmed the stated 22.4 V is open-circuit voltage. Diagnostic capture uses one connected winding with sensing load; the actual loaded secondary and ADC pins were not directly remeasured. No auto calibration or normal-input qualification.",
+  "provenance": "Original diagnostic kind extended-range retained in capture evidence; user requested display wording Out-of-range testing."
+}

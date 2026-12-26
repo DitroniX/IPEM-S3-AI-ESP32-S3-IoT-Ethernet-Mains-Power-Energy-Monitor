@@ -1,0 +1,34 @@
+{
+  "tool_version": "0.1.3-wip.1",
+  "name": "DAT01A CAL",
+  "calibration_requested": true,
+  "hardware_test_status": "completed",
+  "arguments": {
+    "reference": null,
+    "owon_port": "COM62",
+    "probe_owon": false,
+    "port": "COM11",
+    "name": "DAT01A CAL",
+    "adc_max_mv": 200.0,
+    "max_mains": 245.0,
+    "frequency": 50,
+    "voltage_pga": 1,
+    "secondary_v": 18.6,
+    "secondary_test_ceiling_v": 20.0,
+    "hardware_checked": true,
+    "dmm_normal_reading_confirmed": true,
+    "calibrate": true,
+    "out": "DMA\\local-session\\transformer-compare\\DAT01A_CAL_live_03"
+  },
+  "capture_pc_source_sha256": {
+    "transformer_compare.py": "a7480283d8faa1eed441f680044a76e8d381f47b27d087192183c0e636fc9f9f",
+    "transformer_reference.py": "36e3f6d4140d8465a5d2727d761229eec003565bf82f2447767d99195bc58d02",
+    "transformer_record.py": "b48106b14a88c3f910aaa8cfde4e2309015639793291b9744f6b24e5376ef456"
+  },
+  "dmm": {
+    "manufacturer": "OWON",
+    "model": "XDM1041",
+    "firmware": "V4.4.0"
+  },
+  "success": true
+}

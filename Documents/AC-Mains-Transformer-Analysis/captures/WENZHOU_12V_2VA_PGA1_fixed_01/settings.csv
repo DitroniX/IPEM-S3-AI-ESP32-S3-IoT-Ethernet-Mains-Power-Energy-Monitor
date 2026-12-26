@@ -1,0 +1,4 @@
+name,channel,selected_for_run,PGA_multiplier,Ugain_hex,Ugain_decimal,Ugain_vs_default_ratio,MMode1_hex,reference_mean_V,secondary_reported_V,proposed_secondary_ceiling_V
+Wenzhou 12V 2VA,V1,True,1,0xD502,54530,1.0327651515151515,0x0000,241.0,13.8,
+Wenzhou 12V 2VA,V2,True,1,0xD60C,54796,1.0378030303030303,0x0000,241.0,13.8,
+Wenzhou 12V 2VA,V3,True,1,0xD5FC,54780,1.0375,0x0000,241.0,13.8,

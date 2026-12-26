@@ -1,0 +1,9 @@
+# Local build environments, credentials and user measurement outputs stay private.
+.pio/
+.venv/
+__pycache__/
+*.pyc
+captures/
+plots/
+validation/
+tests/native-protocol.log

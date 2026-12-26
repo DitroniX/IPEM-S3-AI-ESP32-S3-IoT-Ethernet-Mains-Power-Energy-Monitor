@@ -1,0 +1,479 @@
+{
+  "status": "UNPUBLISHED LOCAL DRAFT",
+  "rows": [
+    {
+      "transformer_test": "DAT01A CAL baseline",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 18.6,
+      "voltage_PGA": 1,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": 4.9619,
+      "status": "Selected baseline; secondary approximate",
+      "capture": "DAT01A_CAL_shared_restored_live_01",
+      "source_hashes": {
+        "serial.log": "d91d234f3193f9dc77346cd52bde8f775f59deb723b55ebec3dbb902f268453c",
+        "registers.json": "2207c368480fbab0018d0e75991c7463f6a7ee6f626d3ded1051cb0abade5c41"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "DAT01A SWITCHED",
+      "tap_marking": "Not recorded",
+      "reported_secondary_V_AC": 19.1,
+      "voltage_PGA": 1,
+      "UgainA": 39405,
+      "UgainB": 39676,
+      "UgainC": 39662,
+      "V1_THD_2_15_pct": 5.27471,
+      "status": "Calibrated",
+      "capture": "DAT01A_SWITCHED_live_02",
+      "source_hashes": {
+        "serial.log": "6ca470275246853c9190872f6c8955d2bded8e45e96cabb234d97374fb1e2c69",
+        "registers.json": "65af09e7e710d7ad3061e6afad4143eaada2e407f5ca372731fefd27e0ae74a1"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "DAT01A SWITCHED",
+      "tap_marking": "4 V",
+      "reported_secondary_V_AC": 6.3,
+      "voltage_PGA": 2,
+      "UgainA": 59507,
+      "UgainB": 59943,
+      "UgainC": 59916,
+      "V1_THD_2_15_pct": 5.28513,
+      "status": "Calibrated; corrected tap marking",
+      "capture": "DAT01A_SWITCHED_6V_PGA2_live_01",
+      "source_hashes": {
+        "serial.log": "b31bc792eb34e296a648d44bd421e2573ca416f1656eaacd878d8e498e0e1799",
+        "registers.json": "472d9136f07a762b3c5c92cf7f5e5ee7267338320c291499ccd534b5ea66187a"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "DAT01A SWITCHED",
+      "tap_marking": "4 V",
+      "reported_secondary_V_AC": 6.3,
+      "voltage_PGA": 4,
+      "UgainA": 29999,
+      "UgainB": 30237,
+      "UgainC": 30224,
+      "V1_THD_2_15_pct": 5.23122,
+      "status": "Calibrated; corrected tap marking",
+      "capture": "DAT01A_SWITCHED_6V_PGA4_live_01",
+      "source_hashes": {
+        "serial.log": "9c5bc08f9775824430bc11197c18cd746c29a0c57f7bae2b43da919bf4804ac2",
+        "registers.json": "c23db13193d10e6122e61afeed03affd2496b9aa0e33e595e19adb6d056c2c2e"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "FuseBox ABTR",
+      "tap_marking": "8 V",
+      "reported_secondary_V_AC": 11.8,
+      "voltage_PGA": 1,
+      "UgainA": 63558,
+      "UgainB": 63957,
+      "UgainC": 63910,
+      "V1_THD_2_15_pct": 5.15717,
+      "status": "Calibrated",
+      "capture": "FUSEBOX_ABTR_8V_PGA1_live_02",
+      "source_hashes": {
+        "serial.log": "cec6a1fdba31f84ac49274847ff93c39dddeed9dfd08f8830b460a85081fd90e",
+        "registers.json": "7308a838150ac20cd62542b13f6ee162be0a76e82d6d7fcdc95d9922302909eb"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "FuseBox ABTR",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 16.7,
+      "voltage_PGA": 1,
+      "UgainA": 45015,
+      "UgainB": 45317,
+      "UgainC": 45310,
+      "V1_THD_2_15_pct": 5.38486,
+      "status": "Calibrated",
+      "capture": "FUSEBOX_ABTR_12V_PGA1_live_02",
+      "source_hashes": {
+        "serial.log": "d458fb3324f4010d11010fdb44ef8fa5cbaaf8a19569ff2a8f99548dc4acebee",
+        "registers.json": "321d41a0293110bef61563751515e76601c16ecb5471f257c88f36860bba5577"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "BL-12v1000",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 15.1,
+      "voltage_PGA": 1,
+      "UgainA": 50018,
+      "UgainB": 50276,
+      "UgainC": 50269,
+      "V1_THD_2_15_pct": 4.6066,
+      "status": "Calibrated",
+      "capture": "BL_12v1000_12V_PGA1_live_01",
+      "source_hashes": {
+        "serial.log": "37704ce71072a996bd024911273d74798bf4f4c495073309f31bf99188f12174",
+        "registers.json": "c72aa13aa8d11bee19960991aa274502da99a57b3e8dc182719eccb8224645b2"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "CX-4120",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 15.4,
+      "voltage_PGA": 1,
+      "UgainA": 49277,
+      "UgainB": 49531,
+      "UgainC": 49530,
+      "V1_THD_2_15_pct": 4.80143,
+      "status": "Calibrated; chassis; one secondary",
+      "capture": "CX_4120_12V_PGA1_live_02",
+      "source_hashes": {
+        "serial.log": "d7812ae461f9314b490f98fa07ddc2bc03445e2e563b5ab26fa402fd39ca2327",
+        "registers.json": "9b9ababe28b78ce290656460610b6df48980e73827735048b4582cf8f9943981"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "Unbranded blue 12 V 60 mA",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 14.92,
+      "voltage_PGA": 1,
+      "UgainA": 50550,
+      "UgainB": 50794,
+      "UgainC": 50779,
+      "V1_THD_2_15_pct": 12.94884,
+      "status": "Calibrated; photographed label; existing China catalogue row",
+      "capture": "UNBRANDED_12V_60mA_PGA1_live_02",
+      "source_hashes": {
+        "serial.log": "c0a76319f3afc9cbe95dea145fccb0f97ea6e9f5f67bc8be09e4498344ecaf68",
+        "registers.json": "b1f044ec2f684054c4f1f2bb63d8d67830904143fbf84dda23ee1f56b780e45c"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "Wenzhou 12 V 2 VA",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 13.8,
+      "voltage_PGA": 1,
+      "UgainA": 54530,
+      "UgainB": 54796,
+      "UgainC": 54780,
+      "V1_THD_2_15_pct": 5.96387,
+      "status": "Calibrated against user-supplied fixed 241 V reference; no live reference trace",
+      "capture": "WENZHOU_12V_2VA_PGA1_fixed_01",
+      "source_hashes": {
+        "serial.log": "6fdd6ea71bfd0bcd7d5b0cf5b7885e9dd3cbe59d301f5061c4939870ff092358",
+        "registers.json": "f89802d5f1d9197a0abbb962cdd7489b1f7fa151611bf6ce7804a89b306361e1"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "Wenzhou 12 V 1 VA",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 13.7,
+      "voltage_PGA": 1,
+      "UgainA": 55216,
+      "UgainB": 55544,
+      "UgainC": 55486,
+      "V1_THD_2_15_pct": 6.55799,
+      "status": "Calibrated against user-supplied fixed 242 V reference; no live reference trace",
+      "capture": "WENZHOU_12V_1VA_PGA1_fixed_01",
+      "source_hashes": {
+        "serial.log": "1d6a98ea488c1ff6b562124dd73c01a7daa3e7c97130ad6fdbae4dc91c0bdd78",
+        "registers.json": "bc089dadd8f2a579392c3190754255ccf64fc315bc8bd097c3abe6ea9796f43f"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "EBERLE BV33287 - connected winding (earlier Zettler alias)",
+      "tap_marking": "14 V section",
+      "reported_secondary_V_AC": 22.4,
+      "voltage_PGA": 1,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": 3.94886,
+      "status": "OUT-OF-RANGE TESTING; OCV reported; no automatic calibration; not approved for normal input use; V1 RMS 1846136.5 counts",
+      "capture": "ZETTLER_BV33287_W1_PGA1_DIAGNOSTIC_01",
+      "source_hashes": {
+        "serial.log": "468008838939619bebb618f420a362350e90bd154333786f8586a5eb1320805a",
+        "registers.json": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "BLOCK VB 0,35/1/12 - secondary DMM on",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 20.26,
+      "voltage_PGA": 1,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": 29.85728,
+      "status": "OUT-OF-RANGE TESTING; DMM initially connected; no automatic calibration; V1 RMS 1641656.8 counts",
+      "capture": "BLOCK_VB035112_PGA1_DIAGNOSTIC_01",
+      "source_hashes": {
+        "serial.log": "ea04bbac8432894c29f6e8af06f07839f64fb3dbf665b883d736eb592ed07865",
+        "registers.json": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "BLOCK VB 0,35/1/12 - secondary DMM off",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": null,
+      "voltage_PGA": 1,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": 25.32776,
+      "status": "OUT-OF-RANGE INVESTIGATION; DMM removed; OCV not remeasured; no automatic calibration; V1 RMS 1566404.2 counts",
+      "capture": "BLOCK_VB035112_NO_SECONDARY_DMM_PGA1_DIAGNOSTIC_01",
+      "source_hashes": {
+        "serial.log": "5aa35b8ee94c9963b0e60254e94c450c414d20cd5ce9d8cda79e370e32cb79e2",
+        "registers.json": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+      },
+      "prior_OCV_V_AC": 20.26,
+      "voltage_basis": "No fresh secondary reading for this capture; prior 20.26 V OCV carried as reference only"
+    },
+    {
+      "transformer_test": "BLOCK VB 0,35/1/12 - secondary DMM returned",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 19.0,
+      "voltage_PGA": 1,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": 23.88321,
+      "status": "Diagnostic follow-up at annotated upper RMS boundary; DMM reconnected; no automatic calibration; V1 RMS 1544159.4 counts",
+      "capture": "BLOCK_VB035112_SECONDARY_DMM_RECONNECTED_PGA1_DIAGNOSTIC_01",
+      "source_hashes": {
+        "serial.log": "f2ab319095ce9c4e3daa89648aa16cb73c445798adbe550d2f7eec31707fd9b1",
+        "registers.json": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "EBERLE BV33287 - other winding (earlier Zettler alias)",
+      "tap_marking": "Other 14 V section",
+      "reported_secondary_V_AC": 22.4,
+      "voltage_PGA": null,
+      "UgainA": null,
+      "UgainB": null,
+      "UgainC": null,
+      "V1_THD_2_15_pct": null,
+      "status": "External OCV reading only; no separate IPEM capture",
+      "capture": null,
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "FuseBox ABTR",
+      "tap_marking": "24 V",
+      "reported_secondary_V_AC": 29.2,
+      "voltage_PGA": null,
+      "UgainA": null,
+      "UgainB": null,
+      "UgainC": null,
+      "V1_THD_2_15_pct": null,
+      "status": "REFERENCE ONLY; external reading; never applied to IPEM",
+      "capture": null,
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "External OCV reference only; not applied to IPEM"
+    },
+    {
+      "transformer_test": "DAT01A CAL - initial",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 18.6,
+      "voltage_PGA": 1,
+      "UgainA": 39625,
+      "UgainB": 39897,
+      "UgainC": 39883,
+      "V1_THD_2_15_pct": 5.03394,
+      "status": "Earlier calibration; secondary approximate",
+      "capture": "DAT01A_CAL_live_01",
+      "source_hashes": {
+        "serial.log": "be4a7147b044ddfaf5ddd141b42a5fba1490d9b0acfece491d5c9fc8c850ea0c",
+        "registers.json": "5707674d759d3e1e3511fd9611c288ff08143dc5d747d6446b99006f4867313f"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "DAT01A CAL - repeat",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 18.6,
+      "voltage_PGA": 1,
+      "UgainA": 39637,
+      "UgainB": 39908,
+      "UgainC": 39897,
+      "V1_THD_2_15_pct": 4.9763,
+      "status": "Earlier calibration; secondary approximate",
+      "capture": "DAT01A_CAL_live_02",
+      "source_hashes": {
+        "serial.log": "e8367bc4e39f71a73cfec09276d9afcd63b348d048c119af06b201f76af88f5e",
+        "registers.json": "b3f07d2b70e6389451c87bd50a7474ebc09d396956fad8748f8448d6fed85cf5"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "DAT01A CAL - shared 1x",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 18.6,
+      "voltage_PGA": 1,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": 5.13067,
+      "status": "Earlier shared capture; secondary approximate",
+      "capture": "DAT01A_CAL_live_03",
+      "source_hashes": {
+        "serial.log": "c72f12a396c28a575209abff9e571794b200e9ec93ab07cfa5e82bc399573504",
+        "registers.json": "b198724abe90815aa9ca214a64d8a0226682a10172ed2c3b0545b4bc382eb39d"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "DAT01A CAL - shared 2x",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 18.6,
+      "voltage_PGA": 2,
+      "UgainA": 19896,
+      "UgainB": 20031,
+      "UgainC": 20027,
+      "V1_THD_2_15_pct": 5.15165,
+      "status": "Earlier PGA comparison; secondary approximate",
+      "capture": "DAT01A_CAL_PGA2_live_03",
+      "source_hashes": {
+        "serial.log": "da4aa5ab2311619a0b648d403550cc22743c36d3b627ed8cc179411755e926ca",
+        "registers.json": "0632ba2f8c7fc2a6225aef2a67cddcf7952f03a99d84b1aff35439dbafdc9ac1"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "DAT01A CAL - AC1 only",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 18.6,
+      "voltage_PGA": 1,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": 5.15288,
+      "status": "V1 only; B/C gains preserved; secondary approximate",
+      "capture": "DAT01A_CAL_AC1_only_live_01",
+      "source_hashes": {
+        "serial.log": "ca2673c53160839978995fd6612751d551bced2084c7ceeca5dfcbfdd70ca099",
+        "registers.json": "2207c368480fbab0018d0e75991c7463f6a7ee6f626d3ded1051cb0abade5c41"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "DAT01A SWITCHED - switch OFF",
+      "tap_marking": "Not reconfirmed",
+      "reported_secondary_V_AC": 0.01,
+      "voltage_PGA": 1,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": null,
+      "status": "Diagnostic; no calibration; V1 RMS 189.1 counts",
+      "capture": "DAT01A_SWITCH_OFF_PGA1_RAW_01",
+      "source_hashes": {
+        "serial.log": "686986a4bb11af96da23c2af6ddf6c5313d9a5e1d88ab91dfe67ad8696ac39c2",
+        "registers.json": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "DAT01A SWITCHED - switch OFF",
+      "tap_marking": "Not reconfirmed",
+      "reported_secondary_V_AC": 0.01,
+      "voltage_PGA": 4,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": null,
+      "status": "Diagnostic; no calibration; V1 RMS 697.6 counts",
+      "capture": "DAT01A_SWITCH_OFF_PGA4_RAW_01",
+      "source_hashes": {
+        "serial.log": "d9238aecaa9099873da15447d862c1f288d0a88aa9ca5b31d802b82e51e7a9f3",
+        "registers.json": "8773fdcba20b1bd3416e3f5ce2ad296f7333da6629b9006aabf492d041729cca"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "User-reported open-circuit/off-load RMS at board AC input; sensing-only setup"
+    },
+    {
+      "transformer_test": "Disconnected AC input baseline",
+      "tap_marking": "None",
+      "reported_secondary_V_AC": null,
+      "voltage_PGA": 1,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": null,
+      "status": "Selected noise-floor baseline; V1 RMS 81.9 counts",
+      "capture": "NO_AC_INPUT_PGA1_RAW_01",
+      "source_hashes": {
+        "serial.log": "f56fa74e62c5fa68cc4b84480bd4cff0dff3459336d6350cb6eabc33628e8e8f",
+        "registers.json": "7ec1f68038d91831f7a82381270ed3442e5e5e61bcea823b6f9a5d79f8cfe474"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "No measured secondary voltage"
+    },
+    {
+      "transformer_test": "Disconnected AC input baseline",
+      "tap_marking": "None",
+      "reported_secondary_V_AC": null,
+      "voltage_PGA": 4,
+      "UgainA": 39638,
+      "UgainB": 39909,
+      "UgainC": 39898,
+      "V1_THD_2_15_pct": null,
+      "status": "Selected noise-floor baseline; V1 RMS 120.1 counts",
+      "capture": "NO_AC_INPUT_PGA4_RAW_01",
+      "source_hashes": {
+        "serial.log": "960b650adac81985570ea70180d08424b55f9caabe0c2ed31d88de6a9e6e40d2",
+        "registers.json": "8773fdcba20b1bd3416e3f5ce2ad296f7333da6629b9006aabf492d041729cca"
+      },
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "No measured secondary voltage"
+    },
+    {
+      "transformer_test": "DAT01A SWITCHED",
+      "tap_marking": "9 V",
+      "reported_secondary_V_AC": null,
+      "voltage_PGA": null,
+      "UgainA": null,
+      "UgainB": null,
+      "UgainC": null,
+      "V1_THD_2_15_pct": null,
+      "status": "Deferred; no measurement or capture",
+      "capture": null,
+      "prior_OCV_V_AC": null,
+      "voltage_basis": "No measured secondary voltage"
+    }
+  ]
+}

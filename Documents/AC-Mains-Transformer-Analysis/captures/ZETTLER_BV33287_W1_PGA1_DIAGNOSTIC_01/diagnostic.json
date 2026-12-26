@@ -1,0 +1,16 @@
+{
+  "publication": "local draft only",
+  "condition": "Zettler BV33287, 14-0-14 V marking; user reports 22.4 V RMS per winding; one winding connected to shared AC1 input; USB power, rectifier feed disconnected. Extended-range diagnostic, nominal negative pin peak exceeds recommended operating bound; automatic calibration disabled.",
+  "name": "ZETTLER_BV33287_W1_1X",
+  "voltage_PGA": 1,
+  "diagnostic_kind": "extended-range",
+  "declared_ADC_max_mVrms": 250.0,
+  "calibration_requested": false,
+  "reference_scaling_used": false,
+  "units": "raw DMA sample counts at recorded gain settings",
+  "source_sha256": "a3be3f2e35a87dedf1ba9df2ff9d53b3a1880064eb511f6417db0c2a36c01c12",
+  "note": "Extended-range diagnostic, not a calibrated or validated operating point. Periodic waveform estimates describe the recorded path only; physical input/pin limits are separate from transport and digital-code checks.",
+  "periodic_qualification_required": false,
+  "waveform_exported": true,
+  "restoration_acknowledged": true
+}

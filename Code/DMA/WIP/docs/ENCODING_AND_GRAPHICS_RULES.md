@@ -12,3 +12,12 @@ Recorded 25 December 2026 after a UTF-8/Windows-1252 copy error damaged punctuat
 - Text in graphics must remain legible in light and dark page themes. Keep title/footer/table text inside a solid contrast panel; do not let the outside mask remove its background. Inspect the final masked PNG against both backgrounds.
 
 - Use the DitroniX standard yellow with a black outline for board-photo arrows and highlight boxes. Keep leader lines clear of labels and show the same treatment consistently across guides.
+
+
+## Readable code comments
+
+- Use `/* ... */` blocks for multi-line C/C++ explanations. Keep short local notes as `//` comments. Preserve the explanation and avoid commenting every code line.
+- Use the appropriate form for other languages: Python docstrings for longer explanations and grouped `#` comments where required by YAML/configuration syntax.
+- Every revised document includes the exact footer text DitroniX.net. Print/PDF output repeats it at bottom left on every page, with page numbering at bottom right.
+
+DitroniX.net

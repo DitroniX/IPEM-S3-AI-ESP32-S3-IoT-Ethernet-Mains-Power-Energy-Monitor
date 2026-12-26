@@ -1,0 +1,29 @@
+{
+  "tool_version": "0.1.3-wip.1",
+  "name": "DAT01A CAL PGA2x",
+  "calibration_requested": true,
+  "hardware_test_status": "completed",
+  "arguments": {
+    "reference": null,
+    "owon_port": "COM62",
+    "probe_owon": false,
+    "port": "COM11",
+    "name": "DAT01A CAL PGA2x",
+    "adc_max_mv": 200.0,
+    "max_mains": 245.0,
+    "frequency": 50,
+    "voltage_pga": 2,
+    "secondary_v": 18.6,
+    "secondary_test_ceiling_v": 20.0,
+    "hardware_checked": true,
+    "dmm_normal_reading_confirmed": true,
+    "calibrate": true,
+    "out": "DMA\\local-session\\transformer-compare\\DAT01A_CAL_PGA2_live_03"
+  },
+  "dmm": {
+    "manufacturer": "OWON",
+    "model": "XDM1041",
+    "firmware": "V4.4.0"
+  },
+  "success": true
+}

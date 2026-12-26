@@ -1,0 +1,10 @@
+# Dave Williams, DitroniX 2019-2026 | https://ditronix.net
+# IPEM S3-AI Transformer Analysis utility | package 0.1.5
+# Purpose: transformer comparison/calibration; SPI readings + DMA waveforms.
+# Analysis: https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis
+# Guide: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Transformer-Comparison
+# Repository LICENSE applies; supplied AS IS. Serial communication, numerical analysis and offline plotting only.
+# No Java, Arduino IDE, Home Assistant or scikit-learn is needed by this utility.
+pyserial>=3.5,<4
+numpy>=1.26,<3
+matplotlib>=3.8,<4

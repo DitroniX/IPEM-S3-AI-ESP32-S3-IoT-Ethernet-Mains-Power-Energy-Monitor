@@ -1,0 +1,4 @@
+name,channel,selected_for_run,PGA_multiplier,Ugain_hex,Ugain_decimal,Ugain_vs_default_ratio,MMode1_hex,reference_mean_V,secondary_reported_V,proposed_secondary_ceiling_V
+BL-12v1000 12V output,V1,True,1,0xC362,50018,0.947310606060606,0x0000,240.9283403225807,15.1,
+BL-12v1000 12V output,V2,True,1,0xC464,50276,0.9521969696969697,0x0000,240.9283403225807,15.1,
+BL-12v1000 12V output,V3,True,1,0xC45D,50269,0.9520643939393939,0x0000,240.9283403225807,15.1,

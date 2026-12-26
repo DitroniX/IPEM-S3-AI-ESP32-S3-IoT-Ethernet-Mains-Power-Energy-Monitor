@@ -1,0 +1,4 @@
+name,channel,selected_for_run,PGA_multiplier,Ugain_hex,Ugain_decimal,Ugain_vs_default_ratio,MMode1_hex,reference_mean_V,secondary_reported_V,proposed_secondary_ceiling_V
+DAT01A CAL,V1,True,1,0x9AD6,39638,0.750719696969697,0x0000,241.44369622641506,18.6,20.0
+DAT01A CAL,V2,True,1,0x9BE5,39909,0.7558522727272727,0x0000,241.44369622641506,18.6,20.0
+DAT01A CAL,V3,True,1,0x9BDA,39898,0.7556439393939394,0x0000,241.44369622641506,18.6,20.0

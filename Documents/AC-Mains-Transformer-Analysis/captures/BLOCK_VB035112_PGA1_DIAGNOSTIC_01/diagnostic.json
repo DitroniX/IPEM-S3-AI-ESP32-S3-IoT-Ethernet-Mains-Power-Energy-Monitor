@@ -1,0 +1,17 @@
+{
+  "publication": "local draft only",
+  "condition": "BLOCK VB 0,35/1/12, nominal single 12 V secondary, reported 20.26 V AC RMS; connected to shared AC1 sensing input. Same USB-powered setup with rectifier feed disconnected. Above schematic 8-19 V annotation; 1x diagnostic only, automatic calibration disabled; loaded secondary and ADC pins not directly measured.",
+  "name": "BLOCK_VB035112_1X",
+  "voltage_PGA": 1,
+  "diagnostic_kind": "out-of-range",
+  "declared_ADC_max_mVrms": 225.0,
+  "calibration_requested": false,
+  "reference_scaling_used": false,
+  "units": "raw DMA sample counts at recorded gain settings",
+  "source_sha256": "98f82840b537a817dcbfecb88b8159afd45ad43c28562fd8b8a502c32a2b3cc4",
+  "note": "Out-of-range diagnostic, not a calibrated or validated operating point. Periodic waveform estimates describe the recorded path only; physical input/pin limits are separate from transport and digital-code checks.",
+  "periodic_qualification_required": false,
+  "waveform_exported": true,
+  "restoration_acknowledged": true,
+  "classification": "Out-of-range testing"
+}

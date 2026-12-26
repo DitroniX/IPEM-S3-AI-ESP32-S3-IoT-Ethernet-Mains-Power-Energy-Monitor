@@ -1,0 +1,4 @@
+name,channel,selected_for_run,PGA_multiplier,Ugain_hex,Ugain_decimal,Ugain_vs_default_ratio,MMode1_hex,reference_mean_V,secondary_reported_V,proposed_secondary_ceiling_V
+CX-4120 12V secondary,V1,True,1,0xC07D,49277,0.9332765151515151,0x0000,242.16884444444457,15.4,
+CX-4120 12V secondary,V2,True,1,0xC17B,49531,0.9380871212121212,0x0000,242.16884444444457,15.4,
+CX-4120 12V secondary,V3,True,1,0xC17A,49530,0.9380681818181819,0x0000,242.16884444444457,15.4,

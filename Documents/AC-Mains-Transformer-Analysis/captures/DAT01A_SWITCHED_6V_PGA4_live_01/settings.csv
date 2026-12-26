@@ -1,0 +1,4 @@
+name,channel,selected_for_run,PGA_multiplier,Ugain_hex,Ugain_decimal,Ugain_vs_default_ratio,MMode1_hex,reference_mean_V,secondary_reported_V,proposed_secondary_ceiling_V
+DAT01A SWITCHED 6V,V1,True,4,0x752F,29999,0.5681628787878787,0x2A00,239.63264126984134,6.3,
+DAT01A SWITCHED 6V,V2,True,4,0x761D,30237,0.5726704545454545,0x2A00,239.63264126984134,6.3,
+DAT01A SWITCHED 6V,V3,True,4,0x7610,30224,0.5724242424242424,0x2A00,239.63264126984134,6.3,

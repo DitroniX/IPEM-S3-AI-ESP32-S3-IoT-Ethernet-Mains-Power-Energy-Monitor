@@ -1,0 +1,14 @@
+{
+  "publication": "local draft only",
+  "condition": "Both transformer AC leads removed from board; USB power only; sharing links fitted; JP9 removed; PM0 PM1 Normal",
+  "name": "NO_AC_INPUT_1X",
+  "voltage_PGA": 1,
+  "calibration_requested": false,
+  "reference_scaling_used": false,
+  "units": "raw DMA sample counts at recorded gain settings",
+  "source_sha256": "b747f23517aaaa04dae6eea6d44a2cb089fb77496f0732bcfe556a44af890b70",
+  "note": "No claimed voltage/power calibration or leakage current measurement. Frequency/THD output is not interpreted for a noise-floor test.",
+  "periodic_qualification_required": false,
+  "waveform_exported": true,
+  "restoration_acknowledged": true
+}
