@@ -1,14 +1,20 @@
 # IPEM S3-AI firmware and examples
 
 <!-- ditronix-code-introduction -->
-Use this folder to explore the code and firmware for **IPEM S3-AI**. The available folders include `Arduino`, `DMA`, `PlatformIO`, `TinyML` and `Tools`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+Use this folder to explore the code and firmware for **IPEM S3-AI**. Choose Arduino, DMA, PlatformIO, TinyML, Tools or the linked Home Assistant / ESPHome examples. Read the chosen example's README and check its dependencies and configuration before building or uploading.
 <!-- /ditronix-code-introduction -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Getting started](https://docs.ditronix.net/projects/ipem-s3-ai/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-s3-ai/Jumper-Configurations) · [FAQ](https://docs.ditronix.net/projects/ipem-s3-ai/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/ipem-s3-ai/Updates) · [Discussions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions)
+[Getting started](https://docs.ditronix.net/projects/ipem-s3-ai/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-s3-ai/Jumper-Configurations) · [FAQ](https://docs.ditronix.net/projects/ipem-s3-ai/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions) · [Registers](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Registers) · [Board updates](https://docs.ditronix.net/projects/ipem-s3-ai/Updates) · [Discussions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
+
+## Choose your code
+
+[Arduino](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/) · [DMA](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/) · [PlatformIO](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/PlatformIO/) · [TinyML](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/TinyML/) · [Tools](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Tools/) · [Home Assistant / ESPHome](https://docs.ditronix.net/code/Home-Assistant-Dev/YAML%20Examples/IPEM%20S3-AI/)
+
+Home Assistant / ESPHome examples live in the Home Assistant repository. They are linked here so there is one maintained source for each application. [Choose SPI or DMA](https://docs.ditronix.net/projects/home-assistant/IPEM-S3-AI) for an overview, or start with the [SPI Monitor setup guide](https://docs.ditronix.net/projects/home-assistant/IPEM-S3-AI-SPI-Monitor) for ordinary metering and the dashboard. SPI register monitoring and DMA waveform capture are separate applications.
 
 ## Board under test
 
@@ -49,6 +55,7 @@ Read the chosen example’s README, configuration and source header before build
 | [PlatformIO](PlatformIO/) | PlatformIO projects with a platformio.ini for target board, libraries, upload and serial settings. |
 | [TinyML](TinyML/) | Beginner machine-learning examples with installation steps, pre-trained models, commented firmware and explained outputs. Start with [TinyML Getting Started](https://docs.ditronix.net/projects/ipem-s3-ai/TinyML-Basics). |
 | [Tools](Tools/) | Task-focused utilities, starting with transformer comparison and calibration. Each tool includes its firmware, PC helpers and instructions. |
+| [Home Assistant / ESPHome](https://docs.ditronix.net/code/Home-Assistant-Dev/YAML%20Examples/IPEM%20S3-AI/) | Configurable ESPHome examples with Wi-Fi and Ethernet, optional peripherals and Home Assistant dashboards. Start with SPI Monitor to read the ATM90E36A's calculated registers. |
 <!-- /ditronix-code-index -->
 
 ## Complete firmware tree
@@ -167,6 +174,45 @@ Code/
 │   ├── LICENSE
 │   ├── README.md
 │   └── VERSION.md
+├── Home Assistant - ESPHome (linked repository)/
+│   ├── SPI-Monitor/
+│   │   ├── dashboard/
+│   │   │   ├── assets/
+│   │   │   │   ├── spi-single-phase-live.jpg
+│   │   │   │   ├── spi-single-phase-status.jpg
+│   │   │   │   ├── spi-split-phase-example.jpg
+│   │   │   │   ├── spi-three-phase-example.jpg
+│   │   │   │   └── spi-three-phase-neutral-example.jpg
+│   │   │   ├── README.md
+│   │   │   ├── spi-dashboard.yaml
+│   │   │   ├── split-phase-dashboard.yaml
+│   │   │   ├── three-phase-dashboard.yaml
+│   │   │   └── three-phase-neutral-dashboard.yaml
+│   │   ├── tests/
+│   │   │   └── test_math.cpp
+│   │   ├── validation/
+│   │   │   └── spi-clock-results.csv
+│   │   ├── board-sensors.yaml
+│   │   ├── DRIVER_PROVENANCE.md
+│   │   ├── FIELD_REFERENCE.md
+│   │   ├── harmonics.yaml
+│   │   ├── heating.yaml
+│   │   ├── LICENSE
+│   │   ├── meter_math.h
+│   │   ├── probe.yaml
+│   │   ├── README.md
+│   │   ├── secrets.example.yaml
+│   │   ├── SOURCE_MANIFEST.json
+│   │   ├── spi_bus.h
+│   │   ├── spi_meter.h
+│   │   ├── spi-home.yaml
+│   │   ├── SPI-Monitor.zip
+│   │   ├── spi-oled.yaml
+│   │   ├── spi-package.yaml
+│   │   ├── UNDERSTANDING_READINGS.md
+│   │   ├── VALIDATION.md
+│   │   └── VERSION.md
+│   └── README.md
 ├── PlatformIO/
 │   ├── IPEM S3-AI ESP32-S3 Basic/
 │   │   ├── src/
@@ -366,6 +412,8 @@ Code/
 ```
 <!-- /ditronix-project-tree -->
 
+The Home Assistant / ESPHome branch links to the maintained examples in the Home Assistant repository; it is not a duplicate folder in this repository.
+
 The current production bring-up firmware is **v1.2612.04**. It checks the ATM90E36A, I²C devices, OneWire, microSD, Ethernet, supply voltage and board fixture connections.
 
 - [Arduino](Arduino/) contains standalone Arduino IDE sketches for checking individual interfaces and devices, including Ethernet, I²C, the OLED, microSD, RS-485, and GPIO. Open the sketch folder for the device you want to test and select **ESP32S3 Dev Module** or the equivalent for your setup.
@@ -399,6 +447,6 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
 
-DitroniX.net
-
 *TensorFlow, the TensorFlow logo and any related marks are trademarks of Google Inc.*
+
+DitroniX.net
