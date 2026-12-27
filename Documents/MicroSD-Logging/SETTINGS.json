@@ -1,0 +1,37 @@
+{
+  "application": "SPI-DMA-microSD",
+  "version": "0.1.0-dev.3",
+  "board_revision": "1.2612.104",
+  "stimulus": "AC sensing on; CT current load off",
+  "SPI_pins": {
+    "CLK": 7,
+    "MOSI": 6,
+    "MISO": 5,
+    "ATM_CS": 4,
+    "SD_CS": 21,
+    "external_CS": 3
+  },
+  "SD_clock_kHz": 400,
+  "capture_requested_ms": 200,
+  "nominal_group_rate_hz": 8000,
+  "divider": 4,
+  "channels_in_wire_order": [
+    "I1",
+    "V1",
+    "I2",
+    "I3"
+  ],
+  "bytes_per_frame": 16,
+  "sample_format": "Signed 24-bit big-endian sample followed by zero padding, per input",
+  "export_frames": 1611,
+  "raw_reconstruction_sha256": "7529fd8878b0122e78f77f604bca0603401d82cdcc093ac46d3745f2dfd06368",
+  "units": "Uncalibrated ADC counts",
+  "continuity": "Nominal accepted-frame time; independent ADC continuity not verified",
+  "batch": {
+    "SPI_only_passes": 1,
+    "DMA_SD_passes": 5,
+    "accepted_frames": 8056,
+    "length_failures": 0,
+    "padding_failures": 0
+  }
+}

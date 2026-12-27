@@ -58,6 +58,10 @@ Read the chosen example’s README, configuration and source header before build
 | [Home Assistant / ESPHome](https://docs.ditronix.net/code/Home-Assistant-Dev/YAML%20Examples/IPEM%20S3-AI/) | Configurable ESPHome examples with Wi-Fi and Ethernet, optional peripherals and Home Assistant dashboards. Start with SPI Monitor to read the ATM90E36A's calculated registers. |
 <!-- /ditronix-code-index -->
 
+## microSD examples
+
+Follow the [microSD connections and card guide](https://docs.ditronix.net/projects/ipem-s3-ai/MicroSD), prepare a card with [MicroSD Formatting](Arduino/MicroSD_Formatting/), or use the [SPI, DMA and microSD logging utility](Tools/SPI-DMA-microSD/) for verified metering/waveform files.
+
 ## Complete firmware tree
 
 <!-- ditronix-project-tree -->
@@ -84,6 +88,14 @@ Code/
 │   │   └── I2C_Port_Scanner_Test.ino
 │   ├── MicroSD_External_Test/
 │   │   └── MicroSD_External_Test.ino
+│   ├── MicroSD_Formatting/
+│   │   ├── BUILD_VALIDATION.json
+│   │   ├── LICENSE
+│   │   ├── MicroSD_Formatting.ino
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── SOURCE_MANIFEST.json
+│   │   └── VERSION.md
 │   ├── MicroSD_OnBoard_Test/
 │   │   └── MicroSD_OnBoard_Test.ino
 │   ├── OLED_Test/
@@ -108,6 +120,7 @@ Code/
 │   │   └── SPI_Port.ino
 │   ├── TMP102_Test/
 │   │   └── TMP102_Test.ino
+│   ├── IPEM-S3AI-MicroSD-Formatting.zip
 │   └── README.md
 ├── DMA/
 │   ├── WIP/
@@ -174,45 +187,6 @@ Code/
 │   ├── LICENSE
 │   ├── README.md
 │   └── VERSION.md
-├── Home Assistant - ESPHome (linked repository)/
-│   ├── SPI-Monitor/
-│   │   ├── dashboard/
-│   │   │   ├── assets/
-│   │   │   │   ├── spi-single-phase-live.jpg
-│   │   │   │   ├── spi-single-phase-status.jpg
-│   │   │   │   ├── spi-split-phase-example.jpg
-│   │   │   │   ├── spi-three-phase-example.jpg
-│   │   │   │   └── spi-three-phase-neutral-example.jpg
-│   │   │   ├── README.md
-│   │   │   ├── spi-dashboard.yaml
-│   │   │   ├── split-phase-dashboard.yaml
-│   │   │   ├── three-phase-dashboard.yaml
-│   │   │   └── three-phase-neutral-dashboard.yaml
-│   │   ├── tests/
-│   │   │   └── test_math.cpp
-│   │   ├── validation/
-│   │   │   └── spi-clock-results.csv
-│   │   ├── board-sensors.yaml
-│   │   ├── DRIVER_PROVENANCE.md
-│   │   ├── FIELD_REFERENCE.md
-│   │   ├── harmonics.yaml
-│   │   ├── heating.yaml
-│   │   ├── LICENSE
-│   │   ├── meter_math.h
-│   │   ├── probe.yaml
-│   │   ├── README.md
-│   │   ├── secrets.example.yaml
-│   │   ├── SOURCE_MANIFEST.json
-│   │   ├── spi_bus.h
-│   │   ├── spi_meter.h
-│   │   ├── spi-home.yaml
-│   │   ├── SPI-Monitor.zip
-│   │   ├── spi-oled.yaml
-│   │   ├── spi-package.yaml
-│   │   ├── UNDERSTANDING_READINGS.md
-│   │   ├── VALIDATION.md
-│   │   └── VERSION.md
-│   └── README.md
 ├── PlatformIO/
 │   ├── IPEM S3-AI ESP32-S3 Basic/
 │   │   ├── src/
@@ -361,6 +335,23 @@ Code/
 │   ├── IPEM-S3AI-TinyML-Power-Analysis.zip
 │   └── README.md
 ├── Tools/
+│   ├── SPI-DMA-microSD/
+│   │   ├── include/
+│   │   │   ├── atm_core.h
+│   │   │   ├── logger_version.h
+│   │   │   └── version.h
+│   │   ├── PC/
+│   │   │   ├── capture_logger.py
+│   │   │   └── requirements.txt
+│   │   ├── src/
+│   │   │   └── main.cpp
+│   │   ├── DRIVER_PROVENANCE.md
+│   │   ├── LICENSE
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── SOURCE_MANIFEST.json
+│   │   ├── VALIDATION.md
+│   │   └── VERSION.md
 │   ├── Transformer-Analysis/
 │   │   ├── docs/
 │   │   │   ├── BOARD_COMPATIBILITY.md
@@ -405,6 +396,7 @@ Code/
 │   │   ├── README.md
 │   │   ├── SOURCE_PROVENANCE.json
 │   │   └── VERSION.md
+│   ├── IPEM-S3AI-SPI-DMA-microSD.zip
 │   ├── IPEM-S3AI-Transformer-Analysis.zip
 │   └── README.md
 ├── README.md

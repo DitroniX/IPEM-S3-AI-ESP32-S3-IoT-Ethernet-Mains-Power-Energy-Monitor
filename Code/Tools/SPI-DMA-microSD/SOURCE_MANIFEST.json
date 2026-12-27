@@ -1,0 +1,73 @@
+{
+  "application": "SPI-DMA-microSD",
+  "version": "0.1.0-dev.3",
+  "status": "Published development example",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 21,
+      "sha256": "fd7410c6cf54ca84f1870145a94ffdd8e18a79f45698c5146ccf744ab6d1e016"
+    },
+    {
+      "path": "DRIVER_PROVENANCE.md",
+      "bytes": 1351,
+      "sha256": "760ac0fb7a719913efc872ce2f987f8ad54bee1294ca27915bf868ab486786a0"
+    },
+    {
+      "path": "include/atm_core.h",
+      "bytes": 19709,
+      "sha256": "6e751ababef5b01f5db52de5bbbe0e3734d53fefd41d0af1ed7c04516cc360bb"
+    },
+    {
+      "path": "include/logger_version.h",
+      "bytes": 266,
+      "sha256": "6e0b3e0f787ec15091e579f841f90afffdfd098c86a5e309c0658c70628b0c38"
+    },
+    {
+      "path": "include/version.h",
+      "bytes": 1118,
+      "sha256": "17ab5454b55d0449b0c9b769f921242fd69827ba2d732db0ce4e7925cb0be153"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "PC/capture_logger.py",
+      "bytes": 3760,
+      "sha256": "e2ef0462b728cbb57f1ec5e0e238600408f1568cacee09db40e930e9b64bbb21"
+    },
+    {
+      "path": "PC/requirements.txt",
+      "bytes": 15,
+      "sha256": "7c3a7b075c67c54222834f80a92ff4a7651995b7e21c4e37370a7d90018c16de"
+    },
+    {
+      "path": "platformio.ini",
+      "bytes": 477,
+      "sha256": "0a8e8004378d2eb24ef493c71d630634723c917c2ed660325c5aaf3e42311783"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9387,
+      "sha256": "76cd970a6ef091f5b8921e01cc3689881adfdc7a07a65cbff820fb4fb38eeaa4"
+    },
+    {
+      "path": "src/main.cpp",
+      "bytes": 18999,
+      "sha256": "deaf5497d86efced262ed58b267306ac8dbee6de3f8ed1440ee5bd58c37b5bd3"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 1923,
+      "sha256": "a430ca8e2aa5de3df24169aa0a35942d64a452ac46c2ef145ce997229387779d"
+    },
+    {
+      "path": "VERSION.md",
+      "bytes": 1237,
+      "sha256": "f1d82c816342b118388897dc0487177e50b0b5a7aaa438a7c70b0b5417c58e68"
+    }
+  ],
+  "bench": "One SPI-only log and five DMA/SD logs pass; 8056 accepted frames; all waveform readbacks and SPI restoration pass"
+}

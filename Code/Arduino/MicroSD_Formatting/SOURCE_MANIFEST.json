@@ -1,0 +1,44 @@
+{
+  "application": "MicroSD_Formatting",
+  "version": "0.1.0-dev.3",
+  "status": "Published development example",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 21,
+      "sha256": "fd7410c6cf54ca84f1870145a94ffdd8e18a79f45698c5146ccf744ab6d1e016"
+    },
+    {
+      "path": "BUILD_VALIDATION.json",
+      "bytes": 839,
+      "sha256": "dc23e04e4d97cef065737f085ac9bf8f6c916ca71589261ac2c964b28e4ab462"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1090,
+      "sha256": "9415841556ee3f425c54626658f794f0f4347ef335b6c2d3a94def0d0fd72711"
+    },
+    {
+      "path": "MicroSD_Formatting.ino",
+      "bytes": 14196,
+      "sha256": "88c3031d806952215919cba1d87e45b6bdfb65959cf3858c8bfe7670ce4181a9"
+    },
+    {
+      "path": "platformio.ini",
+      "bytes": 543,
+      "sha256": "26922478377a0b0292ab56b3e957b60806b858309d1476fcc7f14be792fe1158"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7962,
+      "sha256": "36d1b654c4b09fa32e4f946096d3af2f655ef5cb355a463587d210828af33d0e"
+    },
+    {
+      "path": "VERSION.md",
+      "bytes": 1518,
+      "sha256": "b2cf577fa1e7185d22593cef9b6ea3bc21ad7b4873b53e406a0b4370e46bc16d"
+    }
+  ],
+  "bench_version": "0.1.0-dev.2; two FAT32 formats, four exact 4 KiB write/read passes",
+  "revision_scope": "Dev.3 heading/version only; renamed Arduino/PIO package compiled in both configurations"
+}

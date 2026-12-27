@@ -6,11 +6,11 @@ Open an example from this folder, read its local README and source configuration
 
 ## Reference documents
 
-- [Board devices and functions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
-- [CT clamps](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps)
-- [Rogowski coils](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
-- [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
-- [ATM90E36A register reference](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-Registers)
+- [Board devices and functions](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions)
+- [CT clamps](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E36A firmware example values](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-firmware-example-values)
+- [ATM90E36A register reference](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Registers)
 
 <!-- ditronix-code-index -->
 ## Example index
@@ -54,22 +54,12 @@ Open an example from this folder, read its local README and source configuration
 
 | Example or folder | What it provides |
 | --- | --- |
+| [MicroSD Formatting](MicroSD_Formatting/) | Explicit USER-confirmed FAT32 formatting, exact file verification, heartbeat, dim RGB and optional OLED. |
 | [MicroSD External Test](MicroSD_External_Test/) | Exercise the external microSD interface. |
 | [MicroSD OnBoard Test](MicroSD_OnBoard_Test/) | Exercise the onboard microSD interface. |
 | [OLED Test](OLED_Test/) | Exercise the OLED display and verify the output shown. |
 | [Panel Test](Panel_Test/) | Check the display panel and its controls. |
 <!-- /ditronix-code-index -->
-
-## Complete firmware tree
-
-```text
-Code/
-├── Arduino/      23 standalone peripheral and interface sketches
-└── PlatformIO/
-    ├── IPEM S3-AI ESP32-S3 Basic/
-    ├── IPEM S3-AI ESP32-S3 Test/
-    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.04
-```
 
 ** IPEM S3-AI ESP32-S3 IoT Ethernet Mains Power Energy Monitor **
 
@@ -112,3 +102,67 @@ Electronics engineer, software developer, R&D support, RF engineering, product c
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
+
+## Complete firmware tree
+
+<!-- ditronix-project-tree -->
+```text
+Arduino/
+├── ADS1115_ADC_Test/
+│   └── ADS1115_ADC_Test.ino
+├── DS3231SN_Test/
+│   └── DS3231SN_Test.ino
+├── EEPROM_ReadOnly_Test/
+│   └── EEPROM_ReadOnly_Test.ino
+├── EEPROM_WriteRead_Test/
+│   └── EEPROM_WriteRead_Test.ino
+├── Ethernet_Basic_LAN_DHCP_Ping/
+│   └── Ethernet_Basic_LAN_DHCP_Ping.ino
+├── Ethernet_Basic_LAN_Test/
+│   └── Ethernet_Basic_LAN_Test.ino
+├── Ethernet_Basic_Test/
+│   └── Ethernet_Basic_Test.ino
+├── GetMAC_Serial_Test/
+│   └── GetMAC_Serial_Test.ino
+├── I2C_Port_Scanner_Test/
+│   └── I2C_Port_Scanner_Test.ino
+├── MicroSD_External_Test/
+│   └── MicroSD_External_Test.ino
+├── MicroSD_Formatting/
+│   ├── BUILD_VALIDATION.json
+│   ├── LICENSE
+│   ├── MicroSD_Formatting.ino
+│   ├── platformio.ini
+│   ├── README.md
+│   ├── SOURCE_MANIFEST.json
+│   └── VERSION.md
+├── MicroSD_OnBoard_Test/
+│   └── MicroSD_OnBoard_Test.ino
+├── OLED_Test/
+│   └── OLED_Test.ino
+├── OneWire_Temperature_Test/
+│   └── OneWire_Temperature_Test.ino
+├── OPTO_PWM_Test/
+│   └── OPTO_PWM_Test.ino
+├── Panel_Test/
+│   └── Panel_Test.ino
+├── RGB_LED_Test/
+│   └── RGB_LED_Test.ino
+├── RS_485_Comms_Bi-Directional/
+│   └── RS_485_Comms_Bi-Directional.ino
+├── RS_485_Comms_RX_Test/
+│   └── RS_485_Comms_RX_Test.ino
+├── RS_485_Comms_TX_Test/
+│   └── RS_485_Comms_TX_Test.ino
+├── RS-485_EN_Toggle_Test/
+│   └── RS-485_EN_Toggle_Test.ino
+├── SPI_Port/
+│   └── SPI_Port.ino
+├── TMP102_Test/
+│   └── TMP102_Test.ino
+├── IPEM-S3AI-MicroSD-Formatting.zip
+└── README.md
+```
+<!-- /ditronix-project-tree -->
+
+DitroniX.net

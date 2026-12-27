@@ -1,0 +1,19 @@
+{
+  "application": "IPEM S3-AI MicroSD Formatting",
+  "version": "0.1.0-dev.3",
+  "framework": "Arduino ESP32 2.0.17; PlatformIO espressif32 6.9.0",
+  "compile": {
+    "microsd_format": "PASS; onboard CS21/OLED",
+    "microsd_format_external": "PASS; external CS3/no OLED"
+  },
+  "bench": {
+    "tested_version": "0.1.0-dev.2",
+    "board": "1.2612.104",
+    "onboard_FAT32_format_passes": 2,
+    "verified_4096_byte_checks": 4,
+    "USER_OLED_RGB": "Physically confirmed",
+    "previous_dev1": "Existing FAT32 file test, heartbeat, RGB and OLED pass; two 30-second expiries without format"
+  },
+  "prepared_revision": "Dev.3 changes heading/version only; final renamed download builds in both configurations",
+  "limits": "External reader is compile-checked only; no complete capacity/endurance or secure-wipe claim"
+}

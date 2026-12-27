@@ -9,14 +9,32 @@ The first utility focuses on **transformer comparison and calibration**. SPI reg
 | Utility | What it does |
 |---|---|
 | [Transformer Analysis](Transformer-Analysis/) | Compares low-voltage AC sensing transformers, calibrates voltage scaling and saves voltage waveforms, settings and reference information. |
+| [SPI, DMA and microSD logging](SPI-DMA-microSD/) | Reads metering registers, captures bounded waveforms, then writes and verifies files on the shared-bus card. |
 
-[Download the self-contained Transformer Analysis source ZIP](IPEM-S3AI-Transformer-Analysis.zip). Its version and instructions are included in the archive.
+[Transformer utility ZIP](IPEM-S3AI-Transformer-Analysis.zip) | [Download the logging tool ZIP](IPEM-S3AI-SPI-DMA-microSD.zip) or read the [microSD guide](https://docs.ditronix.net/projects/ipem-s3-ai/MicroSD).
 
 ## Complete firmware tree
 
 <!-- ditronix-project-tree -->
 ```text
 Tools/
+├── SPI-DMA-microSD/
+│   ├── include/
+│   │   ├── atm_core.h
+│   │   ├── logger_version.h
+│   │   └── version.h
+│   ├── PC/
+│   │   ├── capture_logger.py
+│   │   └── requirements.txt
+│   ├── src/
+│   │   └── main.cpp
+│   ├── DRIVER_PROVENANCE.md
+│   ├── LICENSE
+│   ├── platformio.ini
+│   ├── README.md
+│   ├── SOURCE_MANIFEST.json
+│   ├── VALIDATION.md
+│   └── VERSION.md
 ├── Transformer-Analysis/
 │   ├── docs/
 │   │   ├── BOARD_COMPATIBILITY.md
@@ -47,19 +65,21 @@ Tools/
 │   ├── src/
 │   │   └── transformer_compare.cpp
 │   ├── tests/
+│   │   ├── fixtures/
+│   │   │   └── native-protocol.log
 │   │   ├── stubs/
 │   │   │   ├── Arduino.h
 │   │   │   └── atm_core.h
 │   │   ├── test_restore_settings.py
-│   │   ├── test_transformer.cpp
-│   │   └── test_transformer_reference.py
-│   ├── .gitignore
+│   │   ├── test_transformer_reference.py
+│   │   └── test_transformer.cpp
 │   ├── LICENSE
 │   ├── PACKAGE_MANIFEST.json
 │   ├── platformio.ini
 │   ├── README.md
 │   ├── SOURCE_PROVENANCE.json
 │   └── VERSION.md
+├── IPEM-S3AI-SPI-DMA-microSD.zip
 ├── IPEM-S3AI-Transformer-Analysis.zip
 └── README.md
 ```
