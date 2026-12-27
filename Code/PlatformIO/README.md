@@ -1,5 +1,9 @@
 # IPEM S3-AI PlatformIO Examples
 
+## Shared utilities
+
+- [MicroSD Formatting - Arduino and optional PlatformIO](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MicroSD_Formatting/): format and verify a card using one shared Arduino sketch. Download the ZIP and open its `MicroSD_Formatting` folder in PlatformIO; it includes an optional `platformio.ini`. Use this utility's `microsd_format` environment, as explained in its README.
+
 ## Reference documents
 
 - [Board devices and functions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
@@ -112,3 +116,5 @@ Electronics engineer, software developer, R&D support, RF engineering, product c
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
+
+DitroniX.net

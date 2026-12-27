@@ -8,6 +8,15 @@ Code location: **Code/Arduino/MicroSD_Formatting**, beside MicroSD_OnBoard_Test 
 
 [Download the complete formatting example](../IPEM-S3AI-MicroSD-Formatting.zip). The archive includes this guide, the sketch, version notes and PlatformIO configuration.
 
+## Choose your development environment
+
+This is an **Arduino sketch**. The same download also supports PlatformIO; choose either route:
+
+- **Arduino IDE:** extract the ZIP and open **`MicroSD_Formatting/MicroSD_Formatting.ino`**. Keep the sketch inside its matching `MicroSD_Formatting` folder. **PlatformIO is not required**; Arduino IDE does not use `platformio.ini`.
+- **PlatformIO (optional):** open the extracted **`MicroSD_Formatting` folder**, which contains `platformio.ini`. It builds the same `.ino` sketch with the pinned Arduino framework and library versions.
+
+We keep one shared source copy under Arduino so fixes and instructions stay together. A link from the PlatformIO examples index brings you to this same example.
+
 ## What it does
 
 - Initializes one card over the metering SPI bus at a conservative 400 kHz.
@@ -25,10 +34,22 @@ Code location: **Code/Arduino/MicroSD_Formatting**, beside MicroSD_OnBoard_Test 
 2. Use the onboard socket with the default `CARD_CS=21`. For an external card on J5, change `CARD_CS` to `3` and remove the onboard card. Use only one card for this example.
 3. Keep JP9 Low for ordinary SPI, or the verified open-jumper Low arrangement. Do not select fixed DMA High. The firmware reads GPIO42 and refuses startup if High; it never drives that pin.
 4. Open MicroSD_Formatting.ino in Arduino IDE. Install Espressif's **esp32 board package 2.0.17**, select **ESP32S3 Dev Module**, and use the board's USB-to-UART connection.
-5. Install **GyverOLED** using the pinned library ZIP listed in platformio.ini (Arduino IDE: Sketch > Include Library > Add .ZIP Library). The display is optional; set `ENABLE_OLED=0` to compile without its header/library.
+5. Install **GyverOLED** from the [pinned library ZIP](https://github.com/GyverLibs/GyverOLED/archive/0daa8ab214b891e3fb805d3178be116fd7739a1f.zip) (Arduino IDE: Sketch > Include Library > Add .ZIP Library). The display is optional; set `ENABLE_OLED=0` to compile without its header/library.
 6. Upload using the detected port. Open Serial Monitor at **115200 baud**, with newline line endings. Uploading replaces the previously installed application.
 
-This sketch folder includes platformio.ini for a reproducible compile with espressif32 6.9.0 / Arduino 2.0.17. Run `pio run` from the extracted MicroSD_Formatting folder. No additional RGB library is needed.
+### Optional PlatformIO route
+
+If you prefer PlatformIO, open the extracted `MicroSD_Formatting` folder as a project. The supplied `platformio.ini` selects espressif32 6.9.0, Arduino 2.0.17 and the pinned OLED library automatically.
+
+From a terminal in that folder:
+
+```text
+pio run -e microsd_format
+```
+
+This builds the onboard-card example. Upload only when the board and card are ready, using PlatformIO's Upload action or `pio run -e microsd_format -t upload`.
+
+No additional RGB library is needed with either development environment.
 
 ## Check an existing card first
 
