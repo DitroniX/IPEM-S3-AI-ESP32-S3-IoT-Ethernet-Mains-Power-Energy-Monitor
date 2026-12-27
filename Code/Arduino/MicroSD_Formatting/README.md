@@ -15,7 +15,7 @@ This is an **Arduino sketch**. The same download also supports PlatformIO; choos
 - **Arduino IDE:** extract the ZIP and open **`MicroSD_Formatting/MicroSD_Formatting.ino`**. Keep the sketch inside its matching `MicroSD_Formatting` folder. **PlatformIO is not required**; Arduino IDE does not use `platformio.ini`.
 - **PlatformIO (optional):** open the extracted **`MicroSD_Formatting` folder**, which contains `platformio.ini`. It builds the same `.ino` sketch with the pinned Arduino framework and library versions.
 
-We keep one shared source copy under Arduino so fixes and instructions stay together. A link from the PlatformIO examples index brings you to this same example.
+The [PlatformIO folder view](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/PlatformIO/MicroSD_Formatting/) contains the same sketch and build configuration. This page provides the full instructions for both development environments; the shared ZIP works with either.
 
 ## What it does
 

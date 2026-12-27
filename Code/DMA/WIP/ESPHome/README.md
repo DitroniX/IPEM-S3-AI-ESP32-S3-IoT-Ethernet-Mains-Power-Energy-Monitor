@@ -6,6 +6,10 @@ These are development examples for exploring IPEM S3-AI DMA with ESPHome. Begin 
 
 The [Home Assistant overview](https://docs.ditronix.net/projects/home-assistant/DMA-with-IPEM-S3-AI) explains how these examples fit into an integration.
 
+## New experimental monitor example
+
+The separate [ESPHome DMA Monitor source/ZIP](https://docs.ditronix.net/code/Home-Assistant-Dev/YAML%20Examples/IPEM%20S3-AI/DMA-Monitor/) and [working-area guide](https://docs.ditronix.net/projects/home-assistant/IPEM-S3-AI-DMA-Monitor) are now published as WIP. Its minimal serial-only comparison passes 20 captures; full-application valid-capture repeatability remains under investigation. These newer results do not retrospectively validate every legacy YAML below.
+
 ## 1. Prepare the board
 
 1. **Disconnect all power before moving jumpers.** Follow the [hardware setup guide and board graphic](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode#getting-going-power-mode-first-then-jp9).
@@ -29,6 +33,8 @@ Only reconnect the isolated sensing fixture and power after checking the selecte
 
 ## 3. Understand the current test status
 
-**ESPHome validation is still pending.** The corrected shared receive core has not yet been recompiled or physically tested under ESPHome. Earlier handover builds are historical compilation results.
+**These legacy YAMLs retain their own pending validation status.** Newer ESPHome testing is recorded separately in the [DMA Monitor validation](https://docs.ditronix.net/code/Home-Assistant-Dev/YAML%20Examples/IPEM%20S3-AI/DMA-Monitor/_files/VALIDATION.md/). Do not apply one example's pass result to another configuration.
 
 The Arduino-framework switchable example has unloaded hardware test results. Use the [tested capture procedure and expected output](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples) as the starting point, and read the [validation notes](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/validation/_files/BUILD_VALIDATION.md/) for the limits of those results.
+
+DitroniX.net

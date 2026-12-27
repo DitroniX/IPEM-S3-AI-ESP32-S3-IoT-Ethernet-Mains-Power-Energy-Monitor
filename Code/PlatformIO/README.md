@@ -2,7 +2,7 @@
 
 ## Shared utilities
 
-- [MicroSD Formatting - Arduino and optional PlatformIO](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MicroSD_Formatting/): format and verify a card using one shared Arduino sketch. Download the ZIP and open its `MicroSD_Formatting` folder in PlatformIO; it includes an optional `platformio.ini`. Use this utility's `microsd_format` environment, as explained in its README.
+- [MicroSD Formatting](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/PlatformIO/MicroSD_Formatting/): the PlatformIO view of the same Arduino sketch, with the pinned build configuration, shared ZIP and links to the complete formatting guide. Use its `microsd_format` environment.
 
 ## Reference documents
 
@@ -28,19 +28,54 @@
 
 | Example or folder | What it provides |
 | --- | --- |
+| [MicroSD Formatting](MicroSD_Formatting/) | Format and verify a card using the shared Arduino-framework example and pinned PlatformIO configuration. |
 | [IPEM S3-AI ESP32-S3 Test](IPEM%20S3-AI%20ESP32-S3%20Test/) | Board-specific firmware source and setup files. |
 <!-- /ditronix-code-index -->
 
 ## Complete firmware tree
 
+<!-- ditronix-project-tree -->
 ```text
-Code/
-├── Arduino/      23 standalone peripheral and interface sketches
-└── PlatformIO/
-    ├── IPEM S3-AI ESP32-S3 Basic/
-    ├── IPEM S3-AI ESP32-S3 Test/
-    └── IPEM S3-AI ESP32-S3 Bring Up Test/  v1.2612.04
+PlatformIO/
+├── IPEM S3-AI ESP32-S3 Basic/
+│   ├── src/
+│   │   └── main.cpp
+│   ├── platformio.ini
+│   └── README.md
+├── IPEM S3-AI ESP32-S3 Bring Up Test/
+│   ├── include/
+│   │   ├── ATM90E36A.h
+│   │   ├── BoardConfig.h
+│   │   ├── EthernetTest.h
+│   │   ├── FixtureTests.h
+│   │   ├── Hardware.h
+│   │   ├── SensorTests.h
+│   │   └── TestOutput.h
+│   ├── src/
+│   │   ├── ATM90E36A.cpp
+│   │   ├── EthernetTest.cpp
+│   │   ├── FixtureTests.cpp
+│   │   ├── main.cpp
+│   │   └── SensorTests.cpp
+│   ├── tools/
+│   │   └── flash_existing.ps1
+│   ├── Output.md
+│   ├── platformio.ini
+│   ├── README.md
+│   └── REVISIONS.md
+├── IPEM S3-AI ESP32-S3 Test/
+│   └── README.md
+├── MicroSD_Formatting/
+│   ├── BUILD_VALIDATION.json
+│   ├── LICENSE
+│   ├── MicroSD_Formatting.ino
+│   ├── platformio.ini
+│   ├── README.md
+│   ├── SOURCE_MANIFEST.json
+│   └── VERSION.md
+└── README.md
 ```
+<!-- /ditronix-project-tree -->
 
 This folder contains example code for the IPEM S3-AI ESP32-S3 IoT Ethernet Mains Power Energy Monitor.
 
