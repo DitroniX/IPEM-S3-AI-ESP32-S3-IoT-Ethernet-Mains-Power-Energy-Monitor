@@ -1,0 +1,34 @@
+{
+  "example": "BLE_Data_Transfer",
+  "version": "0.1.0-dev.1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "1445d91de72533ff9bde556d27dd426554a1cde8e50fc9237cc9f001bacfb562"
+    },
+    {
+      "path": "BLE_Data_Transfer.ino",
+      "sha256": "3efb6abd4072d09072f9a642c7a6229584b4830406aae0d95e21cdd07dd01b54"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c177149158c3d363f4b7fe38121995d3a9a4abc447a38d4199e90d1333d0c6d7"
+    },
+    {
+      "path": "platformio.ini",
+      "sha256": "6cdc6f794ce24bf36d4a4cb34e32af78d8a3fc7d58b122dc1c1fd79437858d98"
+    },
+    {
+      "path": "README.md",
+      "sha256": "8c1a2520d9b2fdbfcf2a241b45f098532dba0fbf71142ee858bebc0a390f83c8"
+    },
+    {
+      "path": "transfer_config.h",
+      "sha256": "f5e6762aab926fa5110bda5ad4261d74d145bcb5388f0447f4f66299ed1fdbec"
+    },
+    {
+      "path": "VERSION.md",
+      "sha256": "fedc72174563b8cba709d69dee1c1f3675ca0e419d62e822b048da7cbdfc597b"
+    }
+  ]
+}

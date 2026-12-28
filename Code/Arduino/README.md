@@ -42,6 +42,8 @@ Open an example from this folder, read its local README and source configuration
 | --- | --- |
 | [MQTT Basics](MQTT_Basics/) | Real diagnostic messages over Wi-Fi or Ethernet, with Home Assistant discovery and optional Domoticz output. |
 | [BLE Basics - Ping-Pong](BLE_Basics/) | Two boards exchange numbered Bluetooth LE requests and replies; includes a bounded faster-rate exercise. |
+| [BLE Data Transfer](BLE_Data_Transfer/) | Transfer a 256 KiB binary stream with byte offsets, CRC32 and useful payload-rate measurements. |
+| [BLE Scanner](BLE_Scanner/) | List nearby BLE advertisements, names where present, service identifiers and RSSI. |
 | [Ethernet Basic LAN DHCP Ping](Ethernet_Basic_LAN_DHCP_Ping/) | Check wired network setup using DHCP and a ping test. |
 | [Ethernet Basic LAN Test](Ethernet_Basic_LAN_Test/) | Check wired Ethernet link and network setup. |
 | [Ethernet Basic Test](Ethernet_Basic_Test/) | Check wired Ethernet link and network setup. |
@@ -119,6 +121,22 @@ Arduino/
 │   ├── README.md
 │   ├── SOURCE_MANIFEST.json
 │   └── VERSION.md
+├── BLE_Data_Transfer/
+│   ├── BLE_Data_Transfer.ino
+│   ├── LICENSE
+│   ├── platformio.ini
+│   ├── README.md
+│   ├── SOURCE_MANIFEST.json
+│   ├── transfer_config.h
+│   └── VERSION.md
+├── BLE_Scanner/
+│   ├── BLE_Scanner.ino
+│   ├── LICENSE
+│   ├── platformio.ini
+│   ├── README.md
+│   ├── scanner_config.h
+│   ├── SOURCE_MANIFEST.json
+│   └── VERSION.md
 ├── DS3231SN_Test/
 │   └── DS3231SN_Test.ino
 ├── EEPROM_ReadOnly_Test/
@@ -181,6 +199,8 @@ Arduino/
 ├── TMP102_Test/
 │   └── TMP102_Test.ino
 ├── IPEM-S3AI-BLE-Basics.zip
+├── IPEM-S3AI-BLE-Data-Transfer.zip
+├── IPEM-S3AI-BLE-Scanner.zip
 ├── IPEM-S3AI-MicroSD-Formatting.zip
 ├── IPEM-S3AI-MQTT-Basics.zip
 └── README.md

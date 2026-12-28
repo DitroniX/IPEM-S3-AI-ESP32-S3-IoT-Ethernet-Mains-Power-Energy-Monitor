@@ -29,7 +29,10 @@ The ESP32-S3 runs the application and interface checks while the ATM90E36A provi
 - [MQTT Basics](Arduino/MQTT_Basics/): send board diagnostics to a broker, Home Assistant or Domoticz over Wi-Fi or Ethernet. Start with the [MQTT overview](https://docs.ditronix.net/projects/ipem-s3-ai/MQTT).
 - [BLE Basics - Ping-Pong](Arduino/BLE_Basics/): exchange short numbered requests and replies between two boards. Start with the [Bluetooth LE overview](https://docs.ditronix.net/projects/ipem-s3-ai/BLE).
 
-Both are Arduino IDE sketches with optional pinned PlatformIO configurations in the same folder.
+- [BLE Data Transfer](Arduino/BLE_Data_Transfer/): larger binary streams with integrity and measured payload-rate checks.
+- [BLE Scanner](Arduino/BLE_Scanner/): nearby advertisements, names and signal strength.
+
+These are Arduino IDE sketches with optional pinned PlatformIO configurations in the same folder.
 
 ## TinyML code and tools
 
@@ -83,6 +86,22 @@ Code/
 │   │   ├── LICENSE
 │   │   ├── platformio.ini
 │   │   ├── README.md
+│   │   ├── SOURCE_MANIFEST.json
+│   │   └── VERSION.md
+│   ├── BLE_Data_Transfer/
+│   │   ├── BLE_Data_Transfer.ino
+│   │   ├── LICENSE
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── SOURCE_MANIFEST.json
+│   │   ├── transfer_config.h
+│   │   └── VERSION.md
+│   ├── BLE_Scanner/
+│   │   ├── BLE_Scanner.ino
+│   │   ├── LICENSE
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── scanner_config.h
 │   │   ├── SOURCE_MANIFEST.json
 │   │   └── VERSION.md
 │   ├── DS3231SN_Test/
@@ -147,6 +166,8 @@ Code/
 │   ├── TMP102_Test/
 │   │   └── TMP102_Test.ino
 │   ├── IPEM-S3AI-BLE-Basics.zip
+│   ├── IPEM-S3AI-BLE-Data-Transfer.zip
+│   ├── IPEM-S3AI-BLE-Scanner.zip
 │   ├── IPEM-S3AI-MicroSD-Formatting.zip
 │   ├── IPEM-S3AI-MQTT-Basics.zip
 │   └── README.md

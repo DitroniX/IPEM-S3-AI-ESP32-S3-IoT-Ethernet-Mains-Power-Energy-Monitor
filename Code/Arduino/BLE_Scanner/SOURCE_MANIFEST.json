@@ -1,0 +1,34 @@
+{
+  "example": "BLE_Scanner",
+  "version": "0.1.0-dev.1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "1445d91de72533ff9bde556d27dd426554a1cde8e50fc9237cc9f001bacfb562"
+    },
+    {
+      "path": "BLE_Scanner.ino",
+      "sha256": "e8a8b103bbbcddb4c12fda058b0bc6c7b4acd40b2af196cd18218affec54eef8"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c177149158c3d363f4b7fe38121995d3a9a4abc447a38d4199e90d1333d0c6d7"
+    },
+    {
+      "path": "platformio.ini",
+      "sha256": "ff7390b4c95b954e2c43e689b3f7bf7e68ac7ee5bb073894e9a9e00080191c09"
+    },
+    {
+      "path": "README.md",
+      "sha256": "493a2e26bf342d70a952db0243507a2536294f5ac8697bdfd438e65e2cdf498f"
+    },
+    {
+      "path": "scanner_config.h",
+      "sha256": "af2510d5c7cba8d8d3c389100404885ae6164e77b7e4f518a2743faff2399e92"
+    },
+    {
+      "path": "VERSION.md",
+      "sha256": "87472b6729b47c782ed5e61e76fe48a359696ad4ba941810741bcba677a0f08e"
+    }
+  ]
+}

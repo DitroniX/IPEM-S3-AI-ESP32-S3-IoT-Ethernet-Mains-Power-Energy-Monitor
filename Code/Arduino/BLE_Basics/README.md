@@ -104,7 +104,7 @@ Build `ble_central_fast` for the central to request an exchange every **50 ms**,
 
 Our two-board bench capture records **703 matched replies**, about **19.79 replies/s**, with **no reply timeouts** in that run. The reply text represents about **155 bytes/s** of useful reply payload. Requests travel in the other direction as well.
 
-This result is limited by the chosen interval, small text messages and request/reply design. It is not the S3's maximum BLE data rate. A separate block-transfer example is planned for larger binary data; the [BLE overview](https://docs.ditronix.net/projects/ipem-s3-ai/BLE#how-fast-is-bluetooth-le) distinguishes radio rate from payload throughput.
+This result is limited by the chosen interval, small text messages and request/reply design. It is not the S3's maximum BLE data rate. The separate [Data Transfer example](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/BLE_Data_Transfer/) handles larger binary data; the [BLE overview](https://docs.ditronix.net/projects/ipem-s3-ai/BLE#how-fast-is-bluetooth-le) distinguishes radio rate from payload throughput. Use [BLE Scanner](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/BLE_Scanner/) to see nearby advertisements.
 
 ## Troubleshooting and limits
 

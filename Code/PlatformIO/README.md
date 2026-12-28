@@ -7,6 +7,9 @@
 - [MQTT Basics](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_Basics/): shared Arduino sketch with `mqtt_wifi`, `mqtt_ethernet` and `mqtt_wifi_tls` environments.
 - [BLE Basics - Ping-Pong](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/BLE_Basics/): shared Arduino sketch with peripheral, central and faster central environments.
 
+- [BLE Data Transfer](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/BLE_Data_Transfer/): shared Arduino sketch with sender and receiver environments.
+- [BLE Scanner](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/BLE_Scanner/): shared Arduino sketch with the `ble_scanner` environment.
+
 ## Reference documents
 
 - [Board devices and functions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
