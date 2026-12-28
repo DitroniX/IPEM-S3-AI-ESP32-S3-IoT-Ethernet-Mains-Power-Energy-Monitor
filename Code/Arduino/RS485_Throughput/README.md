@@ -28,10 +28,7 @@ To change bus rate, send `baud 500000` to **both** consoles, keeping the USB con
 | `rtt_min_us`, `rtt_max_us`, `rtt_mean_us` | Round-trip statistics for successful frames. |
 | `crc_errors`, `format_errors`, `uart_errors` | Host-side counters observed during the run. |
 
-The onboard CS48520x family is rated at 20 Mbit/s, while this installed ESP32-S3 SDK caps its UART at **5 Mbaud**. The example enforces that SDK limit. A configured rate is not automatically a proven reliable rate: record counts, errors, payload size and conditions.
-
-For 8N1, each UART byte uses 10 wire bits. Even before our protocol overhead, useful bytes/s cannot equal baud/8. Report the **highest reliable rate tested**, not an unlimited guarantee for other cables, workloads or firmware.
-
+**8N1 uses 10 wire bits per byte.** The installed SDK limits UART configuration to **5 Mbaud**; the transceiver family's 20 Mbit/s rating is separate. Use the bench results below to choose a rate. Record payload size, errors and cable conditions; configured baud alone does not prove performance.
 
 ## Setup
 
@@ -146,8 +143,6 @@ We test production revision 104 and revision 102 over the terminated two-board l
 | 4,000,000 | 4,000,000 | 50 in each direction | 40.91-41.05 | PASS |
 | 5,000,000 | 5,000,000 | 50 in each direction | 41.64-41.68 | PASS |
 
-The table shows acknowledged payload throughput, not raw UART bandwidth. The host sends one frame and waits for the node's reply before sending another. Framing, CRC, turnaround and application scheduling all contribute to elapsed time. **5 Mbaud is the highest setting tested and the installed SDK's configurable limit; it is not a guarantee for other wiring or workloads.** One KiB is 1,024 bytes.
+Payload rates include framing, CRC, acknowledgements and turnaround. One frame is sent at a time. **5 Mbaud is the highest tested setting and SDK limit**, not a guarantee for other wiring or workloads. One KiB is 1,024 bytes.
 
-[Download this complete example](../IPEM-S3AI-RS485-Throughput.zip) · [All Arduino examples](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/)
-
-DitroniX.net
+[Download this complete example](../IPEM-S3AI-RS485-Throughput.zip) · [All Arduino examples](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/) · DitroniX.net
