@@ -40,6 +40,8 @@ Open an example from this folder, read its local README and source configuration
 
 | Example or folder | What it provides |
 | --- | --- |
+| [MQTT Basics](MQTT_Basics/) | Real diagnostic messages over Wi-Fi or Ethernet, with Home Assistant discovery and optional Domoticz output. |
+| [BLE Basics - Ping-Pong](BLE_Basics/) | Two boards exchange numbered Bluetooth LE requests and replies; includes a bounded faster-rate exercise. |
 | [Ethernet Basic LAN DHCP Ping](Ethernet_Basic_LAN_DHCP_Ping/) | Check wired network setup using DHCP and a ping test. |
 | [Ethernet Basic LAN Test](Ethernet_Basic_LAN_Test/) | Check wired Ethernet link and network setup. |
 | [Ethernet Basic Test](Ethernet_Basic_Test/) | Check wired Ethernet link and network setup. |
@@ -109,6 +111,14 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 Arduino/
 ├── ADS1115_ADC_Test/
 │   └── ADS1115_ADC_Test.ino
+├── BLE_Basics/
+│   ├── BLE_Basics.ino
+│   ├── ble_config.h
+│   ├── LICENSE
+│   ├── platformio.ini
+│   ├── README.md
+│   ├── SOURCE_MANIFEST.json
+│   └── VERSION.md
 ├── DS3231SN_Test/
 │   └── DS3231SN_Test.ino
 ├── EEPROM_ReadOnly_Test/
@@ -137,6 +147,17 @@ Arduino/
 │   └── VERSION.md
 ├── MicroSD_OnBoard_Test/
 │   └── MicroSD_OnBoard_Test.ino
+├── MQTT_Basics/
+│   ├── LICENSE
+│   ├── MQTT_Basics.ino
+│   ├── mqtt_config.h
+│   ├── mqtt_messages.h
+│   ├── mqtt_secrets.example.h
+│   ├── mqtt_transport.h
+│   ├── platformio.ini
+│   ├── README.md
+│   ├── SOURCE_MANIFEST.json
+│   └── VERSION.md
 ├── OLED_Test/
 │   └── OLED_Test.ino
 ├── OneWire_Temperature_Test/
@@ -159,7 +180,9 @@ Arduino/
 │   └── SPI_Port.ino
 ├── TMP102_Test/
 │   └── TMP102_Test.ino
+├── IPEM-S3AI-BLE-Basics.zip
 ├── IPEM-S3AI-MicroSD-Formatting.zip
+├── IPEM-S3AI-MQTT-Basics.zip
 └── README.md
 ```
 <!-- /ditronix-project-tree -->

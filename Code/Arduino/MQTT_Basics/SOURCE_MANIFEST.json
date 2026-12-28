@@ -1,0 +1,46 @@
+{
+  "example": "MQTT_Basics",
+  "version": "0.1.0-dev.1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "e4c2ac98a579332ef8b2459eec5ae3e3733f2ee06e8616e35ae70b1dcfc1121c"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c177149158c3d363f4b7fe38121995d3a9a4abc447a38d4199e90d1333d0c6d7"
+    },
+    {
+      "path": "MQTT_Basics.ino",
+      "sha256": "fc0c6508b960b4a42b3f5d8e0276f80a5b5bbcd2e4293ed41ef61b6cc1082ef0"
+    },
+    {
+      "path": "mqtt_config.h",
+      "sha256": "e117988f0439fa884c76bd7a5de5ca56eafdbb8e5aa4cdcffb56bed4a746da32"
+    },
+    {
+      "path": "mqtt_messages.h",
+      "sha256": "926597c1da9cd55e635d5ba5ce00842a8e3055bb9038c424103a9dbe1a2701f5"
+    },
+    {
+      "path": "mqtt_secrets.example.h",
+      "sha256": "7200c66bfe00e9cd526120b9dce13c6e8a3073b9935437e4b9cedb8c54b5b772"
+    },
+    {
+      "path": "mqtt_transport.h",
+      "sha256": "27b92d717119af6479d35e297d403c712ee549de98c83c85e43e05e729fe296d"
+    },
+    {
+      "path": "platformio.ini",
+      "sha256": "c849ee99a7eedf3fed95ca857129c934c27493c0881a7ddfa403093f77666920"
+    },
+    {
+      "path": "README.md",
+      "sha256": "53f16c83030f7a0e07ff135b604a1581e38695d2e861d7164bec247ab0bbb18f"
+    },
+    {
+      "path": "VERSION.md",
+      "sha256": "c286706d5b4756be71ba755fc75cb2b1210e035d176130448a187fe59bd6b578"
+    }
+  ]
+}

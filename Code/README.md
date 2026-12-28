@@ -24,6 +24,13 @@ The ESP32-S3 runs the application and interface checks while the ATM90E36A provi
 
 [Board under test guide](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Under-Test) · [Bring-Up Test firmware and instructions](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/PlatformIO/IPEM%20S3-AI%20ESP32-S3%20Bring%20Up%20Test/)
 
+## Communication examples
+
+- [MQTT Basics](Arduino/MQTT_Basics/): send board diagnostics to a broker, Home Assistant or Domoticz over Wi-Fi or Ethernet. Start with the [MQTT overview](https://docs.ditronix.net/projects/ipem-s3-ai/MQTT).
+- [BLE Basics - Ping-Pong](Arduino/BLE_Basics/): exchange short numbered requests and replies between two boards. Start with the [Bluetooth LE overview](https://docs.ditronix.net/projects/ipem-s3-ai/BLE).
+
+Both are Arduino IDE sketches with optional pinned PlatformIO configurations in the same folder.
+
 ## TinyML code and tools
 
 ![TinyML Code and Tools workshop](TinyML/assets/TinyML-Code-and-Tools.png)
@@ -70,6 +77,14 @@ Code/
 ├── Arduino/
 │   ├── ADS1115_ADC_Test/
 │   │   └── ADS1115_ADC_Test.ino
+│   ├── BLE_Basics/
+│   │   ├── BLE_Basics.ino
+│   │   ├── ble_config.h
+│   │   ├── LICENSE
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── SOURCE_MANIFEST.json
+│   │   └── VERSION.md
 │   ├── DS3231SN_Test/
 │   │   └── DS3231SN_Test.ino
 │   ├── EEPROM_ReadOnly_Test/
@@ -98,6 +113,17 @@ Code/
 │   │   └── VERSION.md
 │   ├── MicroSD_OnBoard_Test/
 │   │   └── MicroSD_OnBoard_Test.ino
+│   ├── MQTT_Basics/
+│   │   ├── LICENSE
+│   │   ├── MQTT_Basics.ino
+│   │   ├── mqtt_config.h
+│   │   ├── mqtt_messages.h
+│   │   ├── mqtt_secrets.example.h
+│   │   ├── mqtt_transport.h
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── SOURCE_MANIFEST.json
+│   │   └── VERSION.md
 │   ├── OLED_Test/
 │   │   └── OLED_Test.ino
 │   ├── OneWire_Temperature_Test/
@@ -120,7 +146,9 @@ Code/
 │   │   └── SPI_Port.ino
 │   ├── TMP102_Test/
 │   │   └── TMP102_Test.ino
+│   ├── IPEM-S3AI-BLE-Basics.zip
 │   ├── IPEM-S3AI-MicroSD-Formatting.zip
+│   ├── IPEM-S3AI-MQTT-Basics.zip
 │   └── README.md
 ├── DMA/
 │   ├── WIP/

@@ -4,6 +4,9 @@
 
 - [MicroSD Formatting](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/PlatformIO/MicroSD_Formatting/): the PlatformIO view of the same Arduino sketch, with the pinned build configuration, shared ZIP and links to the complete formatting guide. Use its `microsd_format` environment.
 
+- [MQTT Basics](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_Basics/): shared Arduino sketch with `mqtt_wifi`, `mqtt_ethernet` and `mqtt_wifi_tls` environments.
+- [BLE Basics - Ping-Pong](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/BLE_Basics/): shared Arduino sketch with peripheral, central and faster central environments.
+
 ## Reference documents
 
 - [Board devices and functions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
