@@ -1,6 +1,6 @@
 {
   "example": "DMX_Throughput",
-  "version": "0.1.0-dev.1",
+  "version": "0.1.1-dev.1",
   "files": [
     {
       "path": ".gitignore",
@@ -8,15 +8,15 @@
     },
     {
       "path": "dmx_app.h",
-      "sha256": "ca962121b3113c15f93ec099e7df5a7e69cb1dfc94e86c37b70d7edfac93667c"
+      "sha256": "09e0f4cf0b1fb430ea2cf440d50ce6181de66fa2ffa8385aaefd460b599633b4"
     },
     {
       "path": "dmx_config.h",
-      "sha256": "f78d622da49ab26f24a924d140b1cd5b356bb69a7022453ee5ea6f533844a1db"
+      "sha256": "a87cf8490d0e9bc47adcde6a5237ff8ce8349f9f16747a0cc420f635ff808167"
     },
     {
       "path": "DMX_Throughput.ino",
-      "sha256": "f5417940388356d9aa6f04ac5dd4f28d2151901377aee3b95ad90bc795740374"
+      "sha256": "3061fe6d90c143970cb33f9e12c25fe1bdcf53ed55e19c6c0a6dd12eae9b4be5"
     },
     {
       "path": "integrity.h",
@@ -32,11 +32,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "4b4a749894d6e3095d5665d21fbd7e7d33f06721a923b5a1f465cb9bf72d74be"
+      "sha256": "e025674a9c032330c0a6c42fdb35f768969009b41e4e866e8d4ddeae7b45d286"
     },
     {
       "path": "VERSION.md",
-      "sha256": "dc2ef682c5ab4bd3dadbc418280092aa189df5821c66fdfaeb9680883b9c5074"
+      "sha256": "8d18da241a8c8bcb60798d08ffce25a5787a12fad57ff790759eeccd4c263ef3"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "example": "DMX_Controller_Receiver",
-  "version": "0.1.0-dev.1",
+  "version": "0.1.1-dev.1",
   "files": [
     {
       "path": ".gitignore",
@@ -8,15 +8,15 @@
     },
     {
       "path": "dmx_app.h",
-      "sha256": "ca962121b3113c15f93ec099e7df5a7e69cb1dfc94e86c37b70d7edfac93667c"
+      "sha256": "09e0f4cf0b1fb430ea2cf440d50ce6181de66fa2ffa8385aaefd460b599633b4"
     },
     {
       "path": "dmx_config.h",
-      "sha256": "63bf852da8684c130c44c90057077c26ff0eb542604d62e563e7a7bb2480e77a"
+      "sha256": "7bcf26fb44ea18dac068237dabf04177a2eb74fff46203ddaaf9362c5ba90ead"
     },
     {
       "path": "DMX_Controller_Receiver.ino",
-      "sha256": "09fb9b9b811d3f1e87d9c77245859e82733d5afc3ae7263e5f0144753b91bb6f"
+      "sha256": "35f8d148df0fdc46bafea04cb95293eb0f3cabe3907087d8df809004691a0a93"
     },
     {
       "path": "integrity.h",
@@ -32,11 +32,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "f7d3815a2488e44499929401193838202fb88d69469ba346ed10700c6430d54c"
+      "sha256": "bace9acd387535677bb4fbc428399fe389088b9a291a25392b38c9e5b8979664"
     },
     {
       "path": "VERSION.md",
-      "sha256": "a60273c112007dee52e953284544b47cb53a261ad98564131f1d8db6cacb5a28"
+      "sha256": "ec35e3d1560ce70a7ed45d355127cc727df7a5ca11735bfa83c59315f526bf05"
     }
   ]
 }

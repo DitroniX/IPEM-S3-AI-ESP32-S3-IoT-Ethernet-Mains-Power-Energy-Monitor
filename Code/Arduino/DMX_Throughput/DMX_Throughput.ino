@@ -1,12 +1,13 @@
 /*
-  DitroniX | IPEM S3-AI | DMX Throughput | 0.1.0-dev.1
+  DitroniX | IPEM S3-AI | DMX Throughput | 0.1.1-dev.1
   Dave Williams / DitroniX | https://ditronix.net | SPDX-License-Identifier: MIT
   https://docs.ditronix.net/projects/ipem-s3-ai/DMX-Lighting-Control
 
   Ordinary DMX carries audio/lighting EQUIPMENT CONTROL, not audio samples.
-  This bench application controls only the other board's dim onboard RGB.
+  This demo validates numbered synthetic data; it does not send audio.
   The commented application is in dmx_app.h; user settings are in dmx_config.h.
-  Uses pinned esp_dmx4.1.0 for compliant baud, break/MAB and direction handling.
+  Uses pinned esp_dmx4.1.0 for baud, break/MAB and direction handling.
+  RX idle pull-up is configured explicitly; see README and version notes.
   Throughput fixture patterns/CRC are application data, not native DMX checksums.
   Open this .ino in Arduino IDE; PlatformIO configuration is optional.
 */

@@ -1,11 +1,21 @@
-/* DitroniX.net | IPEM S3-AI DMX Throughput | 0.1.0-dev.1 */
+/* DitroniX.net | IPEM S3-AI DMX Throughput | 0.1.1-dev.1 */
 #pragma once
 #ifndef IPEM_DMX_CONTROLLER
 #define IPEM_DMX_CONTROLLER 0
 #endif
+#ifndef IPEM_DMX_RGB_STATUS
+#define IPEM_DMX_RGB_STATUS 0
+#endif
+#ifndef IPEM_DMX_HEARTBEAT
+#define IPEM_DMX_HEARTBEAT 1
+#endif
 namespace cfg {
-constexpr char VERSION[]="0.1.0-dev.1",TITLE[]="DMX Throughput";
+constexpr char VERSION[]="0.1.1-dev.1",TITLE[]="DMX Throughput";
 constexpr bool CONTROLLER=IPEM_DMX_CONTROLLER;
+/* RGB output/status is optional. Throughput and monitor default it OFF.
+ * The separate heartbeat is optional and does not carry protocol information.
+ */
+constexpr bool RGB_STATUS=IPEM_DMX_RGB_STATUS,HEARTBEAT_STATUS=IPEM_DMX_HEARTBEAT;
 constexpr uint8_t APP_KIND=2;
 constexpr uint16_t DEFAULT_SLOTS=512;
 /* UART1 is the onboard, non-isolated RS485 port. USB serial is separate.

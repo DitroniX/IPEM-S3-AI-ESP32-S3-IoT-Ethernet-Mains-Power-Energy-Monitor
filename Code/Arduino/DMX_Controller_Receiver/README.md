@@ -2,7 +2,7 @@
 
 [DMX overview and connections](https://docs.ditronix.net/projects/ipem-s3-ai/DMX-Lighting-Control) · [Version and test status](VERSION.md)
 
-**Example 0.1.0-dev.1 - verified two-board bench example.**
+**Example 0.1.1-dev.1 - RX idle fix with verified two-board qualification.**
 
 Send ordinary null-start-code DMX and use channels 1-3 to control the other board's red, green and blue levels. Requested levels 0-255 are capped to a comfortable dim hardware brightness.
 
@@ -33,7 +33,7 @@ USER on the controller cycles colours after boot. The receiver applies the value
 
 The DMX port uses **UART1: TX17, RX18 and direction45**. Its driver handles **250kbit/s, 8N2, Break and Mark After Break**. The USB console's baud rate is separate.
 
-This S3 RS485 interface is non-isolated. Read the interface guide before connecting equipment beyond the dedicated two-board bench. These examples control only the peer board's dim RGB; DMX carries equipment-control values, not audio samples.
+This S3 RS485 interface is non-isolated. Read the interface guide before connecting equipment beyond the dedicated two-board bench. The control example uses the peer board's dim RGB; monitor/throughput examples inspect synthetic channel data. DMX carries equipment-control values, not audio samples.
 
 ## Common commands and indicators
 
@@ -46,7 +46,7 @@ reset
 ```
 
 - The status LED gives a brief heartbeat about every two seconds. Driver waits can delay it.
-- RGB is dim. Control mode displays the requested colour; diagnostic modes show waiting/activity.
+- RGB is optional and dim when enabled. The control demonstration displays the requested colour; monitor/throughput RGB updates default off.
 - No OLED output is provided; use the serial fields to identify the current application and result.
 - Preserve your original firmware before uploading these standalone applications.
 
@@ -81,27 +81,70 @@ DMX_Controller_Receiver/
 ```
 <!-- /ditronix-project-tree -->
 
+## Capture windows and sequence fields
 
-## Our two-board bench results
+- For a counted test, stop the previous burst, select matching slots, then send `reset` on the receiver before starting the next burst.
+- `reset` clears the counters and explicitly rearms reception at the next Break. An incomplete packet from before that capture window is discarded.
+- `first_sequence` and `last_sequence` identify the range captured by this throughput fixture. A complete N-packet run starts at 1 and ends at N.
+- The sequence and CRC belong to the synthetic test payload; ordinary DMX does not add these fields automatically.
+- Resetting or reconfiguring during live traffic starts a new observation window. Do not include an in-flight pre-reset packet in a counted burst.
 
-We use the same revision 104/revision 102 pair with **250,000 bit/s, 8N2**, a configured 176 us Break and 12 us Mark After Break. No metering inputs or loads are needed.
+## Optional indicators
 
-- Controller/receiver: the receiver verifies the three requested RGB slot values.
-- Receive-only monitor: the three-slot stream and its channel values are verified.
-- Throughput: both directions pass the deterministic pattern, sequence and CRC checks below, with received frame counts matching the requested counts.
+- `IPEM_DMX_RGB_STATUS` controls RGB updates. It defaults ON for the RGB control demonstration and OFF for the monitor and throughput examples.
+- `IPEM_DMX_HEARTBEAT` controls the separate USER/status LED heartbeat; it defaults ON.
+- Set either macro to `0` in `dmx_config.h` to disable that indicator. With RGB status disabled, the pixel is cleared once before the DMX driver starts and is not updated during transfer.
+- Controller/receiver and monitor smoke checks use the same corrected receive-idle setup. The longer table below describes the throughput-core qualification; it does not claim a test of an actual amplifier or mixer.
 
-| Data slots | Frames checked | Requested period (us) | Received frames/s | Fixture data KiB/s | Check |
-| --- | --- | --- | --- | --- | --- |
-| 24 | 5,000 in each direction | 1,500 | 654.46-654.55 | 10.23 | PASS |
-| 128 | 500 in each direction | 1,204 | 164.93 | 19.33 | PASS |
-| 512 | 500 in each direction | 1,204 | 43.53 | 21.43 | PASS |
+## RX idle configuration and resolved short-frame loss
 
-DMX remains at its standard line rate. Shorter packets allow a faster frame refresh; full 512-slot packets take longer. The throughput fixture reserves eight slots for sequence and CRC, so useful fixture bytes per frame equal **slots minus 8**. That is our test payload, not a native DMX checksum. These bounded tests do not certify third-party fixtures, long cables or a complete stage installation.
+**Version 0.1.1-dev.1 resolves the short-frame loss observed with the earlier example.** The baud rate remains **250,000 bit/s, 8N2**. The fix explicitly enables the ESP32 RX input's pull-up after configuring the UART pins.
 
-Break/MAB figures are driver settings, not independent oscilloscope measurements. Ordinary DMX has no acknowledgement or automatic fixture discovery; RDM is a separate extension.
+### What caused it?
 
-At more aggressive short-packet refresh settings, this driver/application combination can miss frames. We retain the reliable bounded settings above rather than treating the fastest attempted setting as a pass. The application defaults to a modest **20 Hz** refresh (`period 50000`); the throughput controller's `period` command is an explicit stress-test adjustment. This observation does not establish a transceiver or board fault.
+- The onboard direction signal controls both driver enable and receiver enable.
+- During transmission, the transceiver disables its receive output, RO. The datasheet specifies that RO then becomes **high-impedance**.
+- The earlier example leaves the MCU RX pull-up disabled. That logic input can float while RO is disconnected.
+- In our cold-transmitter tests, unwanted RX/Break/error interrupts then change the DMX library's shared transmit state. Some packets are reported complete before their transmission could have finished.
+- The RX pull-up holds the input at UART idle HIGH. Repeated pull-up on/off comparisons remove and reproduce the failure, with RGB updates disabled throughout.
 
-[Download this complete example](../IPEM-S3AI-DMX-Controller-Receiver.zip) · [All Arduino examples](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/)
+This is **MCU input/firmware configuration**, not a change to the DMX bit rate. The tested correction requires no PCB modification. It is a pull-up on the **logic RX input**, separate from A/B bus biasing and the 120-ohm terminators.
+
+The fixed firmware applies these settings after `dmx_set_pin(...)`, with error checking in the full source:
+
+```cpp
+gpio_pulldown_dis(gpio_num_t(cfg::RX));
+gpio_pullup_en(gpio_num_t(cfg::RX));
+```
+
+`cfg::RX` is the verified board RX pin: GPIO18 on this IPEM S3-AI. Using the GPIO pull APIs preserves the UART routing. Use the appropriate pin mapping when adapting the code to another board.
+
+### Qualification with the original library
+
+The final fix uses the **unmodified pinned esp_dmx4.1.0 library**. Diagnostic ISR counters and a second receive UART help isolate the cause; they are not included in the released examples.
+
+The final public-source runs use **RGB off and the ordinary GPIO heartbeat enabled**, using two USB-powered ESP32-S3 boards with sensing and loads off. Every counted fixture burst must include the complete sequence range from 1 to the requested count:
+
+| Direction | 24-slot packets | 512-slot packets | Recorded errors |
+| --- | --- | --- | --- |
+| rev102 to rev104 | 50,000 / 50,000 | 1,000 / 1,000 | 0 |
+| rev104 to rev102 | 50,000 / 50,000 | 1,000 / 1,000 | 0 |
+
+- Earlier communications-only qualification of the same RX-idle correction also passes 50,000 short packets and 1,000 full packets per direction with both indicator workloads off.
+- Three additional 5,000-packet trials after MCU restarts pass in each direction. USB power remains connected; these are six MCU restart checks, not six full supply power cycles.
+- All listed runs match the transmitted counts, with zero recorded framing/slot errors, CRC failures, pattern failures or sequence gaps.
+- Short-packet reception is about **672.4-672.4 frames/s**; full 512-slot reception is about **43.5-43.5 frames/s**.
+- A separate 5,000-short-packet check with optional RGB/status indicators enabled also passes. RGB is optional; it is not required for communications.
+
+These are bounded bench results, not a guarantee for every cable, fixture, workload or installation, and not independent DMX512-A certification. Break 176 us/MAB 12 us are configured driver values; an external timing analyser has not been used.
+
+An earlier smoke run counts 4,999 of 5,000 packets without an internal sequence gap. A separate four-run boundary probe does not reproduce that observation. The final example explicitly rearms reception between counted bursts and reports first/last sequences, so the final checks verify the complete packet range. This capture-window improvement is separate from the repeatably isolated RX-idle fault.
+
+### What this means for other boards
+
+The input-idle requirement applies wherever a disabled receiver leaves the MCU RX pin undriven. Firmware for other DitroniX boards should check the correct RX GPIO and maintain that idle level. **The measured qualification above is for ESP32-S3 rev102/rev104; an ESP32-C6 board has not been physically tested in this session.** Its own firmware/core and pin mapping need a separate qualification.
+
+
+[Download this complete example](../IPEM-S3AI-DMX-Controller-Receiver.zip) · [DMX audio and lighting guide](https://docs.ditronix.net/projects/ipem-s3-ai/DMX-Lighting-Control)
 
 DitroniX.net
