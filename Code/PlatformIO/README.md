@@ -38,6 +38,21 @@
 | [IPEM S3-AI ESP32-S3 Test](IPEM%20S3-AI%20ESP32-S3%20Test/) | Board-specific firmware source and setup files. |
 <!-- /ditronix-code-index -->
 
+
+
+<!-- wired-communication-examples -->
+## RS485 and DMX examples
+
+- [RS485 Ping Pong](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/RS485_Ping_Pong/): numbered requests/replies and a peer RGB control command.
+- [RS485 Bus Scanner](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/RS485_Bus_Scanner/): addressed discovery for the example protocol.
+- [RS485 Throughput](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/RS485_Throughput/): acknowledged binary blocks, CRC and measured payload rates.
+- [DMX Controller Receiver](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/DMX_Controller_Receiver/): standard-rate DMX RGB controller and receiver.
+- [DMX Bus Monitor](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/DMX_Bus_Monitor/): receive-only DMX slot and activity inspection.
+- [DMX Throughput](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/DMX_Throughput/): standard-rate short/full frame integrity and throughput.
+
+Each folder contains an Arduino `.ino` sketch and optional pinned PlatformIO builds. Start with its README to choose the host/node or controller/receiver role.
+<!-- /wired-communication-examples -->
+
 ## Complete firmware tree
 
 <!-- ditronix-project-tree -->

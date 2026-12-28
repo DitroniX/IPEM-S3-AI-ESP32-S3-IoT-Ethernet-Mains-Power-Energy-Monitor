@@ -1,0 +1,46 @@
+{
+  "example": "RS485_Throughput",
+  "version": "0.1.0-dev.1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "1445d91de72533ff9bde556d27dd426554a1cde8e50fc9237cc9f001bacfb562"
+    },
+    {
+      "path": "integrity.h",
+      "sha256": "80e7c9fc10d0dacac3277e3917e9a57ad35449bb2ab0d959ad3dd361acd8a677"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c177149158c3d363f4b7fe38121995d3a9a4abc447a38d4199e90d1333d0c6d7"
+    },
+    {
+      "path": "platformio.ini",
+      "sha256": "fd2189eed19c3a6c2ea1f8b654e088f8b5f261b589f4d10407548bea66ec1aaf"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d4a5f9a148960481cf7ac417556ff4db8e0bacb3b546f1c48072499d6812bced"
+    },
+    {
+      "path": "rs485_app.h",
+      "sha256": "16257686bd5bbd25c0733516e62abce89343d928fb6e56a6f033281749106dbb"
+    },
+    {
+      "path": "rs485_config.h",
+      "sha256": "e5d8d5a4b6dce289b06d78ec0e46556d08874ef41350a16115d80a68f89d6b03"
+    },
+    {
+      "path": "RS485_Throughput.ino",
+      "sha256": "c7da8f962f57b2c08390fab74467f3fdcc6dcb0babca018c599772293f0dadfa"
+    },
+    {
+      "path": "VERSION.md",
+      "sha256": "1ce7f74c9966d3c8326df029132fd99d4214d8c72ed7070d159d43561b535ddb"
+    },
+    {
+      "path": "wire_format.h",
+      "sha256": "b899816f433af83d0d17c73c0e98b6547d1e44be525f407a6e8d07d19026239f"
+    }
+  ]
+}

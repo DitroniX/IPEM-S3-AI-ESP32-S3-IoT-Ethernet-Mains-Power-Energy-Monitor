@@ -72,8 +72,21 @@ Read the chosen example’s README, configuration and source header before build
 
 Follow the [microSD connections and card guide](https://docs.ditronix.net/projects/ipem-s3-ai/MicroSD), prepare a card with [MicroSD Formatting](Arduino/MicroSD_Formatting/), or use the [SPI, DMA and microSD logging utility](Tools/SPI-DMA-microSD/) for verified metering/waveform files.
 
-## Complete firmware tree
 
+<!-- wired-communication-examples -->
+## RS485 and DMX examples
+
+- [RS485 Ping Pong](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/RS485_Ping_Pong/): numbered requests/replies and a peer RGB control command.
+- [RS485 Bus Scanner](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/RS485_Bus_Scanner/): addressed discovery for the example protocol.
+- [RS485 Throughput](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/RS485_Throughput/): acknowledged binary blocks, CRC and measured payload rates.
+- [DMX Controller Receiver](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/DMX_Controller_Receiver/): standard-rate DMX RGB controller and receiver.
+- [DMX Bus Monitor](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/DMX_Bus_Monitor/): receive-only DMX slot and activity inspection.
+- [DMX Throughput](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/DMX_Throughput/): standard-rate short/full frame integrity and throughput.
+
+Each folder contains an Arduino `.ino` sketch and optional pinned PlatformIO builds. Start with its README to choose the host/node or controller/receiver role.
+<!-- /wired-communication-examples -->
+
+## Complete firmware tree
 <!-- ditronix-project-tree -->
 ```text
 Code/
@@ -102,6 +115,36 @@ Code/
 │   │   ├── platformio.ini
 │   │   ├── README.md
 │   │   ├── scanner_config.h
+│   │   ├── SOURCE_MANIFEST.json
+│   │   └── VERSION.md
+│   ├── DMX_Bus_Monitor/
+│   │   ├── dmx_app.h
+│   │   ├── DMX_Bus_Monitor.ino
+│   │   ├── dmx_config.h
+│   │   ├── integrity.h
+│   │   ├── LICENSE
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── SOURCE_MANIFEST.json
+│   │   └── VERSION.md
+│   ├── DMX_Controller_Receiver/
+│   │   ├── dmx_app.h
+│   │   ├── dmx_config.h
+│   │   ├── DMX_Controller_Receiver.ino
+│   │   ├── integrity.h
+│   │   ├── LICENSE
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── SOURCE_MANIFEST.json
+│   │   └── VERSION.md
+│   ├── DMX_Throughput/
+│   │   ├── dmx_app.h
+│   │   ├── dmx_config.h
+│   │   ├── DMX_Throughput.ino
+│   │   ├── integrity.h
+│   │   ├── LICENSE
+│   │   ├── platformio.ini
+│   │   ├── README.md
 │   │   ├── SOURCE_MANIFEST.json
 │   │   └── VERSION.md
 │   ├── DS3231SN_Test/
@@ -161,6 +204,39 @@ Code/
 │   │   └── RS_485_Comms_TX_Test.ino
 │   ├── RS-485_EN_Toggle_Test/
 │   │   └── RS-485_EN_Toggle_Test.ino
+│   ├── RS485_Bus_Scanner/
+│   │   ├── integrity.h
+│   │   ├── LICENSE
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── rs485_app.h
+│   │   ├── RS485_Bus_Scanner.ino
+│   │   ├── rs485_config.h
+│   │   ├── SOURCE_MANIFEST.json
+│   │   ├── VERSION.md
+│   │   └── wire_format.h
+│   ├── RS485_Ping_Pong/
+│   │   ├── integrity.h
+│   │   ├── LICENSE
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── rs485_app.h
+│   │   ├── rs485_config.h
+│   │   ├── RS485_Ping_Pong.ino
+│   │   ├── SOURCE_MANIFEST.json
+│   │   ├── VERSION.md
+│   │   └── wire_format.h
+│   ├── RS485_Throughput/
+│   │   ├── integrity.h
+│   │   ├── LICENSE
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── rs485_app.h
+│   │   ├── rs485_config.h
+│   │   ├── RS485_Throughput.ino
+│   │   ├── SOURCE_MANIFEST.json
+│   │   ├── VERSION.md
+│   │   └── wire_format.h
 │   ├── SPI_Port/
 │   │   └── SPI_Port.ino
 │   ├── TMP102_Test/
@@ -168,8 +244,14 @@ Code/
 │   ├── IPEM-S3AI-BLE-Basics.zip
 │   ├── IPEM-S3AI-BLE-Data-Transfer.zip
 │   ├── IPEM-S3AI-BLE-Scanner.zip
+│   ├── IPEM-S3AI-DMX-Bus-Monitor.zip
+│   ├── IPEM-S3AI-DMX-Controller-Receiver.zip
+│   ├── IPEM-S3AI-DMX-Throughput.zip
 │   ├── IPEM-S3AI-MicroSD-Formatting.zip
 │   ├── IPEM-S3AI-MQTT-Basics.zip
+│   ├── IPEM-S3AI-RS485-Bus-Scanner.zip
+│   ├── IPEM-S3AI-RS485-Ping-Pong.zip
+│   ├── IPEM-S3AI-RS485-Throughput.zip
 │   └── README.md
 ├── DMA/
 │   ├── WIP/

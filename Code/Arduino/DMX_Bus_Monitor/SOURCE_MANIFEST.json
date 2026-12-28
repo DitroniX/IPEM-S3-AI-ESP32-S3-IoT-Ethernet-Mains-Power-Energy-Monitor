@@ -1,0 +1,42 @@
+{
+  "example": "DMX_Bus_Monitor",
+  "version": "0.1.0-dev.1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "1445d91de72533ff9bde556d27dd426554a1cde8e50fc9237cc9f001bacfb562"
+    },
+    {
+      "path": "dmx_app.h",
+      "sha256": "ca962121b3113c15f93ec099e7df5a7e69cb1dfc94e86c37b70d7edfac93667c"
+    },
+    {
+      "path": "DMX_Bus_Monitor.ino",
+      "sha256": "86fd571687ef07e51927ec87a8111b96b204e8a2f7cd8def7a3ab66dad8fc90c"
+    },
+    {
+      "path": "dmx_config.h",
+      "sha256": "d3c025850a87f76cab02b4b7642497a66e6db4c72137114a61f90d03936c5dd3"
+    },
+    {
+      "path": "integrity.h",
+      "sha256": "80e7c9fc10d0dacac3277e3917e9a57ad35449bb2ab0d959ad3dd361acd8a677"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c177149158c3d363f4b7fe38121995d3a9a4abc447a38d4199e90d1333d0c6d7"
+    },
+    {
+      "path": "platformio.ini",
+      "sha256": "4a5c4086db0dc6d7a2f93e3d6e9a90bf2f0919e678789a5737066da9b8845f9b"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f0c1030e6debc383846a0941370b12055f018591c9aac61f6c0fd410c49848c7"
+    },
+    {
+      "path": "VERSION.md",
+      "sha256": "178b18bfe1643404ad30d8bf5f3e7ed5107177147e483cc0688b7835bda9f242"
+    }
+  ]
+}

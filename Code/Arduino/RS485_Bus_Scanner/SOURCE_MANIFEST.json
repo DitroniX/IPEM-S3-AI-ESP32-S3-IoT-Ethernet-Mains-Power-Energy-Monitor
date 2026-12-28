@@ -1,0 +1,46 @@
+{
+  "example": "RS485_Bus_Scanner",
+  "version": "0.1.0-dev.1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "1445d91de72533ff9bde556d27dd426554a1cde8e50fc9237cc9f001bacfb562"
+    },
+    {
+      "path": "integrity.h",
+      "sha256": "80e7c9fc10d0dacac3277e3917e9a57ad35449bb2ab0d959ad3dd361acd8a677"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c177149158c3d363f4b7fe38121995d3a9a4abc447a38d4199e90d1333d0c6d7"
+    },
+    {
+      "path": "platformio.ini",
+      "sha256": "fd2189eed19c3a6c2ea1f8b654e088f8b5f261b589f4d10407548bea66ec1aaf"
+    },
+    {
+      "path": "README.md",
+      "sha256": "3501d2ddbe9ea637d713ee2cee3ed17ec5909d6812312e89f9ac75bdfad859f2"
+    },
+    {
+      "path": "rs485_app.h",
+      "sha256": "16257686bd5bbd25c0733516e62abce89343d928fb6e56a6f033281749106dbb"
+    },
+    {
+      "path": "RS485_Bus_Scanner.ino",
+      "sha256": "a2395a09af824f3e67424fdcdd8b1267254834d808f87dafeb798e248a1e37ae"
+    },
+    {
+      "path": "rs485_config.h",
+      "sha256": "7a7cebec19db90e9c139cee83106f8233f3a8e417623b82176a43339a0a62463"
+    },
+    {
+      "path": "VERSION.md",
+      "sha256": "5a5989e975e5678b22c0d76084a308c8012f0cd1639e2de2fbe66d8e1b8c7f99"
+    },
+    {
+      "path": "wire_format.h",
+      "sha256": "b899816f433af83d0d17c73c0e98b6547d1e44be525f407a6e8d07d19026239f"
+    }
+  ]
+}
