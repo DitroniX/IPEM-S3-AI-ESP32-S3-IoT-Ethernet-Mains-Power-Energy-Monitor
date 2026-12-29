@@ -3,6 +3,8 @@
 Open an example from this folder, read its local README and source configuration, select the matching board and port, install the required libraries, and upload using the documented serial settings.
 
 
+[PlatformIO users: browse the shared examples](../PlatformIO/) — compatible sketches are listed in both platform trees and use the same maintained firmware.
+
 ## Reference documents
 
 - [Board devices and functions](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions)

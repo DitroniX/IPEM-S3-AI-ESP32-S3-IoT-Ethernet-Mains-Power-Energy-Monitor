@@ -346,6 +346,18 @@ Code/
 │   ├── README.md
 │   └── VERSION.md
 ├── PlatformIO/
+│   ├── BLE_Basics/
+│   │   └── README.md
+│   ├── BLE_Data_Transfer/
+│   │   └── README.md
+│   ├── BLE_Scanner/
+│   │   └── README.md
+│   ├── DMX_Bus_Monitor/
+│   │   └── README.md
+│   ├── DMX_Controller_Receiver/
+│   │   └── README.md
+│   ├── DMX_Throughput/
+│   │   └── README.md
 │   ├── IPEM S3-AI ESP32-S3 Basic/
 │   │   ├── src/
 │   │   │   └── main.cpp
@@ -385,6 +397,16 @@ Code/
 │   │   ├── README.md
 │   │   ├── SOURCE_MANIFEST.json
 │   │   └── VERSION.md
+│   ├── MQTT_Basics/
+│   │   └── README.md
+│   ├── MQTT_E36_Metering/
+│   │   └── README.md
+│   ├── RS485_Bus_Scanner/
+│   │   └── README.md
+│   ├── RS485_Ping_Pong/
+│   │   └── README.md
+│   ├── RS485_Throughput/
+│   │   └── README.md
 │   └── README.md
 ├── TinyML/
 │   ├── assets/

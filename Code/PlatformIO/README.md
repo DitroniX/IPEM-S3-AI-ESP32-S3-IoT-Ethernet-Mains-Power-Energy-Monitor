@@ -1,27 +1,35 @@
 # IPEM S3-AI PlatformIO Examples
 
-## Shared utilities
+## Shared Arduino-framework examples
 
-- [MicroSD Formatting](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/PlatformIO/MicroSD_Formatting/): the PlatformIO view of the same Arduino sketch, with the pinned build configuration, shared ZIP and links to the complete formatting guide. Use its `microsd_format` environment.
+These examples appear in both platform trees. Each PlatformIO entry links to the same maintained source and downloadable ZIP; its guide lists the build environments. Start at the entry, download the source ZIP, then open the extracted folder containing `platformio.ini`.
 
-- [MQTT Basics](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_Basics/): shared Arduino sketch with `mqtt_wifi`, `mqtt_ethernet` and `mqtt_wifi_tls` environments.
-- [BLE Basics - Ping-Pong](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/BLE_Basics/): shared Arduino sketch with peripheral, central and faster central environments.
-
-- [BLE Data Transfer](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/BLE_Data_Transfer/): shared Arduino sketch with sender and receiver environments.
-- [BLE Scanner](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/BLE_Scanner/): shared Arduino sketch with the `ble_scanner` environment.
+| PlatformIO entry | What it provides |
+| --- | --- |
+| [MQTT Basics](MQTT_Basics/) | Connect to a broker and publish real board diagnostics. |
+| [MQTT E36 Metering](MQTT_E36_Metering/) | Publish E36 RMS voltage and four CT currents, with selectable single-, split- and three-phase profiles. |
+| [BLE Basics - Ping-Pong](BLE_Basics/) | Exchange numbered requests and replies between two boards. |
+| [BLE Data Transfer](BLE_Data_Transfer/) | Transfer a checked binary stream and measure useful payload throughput. |
+| [BLE Scanner](BLE_Scanner/) | List nearby Bluetooth LE advertisements and signal strength. |
+| [RS485 Ping Pong](RS485_Ping_Pong/) | Exchange addressed requests/replies and demonstrate a peer RGB command. |
+| [RS485 Bus Scanner](RS485_Bus_Scanner/) | Discover nodes that implement the example RS485 protocol. |
+| [RS485 Throughput](RS485_Throughput/) | Transfer CRC-checked binary blocks and measure payload rates. |
+| [DMX Controller and Receiver](DMX_Controller_Receiver/) | Send and receive standard-rate DMX control slots. |
+| [DMX Bus Monitor](DMX_Bus_Monitor/) | Inspect received DMX activity and slots without transmitting. |
+| [DMX Throughput](DMX_Throughput/) | Check standard-rate short/full-frame reception and useful slot rates. |
 
 ## Reference documents
 
-- [Board devices and functions](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
-- [CT clamps](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps)
-- [Rogowski coils](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
-- [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
-- [ATM90E36A register reference](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/wiki/ATM90E36A-Registers)
+- [Board devices and functions](https://docs.ditronix.net/projects/ipem-s3-ai/Board-Devices-and-Functions)
+- [CT clamps](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E36A firmware example values](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-firmware-example-values)
+- [ATM90E36A register reference](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Registers)
 
 <!-- ditronix-code-index -->
 ## Example index
 
-**PlatformIO environment** · `esp32s3` (board `esp32-s3-devkitc-1`). Open the example folder containing `platformio.ini`. Build with `pio run -e esp32s3`, then add `-t upload` to upload.
+**PlatformIO environments** · Open the extracted example folder containing `platformio.ini`. Each project names its own environments; use the names shown in that example's guide. The native Basic and Bring-Up Test projects use `esp32s3`.
 
 ### Getting started
 
@@ -40,27 +48,29 @@
 
 
 
-<!-- wired-communication-examples -->
-## RS485 and DMX examples
 
-- [RS485 Ping Pong](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/RS485_Ping_Pong/): numbered requests/replies and a peer RGB control command.
-- [RS485 Bus Scanner](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/RS485_Bus_Scanner/): addressed discovery for the example protocol.
-- [RS485 Throughput](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/RS485_Throughput/): acknowledged binary blocks, CRC and measured payload rates.
-- [DMX Controller Receiver](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/DMX_Controller_Receiver/): standard-rate DMX RGB controller and receiver.
-- [DMX Bus Monitor](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/DMX_Bus_Monitor/): receive-only DMX slot and activity inspection.
-- [DMX Throughput](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/DMX_Throughput/): standard-rate short/full frame integrity and throughput.
-
-Each folder contains an Arduino `.ino` sketch and optional pinned PlatformIO builds. Start with its README to choose the host/node or controller/receiver role.
-<!-- /wired-communication-examples -->
 
 ## Complete firmware tree
 
 <!-- ditronix-project-tree -->
 ```text
 PlatformIO/
+├── BLE_Basics/
+│   └── README.md
+├── BLE_Data_Transfer/
+│   └── README.md
+├── BLE_Scanner/
+│   └── README.md
+├── DMX_Bus_Monitor/
+│   └── README.md
+├── DMX_Controller_Receiver/
+│   └── README.md
+├── DMX_Throughput/
+│   └── README.md
 ├── IPEM S3-AI ESP32-S3 Basic/
 │   ├── src/
 │   │   └── main.cpp
+│   ├── .gitignore
 │   ├── platformio.ini
 │   └── README.md
 ├── IPEM S3-AI ESP32-S3 Bring Up Test/
@@ -80,6 +90,7 @@ PlatformIO/
 │   │   └── SensorTests.cpp
 │   ├── tools/
 │   │   └── flash_existing.ps1
+│   ├── .gitignore
 │   ├── Output.md
 │   ├── platformio.ini
 │   ├── README.md
@@ -87,6 +98,7 @@ PlatformIO/
 ├── IPEM S3-AI ESP32-S3 Test/
 │   └── README.md
 ├── MicroSD_Formatting/
+│   ├── .gitignore
 │   ├── BUILD_VALIDATION.json
 │   ├── LICENSE
 │   ├── MicroSD_Formatting.ino
@@ -94,6 +106,16 @@ PlatformIO/
 │   ├── README.md
 │   ├── SOURCE_MANIFEST.json
 │   └── VERSION.md
+├── MQTT_Basics/
+│   └── README.md
+├── MQTT_E36_Metering/
+│   └── README.md
+├── RS485_Bus_Scanner/
+│   └── README.md
+├── RS485_Ping_Pong/
+│   └── README.md
+├── RS485_Throughput/
+│   └── README.md
 └── README.md
 ```
 <!-- /ditronix-project-tree -->
