@@ -1,0 +1,66 @@
+{
+  "example": "MQTT_E36_Metering",
+  "version": "0.1.0-dev.1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "9229fddf0423857fefa8230d4b349b5bf49b3c788413567737169f6ba2ad68eb"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "meter_config.h",
+      "sha256": "40151c2a41347048e4f6d7c3f33fb28dd0e0b339b0c53075cbdfb26014ca6b05"
+    },
+    {
+      "path": "meter_math.h",
+      "sha256": "dfb4effe81d36e85612dd851385656491ae96e364f0ca42cd19761bb23994389"
+    },
+    {
+      "path": "meter_reader.h",
+      "sha256": "34a82a8a7f61218f17db148ea0a05c941a09551199c74d8509428f4025eefb4a"
+    },
+    {
+      "path": "MQTT_BASICS_LICENSE",
+      "sha256": "c177149158c3d363f4b7fe38121995d3a9a4abc447a38d4199e90d1333d0c6d7"
+    },
+    {
+      "path": "mqtt_config.h",
+      "sha256": "652c4cc012447eb1f72dd8237e3c26f61f4962a8812a66a859c93a620b9f0939"
+    },
+    {
+      "path": "MQTT_E36_Metering.ino",
+      "sha256": "b88f5184e78c57c3829bb33fd3769c5debe21a99b8c9947951019d90bbef33bd"
+    },
+    {
+      "path": "mqtt_messages.h",
+      "sha256": "8371dadac14a7b24595aefb1d4270d5c89509e78a48d74a46f7faa0d0fb84502"
+    },
+    {
+      "path": "mqtt_secrets.example.h",
+      "sha256": "85804352459357ec006f97025cae7b9981e16ff309dff33d3c39e27ea2c1992f"
+    },
+    {
+      "path": "mqtt_transport.h",
+      "sha256": "e186f03b235940aed46e802e16560b615344daa5f303f0d8654f14be940b81e0"
+    },
+    {
+      "path": "platformio.ini",
+      "sha256": "2194cca8027bcef5f6814d165d41948a419234f353bc9051935a0353efa8961e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "efc69492daa740a4b05b3dff3636dc3789623ecced361f59c5479e07a4fb7f72"
+    },
+    {
+      "path": "spi_bus.h",
+      "sha256": "287b3fb93697c1ddcc984f423bf1e72892d93565bdaa2e786d0237d952b08ae6"
+    },
+    {
+      "path": "VERSION.md",
+      "sha256": "a3e9e1097c8e0955fa34b67a32c8a370dc52f9cbea646f9fa47e2eb3b0441d15"
+    }
+  ]
+}

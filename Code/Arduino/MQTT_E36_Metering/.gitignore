@@ -1,0 +1,4 @@
+.pio/
+mqtt_secrets.h
+*.bin
+*.elf

@@ -36,11 +36,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "53f16c83030f7a0e07ff135b604a1581e38695d2e861d7164bec247ab0bbb18f"
+      "sha256": "38bcd7c05ad2989a2aa7212ed85bc5733ddcd607e22a7420273a3e4e8d9bb6e3"
     },
     {
       "path": "VERSION.md",
-      "sha256": "c286706d5b4756be71ba755fc75cb2b1210e035d176130448a187fe59bd6b578"
+      "sha256": "8244ee555f8cbef5804a9126433dd0292a06487d621000c5c04ee1093972a6cb"
     }
   ]
 }

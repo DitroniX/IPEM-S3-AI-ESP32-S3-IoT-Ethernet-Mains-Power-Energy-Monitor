@@ -40,6 +40,7 @@ Open an example from this folder, read its local README and source configuration
 
 | Example or folder | What it provides |
 | --- | --- |
+| [MQTT E36 Metering](MQTT_E36_Metering/) | SPI RMS voltage and four CT currents; single, split and three-phase profiles over Wi-Fi or Ethernet. |
 | [MQTT Basics](MQTT_Basics/) | Real diagnostic messages over Wi-Fi or Ethernet, with Home Assistant discovery and optional Domoticz output. |
 | [BLE Basics - Ping-Pong](BLE_Basics/) | Two boards exchange numbered Bluetooth LE requests and replies; includes a bounded faster-rate exercise. |
 | [BLE Data Transfer](BLE_Data_Transfer/) | Transfer a 256 KiB binary stream with byte offsets, CRC32 and useful payload-rate measurements. |
@@ -127,6 +128,7 @@ Arduino/
 ├── ADS1115_ADC_Test/
 │   └── ADS1115_ADC_Test.ino
 ├── BLE_Basics/
+│   ├── .gitignore
 │   ├── BLE_Basics.ino
 │   ├── ble_config.h
 │   ├── LICENSE
@@ -135,6 +137,7 @@ Arduino/
 │   ├── SOURCE_MANIFEST.json
 │   └── VERSION.md
 ├── BLE_Data_Transfer/
+│   ├── .gitignore
 │   ├── BLE_Data_Transfer.ino
 │   ├── LICENSE
 │   ├── platformio.ini
@@ -143,6 +146,7 @@ Arduino/
 │   ├── transfer_config.h
 │   └── VERSION.md
 ├── BLE_Scanner/
+│   ├── .gitignore
 │   ├── BLE_Scanner.ino
 │   ├── LICENSE
 │   ├── platformio.ini
@@ -151,6 +155,7 @@ Arduino/
 │   ├── SOURCE_MANIFEST.json
 │   └── VERSION.md
 ├── DMX_Bus_Monitor/
+│   ├── .gitignore
 │   ├── dmx_app.h
 │   ├── DMX_Bus_Monitor.ino
 │   ├── dmx_config.h
@@ -161,6 +166,7 @@ Arduino/
 │   ├── SOURCE_MANIFEST.json
 │   └── VERSION.md
 ├── DMX_Controller_Receiver/
+│   ├── .gitignore
 │   ├── dmx_app.h
 │   ├── dmx_config.h
 │   ├── DMX_Controller_Receiver.ino
@@ -171,6 +177,7 @@ Arduino/
 │   ├── SOURCE_MANIFEST.json
 │   └── VERSION.md
 ├── DMX_Throughput/
+│   ├── .gitignore
 │   ├── dmx_app.h
 │   ├── dmx_config.h
 │   ├── DMX_Throughput.ino
@@ -199,6 +206,7 @@ Arduino/
 ├── MicroSD_External_Test/
 │   └── MicroSD_External_Test.ino
 ├── MicroSD_Formatting/
+│   ├── .gitignore
 │   ├── BUILD_VALIDATION.json
 │   ├── LICENSE
 │   ├── MicroSD_Formatting.ino
@@ -209,6 +217,7 @@ Arduino/
 ├── MicroSD_OnBoard_Test/
 │   └── MicroSD_OnBoard_Test.ino
 ├── MQTT_Basics/
+│   ├── .gitignore
 │   ├── LICENSE
 │   ├── MQTT_Basics.ino
 │   ├── mqtt_config.h
@@ -218,6 +227,23 @@ Arduino/
 │   ├── platformio.ini
 │   ├── README.md
 │   ├── SOURCE_MANIFEST.json
+│   └── VERSION.md
+├── MQTT_E36_Metering/
+│   ├── .gitignore
+│   ├── LICENSE
+│   ├── meter_config.h
+│   ├── meter_math.h
+│   ├── meter_reader.h
+│   ├── MQTT_BASICS_LICENSE
+│   ├── mqtt_config.h
+│   ├── MQTT_E36_Metering.ino
+│   ├── mqtt_messages.h
+│   ├── mqtt_secrets.example.h
+│   ├── mqtt_transport.h
+│   ├── platformio.ini
+│   ├── README.md
+│   ├── SOURCE_MANIFEST.json
+│   ├── spi_bus.h
 │   └── VERSION.md
 ├── OLED_Test/
 │   └── OLED_Test.ino
@@ -229,15 +255,10 @@ Arduino/
 │   └── Panel_Test.ino
 ├── RGB_LED_Test/
 │   └── RGB_LED_Test.ino
-├── RS_485_Comms_Bi-Directional/
-│   └── RS_485_Comms_Bi-Directional.ino
-├── RS_485_Comms_RX_Test/
-│   └── RS_485_Comms_RX_Test.ino
-├── RS_485_Comms_TX_Test/
-│   └── RS_485_Comms_TX_Test.ino
 ├── RS-485_EN_Toggle_Test/
 │   └── RS-485_EN_Toggle_Test.ino
 ├── RS485_Bus_Scanner/
+│   ├── .gitignore
 │   ├── integrity.h
 │   ├── LICENSE
 │   ├── platformio.ini
@@ -249,6 +270,7 @@ Arduino/
 │   ├── VERSION.md
 │   └── wire_format.h
 ├── RS485_Ping_Pong/
+│   ├── .gitignore
 │   ├── integrity.h
 │   ├── LICENSE
 │   ├── platformio.ini
@@ -260,6 +282,7 @@ Arduino/
 │   ├── VERSION.md
 │   └── wire_format.h
 ├── RS485_Throughput/
+│   ├── .gitignore
 │   ├── integrity.h
 │   ├── LICENSE
 │   ├── platformio.ini
@@ -270,6 +293,12 @@ Arduino/
 │   ├── SOURCE_MANIFEST.json
 │   ├── VERSION.md
 │   └── wire_format.h
+├── RS_485_Comms_Bi-Directional/
+│   └── RS_485_Comms_Bi-Directional.ino
+├── RS_485_Comms_RX_Test/
+│   └── RS_485_Comms_RX_Test.ino
+├── RS_485_Comms_TX_Test/
+│   └── RS_485_Comms_TX_Test.ino
 ├── SPI_Port/
 │   └── SPI_Port.ino
 ├── TMP102_Test/
@@ -282,6 +311,7 @@ Arduino/
 ├── IPEM-S3AI-DMX-Throughput.zip
 ├── IPEM-S3AI-MicroSD-Formatting.zip
 ├── IPEM-S3AI-MQTT-Basics.zip
+├── IPEM-S3AI-MQTT-E36-Metering.zip
 ├── IPEM-S3AI-RS485-Bus-Scanner.zip
 ├── IPEM-S3AI-RS485-Ping-Pong.zip
 ├── IPEM-S3AI-RS485-Throughput.zip

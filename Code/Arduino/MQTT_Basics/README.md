@@ -133,9 +133,32 @@ Replace COM11 with your detected port. Mac serial ports use names such as `/dev/
 - **Broker connected but no Home Assistant entities:** check discovery is enabled and both clients use the same broker and discovery prefix.
 - **TLS waits:** check the CA certificate, broker hostname and clock/network access. This build never falls back to an unverified connection.
 
+## Match your consumer settings
+
+1. Enter the broker **host and port** in `mqtt_secrets.h`. The web dashboard's HTTP port is separate from MQTT.
+2. Enter a broker client login when required. A Home Assistant web login and an MQTT client login are separate credentials.
+3. Match `DISCOVERY_PREFIX` in `mqtt_config.h` to the consumer's configured prefix. Home Assistant normally uses `homeassistant`. The Domoticz gateway in this test uses `domoticz`.
+4. Connect the board and consumer to the **same broker**. Two different brokers do not automatically forward messages between them.
+5. Look under Home Assistant's MQTT device diagnostics, or Domoticz's Devices list. The Domoticz discovery gateway creates its supported demo sensors automatically.
+
+[Next: E36 voltage and four-CT metering](../MQTT_E36_Metering/) adds real RMS measurements with single-, split- and three-phase profiles.
+
 ## Test status
 
-All three variants compile. On production board 104, the broker receives five valid messages over Ethernet and five over Wi-Fi. Discovery and discovery cleanup are also received. TLS is compile-checked only; direct Home Assistant and Domoticz UI checks are still pending. See [Version notes](VERSION.md) for the bounded test scope.
+All three variants compile. Production board 104 is physically checked with both local consumer brokers and both transports:
+
+| Consumer | Ethernet | Wi-Fi |
+| --- | --- | --- |
+| Home Assistant | Three diagnostics discovered and updated | Four diagnostics, including Wi-Fi RSSI, discovered and updated |
+| Domoticz 2025.1 discovery gateway | Uptime, message count and free heap updated | The same three fields updated; RSSI device not created |
+
+- The board publishes every five seconds. Consumer values are checked against its real JSON messages; the interface shows the created entities/devices.
+- Home Assistant correctly marks the demo unavailable after its MQTT firmware is removed. Retained discovery may leave an unavailable demo device until you remove it or run `clear-discovery` while this example is connected.
+- Domoticz RSSI discovery is received, but no separate RSSI device appears in this installation. The signed dBm value remains present in the raw Wi-Fi JSON. Do not treat this consumer mapping limitation as a missing board transmission.
+- TLS remains compile-checked only. These LAN tests use TCP port 1883. Optional legacy `domoticz/in` IDX output is not part of this consumer test.
+- Original TinyML firmware is restored after the test and confirmed running.
+
+See [Version notes](VERSION.md) for the bounded test scope.
 
 Example JSON above illustrates the format; it is not a captured bench measurement.
 

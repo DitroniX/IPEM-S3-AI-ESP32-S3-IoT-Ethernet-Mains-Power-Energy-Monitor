@@ -26,6 +26,7 @@ The ESP32-S3 runs the application and interface checks while the ATM90E36A provi
 
 ## Communication examples
 
+- [MQTT E36 Metering](Arduino/MQTT_E36_Metering/): ordinary-SPI voltage and four CT currents with single-, split- and three-phase profiles.
 - [MQTT Basics](Arduino/MQTT_Basics/): send board diagnostics to a broker, Home Assistant or Domoticz over Wi-Fi or Ethernet. Start with the [MQTT overview](https://docs.ditronix.net/projects/ipem-s3-ai/MQTT).
 - [BLE Basics - Ping-Pong](Arduino/BLE_Basics/): exchange short numbered requests and replies between two boards. Start with the [Bluetooth LE overview](https://docs.ditronix.net/projects/ipem-s3-ai/BLE).
 
@@ -94,6 +95,7 @@ Code/
 │   ├── ADS1115_ADC_Test/
 │   │   └── ADS1115_ADC_Test.ino
 │   ├── BLE_Basics/
+│   │   ├── .gitignore
 │   │   ├── BLE_Basics.ino
 │   │   ├── ble_config.h
 │   │   ├── LICENSE
@@ -102,6 +104,7 @@ Code/
 │   │   ├── SOURCE_MANIFEST.json
 │   │   └── VERSION.md
 │   ├── BLE_Data_Transfer/
+│   │   ├── .gitignore
 │   │   ├── BLE_Data_Transfer.ino
 │   │   ├── LICENSE
 │   │   ├── platformio.ini
@@ -110,6 +113,7 @@ Code/
 │   │   ├── transfer_config.h
 │   │   └── VERSION.md
 │   ├── BLE_Scanner/
+│   │   ├── .gitignore
 │   │   ├── BLE_Scanner.ino
 │   │   ├── LICENSE
 │   │   ├── platformio.ini
@@ -118,6 +122,7 @@ Code/
 │   │   ├── SOURCE_MANIFEST.json
 │   │   └── VERSION.md
 │   ├── DMX_Bus_Monitor/
+│   │   ├── .gitignore
 │   │   ├── dmx_app.h
 │   │   ├── DMX_Bus_Monitor.ino
 │   │   ├── dmx_config.h
@@ -128,6 +133,7 @@ Code/
 │   │   ├── SOURCE_MANIFEST.json
 │   │   └── VERSION.md
 │   ├── DMX_Controller_Receiver/
+│   │   ├── .gitignore
 │   │   ├── dmx_app.h
 │   │   ├── dmx_config.h
 │   │   ├── DMX_Controller_Receiver.ino
@@ -138,6 +144,7 @@ Code/
 │   │   ├── SOURCE_MANIFEST.json
 │   │   └── VERSION.md
 │   ├── DMX_Throughput/
+│   │   ├── .gitignore
 │   │   ├── dmx_app.h
 │   │   ├── dmx_config.h
 │   │   ├── DMX_Throughput.ino
@@ -166,6 +173,7 @@ Code/
 │   ├── MicroSD_External_Test/
 │   │   └── MicroSD_External_Test.ino
 │   ├── MicroSD_Formatting/
+│   │   ├── .gitignore
 │   │   ├── BUILD_VALIDATION.json
 │   │   ├── LICENSE
 │   │   ├── MicroSD_Formatting.ino
@@ -176,6 +184,7 @@ Code/
 │   ├── MicroSD_OnBoard_Test/
 │   │   └── MicroSD_OnBoard_Test.ino
 │   ├── MQTT_Basics/
+│   │   ├── .gitignore
 │   │   ├── LICENSE
 │   │   ├── MQTT_Basics.ino
 │   │   ├── mqtt_config.h
@@ -185,6 +194,23 @@ Code/
 │   │   ├── platformio.ini
 │   │   ├── README.md
 │   │   ├── SOURCE_MANIFEST.json
+│   │   └── VERSION.md
+│   ├── MQTT_E36_Metering/
+│   │   ├── .gitignore
+│   │   ├── LICENSE
+│   │   ├── meter_config.h
+│   │   ├── meter_math.h
+│   │   ├── meter_reader.h
+│   │   ├── MQTT_BASICS_LICENSE
+│   │   ├── mqtt_config.h
+│   │   ├── MQTT_E36_Metering.ino
+│   │   ├── mqtt_messages.h
+│   │   ├── mqtt_secrets.example.h
+│   │   ├── mqtt_transport.h
+│   │   ├── platformio.ini
+│   │   ├── README.md
+│   │   ├── SOURCE_MANIFEST.json
+│   │   ├── spi_bus.h
 │   │   └── VERSION.md
 │   ├── OLED_Test/
 │   │   └── OLED_Test.ino
@@ -196,15 +222,10 @@ Code/
 │   │   └── Panel_Test.ino
 │   ├── RGB_LED_Test/
 │   │   └── RGB_LED_Test.ino
-│   ├── RS_485_Comms_Bi-Directional/
-│   │   └── RS_485_Comms_Bi-Directional.ino
-│   ├── RS_485_Comms_RX_Test/
-│   │   └── RS_485_Comms_RX_Test.ino
-│   ├── RS_485_Comms_TX_Test/
-│   │   └── RS_485_Comms_TX_Test.ino
 │   ├── RS-485_EN_Toggle_Test/
 │   │   └── RS-485_EN_Toggle_Test.ino
 │   ├── RS485_Bus_Scanner/
+│   │   ├── .gitignore
 │   │   ├── integrity.h
 │   │   ├── LICENSE
 │   │   ├── platformio.ini
@@ -216,6 +237,7 @@ Code/
 │   │   ├── VERSION.md
 │   │   └── wire_format.h
 │   ├── RS485_Ping_Pong/
+│   │   ├── .gitignore
 │   │   ├── integrity.h
 │   │   ├── LICENSE
 │   │   ├── platformio.ini
@@ -227,6 +249,7 @@ Code/
 │   │   ├── VERSION.md
 │   │   └── wire_format.h
 │   ├── RS485_Throughput/
+│   │   ├── .gitignore
 │   │   ├── integrity.h
 │   │   ├── LICENSE
 │   │   ├── platformio.ini
@@ -237,6 +260,12 @@ Code/
 │   │   ├── SOURCE_MANIFEST.json
 │   │   ├── VERSION.md
 │   │   └── wire_format.h
+│   ├── RS_485_Comms_Bi-Directional/
+│   │   └── RS_485_Comms_Bi-Directional.ino
+│   ├── RS_485_Comms_RX_Test/
+│   │   └── RS_485_Comms_RX_Test.ino
+│   ├── RS_485_Comms_TX_Test/
+│   │   └── RS_485_Comms_TX_Test.ino
 │   ├── SPI_Port/
 │   │   └── SPI_Port.ino
 │   ├── TMP102_Test/
@@ -249,6 +278,7 @@ Code/
 │   ├── IPEM-S3AI-DMX-Throughput.zip
 │   ├── IPEM-S3AI-MicroSD-Formatting.zip
 │   ├── IPEM-S3AI-MQTT-Basics.zip
+│   ├── IPEM-S3AI-MQTT-E36-Metering.zip
 │   ├── IPEM-S3AI-RS485-Bus-Scanner.zip
 │   ├── IPEM-S3AI-RS485-Ping-Pong.zip
 │   ├── IPEM-S3AI-RS485-Throughput.zip
@@ -266,6 +296,7 @@ Code/
 │   │   │   ├── JP9_MODE_CONTROL.md
 │   │   │   └── PROTOCOL.md
 │   │   ├── ESPHome/
+│   │   │   ├── .gitignore
 │   │   │   ├── esphome_wip.h
 │   │   │   ├── ha-dashboard.yaml
 │   │   │   ├── ipem-dma-passive.yaml
@@ -309,11 +340,7 @@ Code/
 │   │   │   ├── src/
 │   │   │   │   └── main.cpp
 │   │   │   └── platformio.ini
-│   │   ├── validation/
-│   │   │   ├── BUILD_VALIDATION.md
-│   │   │   ├── check_text_encoding.py
-│   │   │   ├── LAB_VALIDATION_2026-12-25.md
-│   │   │   └── test_text_encoding.py
+│   │   ├── .gitignore
 │   │   └── README.md
 │   ├── LICENSE
 │   ├── README.md
@@ -322,6 +349,7 @@ Code/
 │   ├── IPEM S3-AI ESP32-S3 Basic/
 │   │   ├── src/
 │   │   │   └── main.cpp
+│   │   ├── .gitignore
 │   │   ├── platformio.ini
 │   │   └── README.md
 │   ├── IPEM S3-AI ESP32-S3 Bring Up Test/
@@ -341,6 +369,7 @@ Code/
 │   │   │   └── SensorTests.cpp
 │   │   ├── tools/
 │   │   │   └── flash_existing.ps1
+│   │   ├── .gitignore
 │   │   ├── Output.md
 │   │   ├── platformio.ini
 │   │   ├── README.md
@@ -348,6 +377,7 @@ Code/
 │   ├── IPEM S3-AI ESP32-S3 Test/
 │   │   └── README.md
 │   ├── MicroSD_Formatting/
+│   │   ├── .gitignore
 │   │   ├── BUILD_VALIDATION.json
 │   │   ├── LICENSE
 │   │   ├── MicroSD_Formatting.ino
@@ -371,13 +401,13 @@ Code/
 │   │   │   ├── OUTPUT.md
 │   │   │   └── VALIDATION.md
 │   │   ├── examples/
-│   │   │   ├── BOARD_VALIDATION.json
 │   │   │   ├── board-output.txt
 │   │   │   ├── board-sine-comparison.png
 │   │   │   ├── board-sweep.csv
-│   │   │   ├── HOST_VALIDATION.json
+│   │   │   ├── BOARD_VALIDATION.json
 │   │   │   ├── host-output.txt
 │   │   │   ├── host-sweep.csv
+│   │   │   ├── HOST_VALIDATION.json
 │   │   │   ├── ILLUSTRATION_PROVENANCE.json
 │   │   │   ├── IPEM-S3AI-TinyML-OLED-Demonstration.jpg
 │   │   │   ├── README.md
@@ -403,6 +433,7 @@ Code/
 │   │   │   ├── model.h
 │   │   │   ├── README.md
 │   │   │   └── TinyML_Sine.ino
+│   │   ├── .gitignore
 │   │   ├── BUILD_VALIDATION.json
 │   │   ├── LICENSE
 │   │   ├── MODEL_PROVENANCE.json
@@ -418,9 +449,9 @@ Code/
 │   │   │   └── VALIDATION.md
 │   │   ├── examples/
 │   │   │   ├── bench-model/
+│   │   │   │   ├── model.tflite
 │   │   │   │   ├── model_data.h
 │   │   │   │   ├── model_report.json
-│   │   │   │   ├── model.tflite
 │   │   │   │   └── README.md
 │   │   │   ├── ILLUSTRATIONS.json
 │   │   │   ├── README.md
@@ -434,10 +465,10 @@ Code/
 │   │   │   ├── board_config.h
 │   │   │   ├── dashboard_html.h
 │   │   │   ├── meter_spi.h
+│   │   │   ├── model.tflite
 │   │   │   ├── model_data.h
 │   │   │   ├── model_report.json
 │   │   │   ├── model_runner.h
-│   │   │   ├── model.tflite
 │   │   │   └── power_math.h
 │   │   ├── scripts/
 │   │   │   ├── capture.py
@@ -455,6 +486,7 @@ Code/
 │   │   │   └── test_model.cpp
 │   │   ├── web/
 │   │   │   └── dashboard.html
+│   │   ├── .gitignore
 │   │   ├── BUILD_VALIDATION.json
 │   │   ├── LICENSE
 │   │   ├── PACKAGE_MANIFEST.json
@@ -475,6 +507,7 @@ Code/
 │   │   │   └── requirements.txt
 │   │   ├── src/
 │   │   │   └── main.cpp
+│   │   ├── .gitignore
 │   │   ├── DRIVER_PROVENANCE.md
 │   │   ├── LICENSE
 │   │   ├── platformio.ini
@@ -512,14 +545,13 @@ Code/
 │   │   ├── src/
 │   │   │   └── transformer_compare.cpp
 │   │   ├── tests/
-│   │   │   ├── fixtures/
-│   │   │   │   └── native-protocol.log
 │   │   │   ├── stubs/
 │   │   │   │   ├── Arduino.h
 │   │   │   │   └── atm_core.h
 │   │   │   ├── test_restore_settings.py
-│   │   │   ├── test_transformer_reference.py
-│   │   │   └── test_transformer.cpp
+│   │   │   ├── test_transformer.cpp
+│   │   │   └── test_transformer_reference.py
+│   │   ├── .gitignore
 │   │   ├── LICENSE
 │   │   ├── PACKAGE_MANIFEST.json
 │   │   ├── platformio.ini
