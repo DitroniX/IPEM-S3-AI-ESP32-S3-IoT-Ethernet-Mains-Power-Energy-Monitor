@@ -170,6 +170,14 @@ Example JSON above illustrates the format; it is not a captured bench measuremen
 - A JSON message can contain several values. More frequent messages do not increase the metering chip's sample rate.
 - The current bench check verifies receipt at the default interval. It is not a saturation or maximum-throughput benchmark.
 
+## Continue with real meter readings
+
+MQTT Basics sends board diagnostics and does not access the ATM90E36A, so it does not require voltage/current calibration.
+
+For real RMS measurements, continue with [MQTT E36 Metering](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_E36_Metering/) or its [PlatformIO entry](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/PlatformIO/MQTT_E36_Metering/).
+
+The shared guide includes the [V1 calibration procedure](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_E36_Metering/#one-point-v1-calibration), [approximate CT1 resistor-load check](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_E36_Metering/#ct-current-check-and-calibration) and [loaded Ethernet results](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_E36_Metering/#loaded-ethernet-bench-results). Both platform entries use the same maintained firmware and ZIP.
+
 ## Complete firmware tree
 
 <!-- ditronix-project-tree -->

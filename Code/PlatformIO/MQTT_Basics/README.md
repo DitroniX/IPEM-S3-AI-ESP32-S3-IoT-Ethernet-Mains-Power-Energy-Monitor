@@ -31,7 +31,9 @@ Choose your board's upload/monitor port in PlatformIO when more than one board i
 
 The project uses the **Arduino framework within PlatformIO**. Its `.ino` file is valid Arduino source; `platformio.ini` provides the PlatformIO configuration and pinned dependencies. An Arduino IDE installation is not required when building through PlatformIO.
 
-Follow the [complete guide](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_Basics/) for the exact setup, expected output and validation limits. This entry does not add any new hardware-test claims.
+## Continue with real meter readings
+
+MQTT Basics sends diagnostics, not E36 measurements. For RMS data, use [E36 Metering](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_E36_Metering/) or its [PlatformIO entry](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/PlatformIO/MQTT_E36_Metering/). The shared guide includes [calibration](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_E36_Metering/#one-point-v1-calibration), [loaded results](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_E36_Metering/#loaded-ethernet-bench-results) and [actual JSON snapshots](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/Arduino/MQTT_E36_Metering/#captured-reading-snapshots). Both platforms share one source and ZIP.
 
 ---
 DitroniX.net

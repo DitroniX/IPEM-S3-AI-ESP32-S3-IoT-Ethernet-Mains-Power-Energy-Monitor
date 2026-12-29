@@ -52,7 +52,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "efc69492daa740a4b05b3dff3636dc3789623ecced361f59c5479e07a4fb7f72"
+      "sha256": "6e6cebcbf2f23d734bc44ff4777346a340ebf6c420550a68e2ddf2c901fd8eb5"
     },
     {
       "path": "spi_bus.h",
@@ -60,7 +60,7 @@
     },
     {
       "path": "VERSION.md",
-      "sha256": "a3e9e1097c8e0955fa34b67a32c8a370dc52f9cbea646f9fa47e2eb3b0441d15"
+      "sha256": "a4f1e7390134b2609a11a36c966ec150ab24475e58b4f4c4de760f50876b2237"
     }
   ]
 }

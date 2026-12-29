@@ -26,4 +26,8 @@
 - Home Assistant marks all four entities unavailable after firmware restoration, as expected. No equipment-control topics are used and no consumer broker settings are changed.
 - Final restoration: full original TinyML flash hash verified; 19 valid TinyML serial records confirm version 0.1.0-dev.4. COM3 is untouched by this Basics test.
 
+### Documentation navigation update
+
+- Link both platform entries to the shared E36 calibration guide, loaded results and actual reading snapshots. Diagnostic firmware and test scope are unchanged.
+
 DitroniX.net
