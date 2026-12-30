@@ -1,6 +1,6 @@
 # AC Mains Transformer Analysis — test data and settings
 
-**Dataset 0.1.2 — transformer test samples and settings.** I keep my test results here in Documents, separately from the firmware and utilities in Code/Tools.
+**Dataset 0.1.3 — transformer test samples and settings.** I keep my test results here in Documents, separately from the firmware and utilities in Code/Tools.
 
 - [Analysis page](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) explains the setup, observations, THD estimates and application limits.
 - [Complete results ZIP](IPEM-S3AI-Transformer-Analysis-Results.zip) contains the samples, settings, reference records and offline plot helpers.
@@ -11,6 +11,14 @@
 Captured metadata retains its original versions, names and local-draft status as a historical record; these files are not instructions to reuse an out-of-range configuration.
 
 Each capture folder includes its own README, test conditions and plot previews, with a link to its full results section. Group comparisons can include several labelled captures; individual-capture views are distinguished.
+
+## Plot presentation revision
+
+Dataset **0.1.3** embeds a larger, readable **DitroniX.net** footer in the plot
+images and keeps the individual previews aligned with the results page. The
+included offline plotting helpers reproduce that footer. Recorded sample CSVs,
+settings, reference records, register snapshots and serial logs are unchanged.
+This is a graphics presentation revision, not a new bench test.
 
 ## Latest result - PMA TRA12UNI00
 

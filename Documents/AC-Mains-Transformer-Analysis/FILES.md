@@ -339,6 +339,7 @@ Paths are relative to this results folder.
 - [README.md](README.md)
 - [reproduction/analyze_waveform.py](reproduction/analyze_waveform.py)
 - [reproduction/LICENSE](reproduction/LICENSE)
+- [reproduction/plot_labels.json](reproduction/plot_labels.json)
 - [reproduction/plot_residual.py](reproduction/plot_residual.py)
 - [reproduction/plot_transformers.py](reproduction/plot_transformers.py)
 - [reproduction/plot_voltage_channels.py](reproduction/plot_voltage_channels.py)

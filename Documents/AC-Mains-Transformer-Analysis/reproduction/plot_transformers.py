@@ -28,6 +28,11 @@ def load_manifest(folder):
     if annotation.exists():
         note=json.loads(annotation.read_text(encoding='utf-8'))
         run['name']=note.get('display_name',run['name'])
+    # Display-only photographed identities; original capture records stay intact.
+    labels=Path(__file__).with_name('plot_labels.json')
+    if labels.exists():
+        display=json.loads(labels.read_text(encoding='utf-8')).get(folder.name)
+        if display:run['name']=display
     return run
 
 def load_run(folder,channel="V1"):
@@ -95,7 +100,8 @@ def main():
         axis.grid(alpha=.25)
         axis.legend()
     fig.suptitle("IPEM S3-AI transformer comparison")
-    fig.text(.02,.015,"DitroniX.net | Development estimates; nominal 8 kHz; not a calibrated THD measurement.",fontsize=9)
+    fig.text(.02,.014,'DitroniX.net',fontsize=18,fontweight='bold')
+    fig.text(.24,.016,'Development estimates; nominal 8 kHz; not a calibrated THD measurement.',fontsize=8)
     fig.tight_layout(rect=(0,.04,1,.96))
     fig.savefig(args.out/"transformer_comparison.png",dpi=160)
     plt.close(fig)

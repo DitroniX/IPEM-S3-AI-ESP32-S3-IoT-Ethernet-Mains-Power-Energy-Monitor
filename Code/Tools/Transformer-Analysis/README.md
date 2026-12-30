@@ -5,7 +5,7 @@
 | Package | Current version | Contents and download |
 | --- | --- | --- |
 | Firmware and PC tools | **0.1.7-dev.1** | Optional OLED, reference entry, calibration and capture tools. [Source ZIP](../IPEM-S3AI-Transformer-Analysis.zip) · [Revision notes](VERSION.md). |
-| Recorded results and raw data | **0.1.2** | 25 capture folders, including PMA, with settings, sample READMEs and reproduction plots. [Results and file list](../../../Documents/AC-Mains-Transformer-Analysis/) · [Results ZIP](../../../Documents/AC-Mains-Transformer-Analysis/IPEM-S3AI-Transformer-Analysis-Results.zip). |
+| Recorded results and raw data | **0.1.3** | 25 capture folders, including PMA, with settings, sample READMEs and reproduction plots. [Results and file list](../../../Documents/AC-Mains-Transformer-Analysis/) · [Results ZIP](../../../Documents/AC-Mains-Transformer-Analysis/IPEM-S3AI-Transformer-Analysis-Results.zip). |
 
 The two packages are versioned separately. Earlier captures retain the firmware version actually used; publishing a new utility does not change their original measurements or logs.
 
