@@ -1,6 +1,6 @@
 /*
  * Dave Williams, DitroniX 2019-2026 | https://ditronix.net
- * IPEM S3-AI Transformer Analysis utility | package 0.1.6
+ * IPEM S3-AI Transformer Analysis utility | package 0.1.7-dev.1
  * Purpose: transformer comparison/calibration; SPI readings + DMA waveforms.
  * Analysis: https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis
  * Guide: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Transformer-Comparison
@@ -12,6 +12,7 @@
 #include <stdlib.h>
 #include "atm_core.h"
 #include "transformer_analysis.h"
+#include "transformer_oled.h"
 
 using namespace ipem;
 using namespace transformer;
@@ -26,6 +27,7 @@ constexpr uint32_t LIVE_TTL_MS=3000, CHECK_TTL_MS=60000, SAMPLE_INTERVAL_MS=400;
 constexpr double TARGET_ERROR=.001; // 0.1% convergence, not a certified accuracy claim.
 Meter meter;
 bool ready=false,armed=false,prepared=false,fault=false,snapshot=false,calibrated=false;
+const char *displayStage="Ready / no test";
 bool haveCapture=false; // Framed capture exists; separate from calibration-quality check.
 bool liveReference=false,haveReference=false,haveCheck=false;
 double referenceV=DEFAULT_REFERENCE_V,declaredAdcMv=0,maximumMains=0;
@@ -86,6 +88,7 @@ void abortCalibration(const char *reason){
   bool restored=rollbackGain();calibration.active=false;calibrated=false;haveCheck=false;
   if(!restored)fault=true;
   Serial.printf("TC_ABORT,%s,gain_rollback=%d,reboot_required=%d\n",reason,restored,fault);
+  displayStage="Cal stopped";
   done("calibrate",false);
 }
 // Restore complete original register blocks, checksums and start states, not just gains.
@@ -99,6 +102,7 @@ bool restoreOriginal(){
   if(!a||!b)fault=true;
   if(a&&b)snapshot=false;
   Serial.printf("TC_RESTORE,adjust=%d,config=%d,reboot_required=%d\n",a,b,fault);
+  displayStage=fault?"Restore failed":"Restored / idle";
   return a&&b&&!fault;
 }
 // Snapshot the meter and prepare channels/PGA without losing unrelated calibration words.
@@ -121,7 +125,7 @@ bool prepare(unsigned hz){
   if(!config.commit(meter)||!adjust.commit(meter)){restoreOriginal();return false;}
   delay(1000);
   if(!checksumsOkay()){restoreOriginal();return false;}
-  prepared=true;calibrated=false;haveCheck=false;
+  prepared=true;calibrated=false;haveCheck=false;displayStage="Prepared";
   Serial.printf("TC_PREPARED,voltage_PGA=%u,selection=%s,UgainA=%u,frequency=%u,declared_max_adc_mVrms=%.3f\n",voltagePga,selectedPhases==1?"V1":"shared3",adjust.values[0],hz,declaredAdcMv);
   return true;
 }
@@ -145,10 +149,12 @@ bool checkWave(){
   if(!prepared||!armed||fault||calibration.active)return false;
   haveCheck=false;previewCount=0;memset(fullPeak,0,sizeof fullPeak);
   captureReference=refValid()?referenceV:0;
+  displayStage="DMA capture";
+  transformer_oled::stage(displayStage); // Synchronous update BEFORE capture.
   lastStats=meter.capture(voltageMask(),4,4,1000,true,collect,nullptr);
   bool spi=meter.rwTest();
   if(!lastStats.ok||!lastStats.restored||!spi||lastStats.shorts||lastStats.pad_errors||previewCount!=PREVIEW){
-    fault=true;Serial.println("TC_CAPTURE_FAIL: stop and reboot; retain log");return false;}
+    fault=true;displayStage="Capture failed";Serial.println("TC_CAPTURE_FAIL: stop and reboot; retain log");return false;}
   haveCapture=true; // SPI restored and preview complete, even for noise/nonperiodic input.
   bool good=true;
   for(unsigned c=0;c<3;++c)if(selected(c)){
@@ -165,6 +171,7 @@ bool checkWave(){
     Serial.printf("TC_MARGIN,V%u,declared_analog_rms_margin_pct=%.3f,digital_code_margin_pct=%.3f,not_input_protection=1\n",
       c+1,100*(1-declaredAdcMv/(ADC_RMS_1X_MV/voltagePga)),100*(1-use));
   }
+  displayStage=good?"Waveform checked":"Wave diagnostic";
   haveCheck=good;checkAt=millis();return good;
 }
 // Gate calibration on prepared/armed state, reference freshness and a recent valid check.
@@ -177,6 +184,7 @@ bool eligible(){
 void startCalibration(){
   if(!eligible()){Serial.println("TC_REJECT: require fresh reference/check, input declaration and projected margin at maxline");done("calibrate",false);return;}
   calibration=Calibration();calibration.active=true;for(unsigned c=0;c<3;++c)if(selected(c))calibration.previousGain[c]=adjust.values[c*4];
+  displayStage="Calibrating";
   calibration.started=millis();calibration.next=millis()+1000;
   Serial.println("TC_CAL_BEGIN: bounded one-shot RMS calibration; maximum three gain updates");
 }
@@ -225,7 +233,7 @@ void tickCalibration(){
       if(!gainFor(adjust.values[c*4],measured,reference,next[c])||next[c]==adjust.values[c*4]){
         abortCalibration("gain outside representable range or no convergence");return;}}
   }
-  if(converged){calibration.active=false;calibrated=true;
+  if(converged){calibration.active=false;calibrated=true;displayStage="Cal complete";
     Serial.printf("TC_CAL_RESULT,UgainA=%u,UgainB=%u,UgainC=%u,reference_V=%.6f,selection=%s,volatile_only=1\n",
       adjust.values[0],adjust.values[4],adjust.values[8],reference,selectedPhases==1?"V1":"shared3");
     /*
@@ -331,6 +339,7 @@ void command(const String &line){
   }
   else if(c=="channels"&&n==2&&!prepared&&(t[1]=="V1"||t[1]=="shared3")){selectedPhases=t[1]=="V1"?1:7;haveCheck=false;done("channels",true);}
   else if(c=="pga"&&arg&&!prepared&&(x==1||x==2||x==4)){voltagePga=unsigned(x);declaredAdcMv=0;done("pga",true);}
+  else if(c=="oled"&&n==1){Serial.printf("TC_OLED,present=%d,model_config=SSD1306_128x32,display_only=1\n",transformer_oled::present());transformer_oled::stage(displayStage);done("oled",true);}
   else if(c=="input_checked"&&arg&&!prepared&&inputDeclaration(x,voltagePga)){declaredAdcMv=x;done("input_checked",true);}
   else if(c=="maxline"&&arg&&!prepared&&mainsReference(x)){maximumMains=x;done("maxline",true);}
   else if(c=="prepare"&&arg&&(x==50||x==60))done("prepare",prepare(unsigned(x)));
@@ -348,11 +357,33 @@ void command(const String &line){
   else if(c=="restore"&&n==1)done("restore",restoreOriginal());
   else {Serial.println("TC_REJECT: invalid command/value/state; help");done(c.c_str(),false);}
 }
+/* Optional display is serviced by the command loop only. No display task,
+ * callback or I2C transfer can run inside the blocking DMA receive window.
+ * During calibration it reuses the measured window; extra register polling is
+ * limited to idle and does not feed back into calibration or THD calculations. */
+void updateDisplay(){
+  static uint32_t updated=0;static double lastVoltage=NAN;
+  const uint32_t now=millis();if(uint32_t(now-updated)<1000)return;updated=now;
+  if(!transformer_oled::present())return;
+  if(calibration.active)lastVoltage=calibration.measured[0].count?calibration.measured[0].mean():NAN;
+  else if(ready&&!fault){double value=0;lastVoltage=readVoltage(0,value)?value:NAN;}
+  else lastVoltage=NAN;
+  uint16_t gain=prepared?adjust.values[0]:0;
+  if(!prepared&&ready&&!fault)meter.read(0x61,gain);
+  const double difference=refValid()&&isfinite(lastVoltage)?100*(lastVoltage/referenceV-1):NAN;
+  transformer_oled::draw(fault?"FAULT: see serial":displayStage,profile,TOOL_VERSION,
+    refValid()?referenceV:NAN,lastVoltage,gain,voltagePga,prepared,difference,
+    haveCheck&&lastWave[0].valid?lastWave[0].thd:NAN,calibration.active,
+    calibration.measured[0].count,calibration.updates,calibrated);
+}
+
 // Initialise communications only; gain changes require explicit test commands.
 void setup(){
   Serial.begin(115200);delay(700);ready=meter.begin(2);
   haveReference=mainsReference(DEFAULT_REFERENCE_V);
   Serial.printf("DitroniX IPEM S3-AI transformer comparison %s; ready=%d; JP9 removed, PM0/PM1 High required\n",TOOL_VERSION,ready);
+  transformer_oled::begin();
+  transformer_oled::stage(ready?"Ready / no test":"SPI unavailable");
   help(); // No automatic meter configuration or gain adjustment at boot.
 }
 // Bound serial input and advance cooperative calibration without a blocking gain loop.
@@ -363,5 +394,5 @@ void loop(){
     if(c=='\n'){if(overflow)Serial.println("TC_REJECT: input line too long");else command(line);line="";overflow=false;}
     else if(line.length()<127&&!overflow)line+=c;else overflow=true;
   }
-  tickCalibration();delay(2);
+  tickCalibration();updateDisplay();delay(2);
 }

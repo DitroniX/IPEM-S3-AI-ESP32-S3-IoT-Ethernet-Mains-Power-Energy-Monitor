@@ -28,6 +28,7 @@ Tools/
 │   │   └── requirements.txt
 │   ├── src/
 │   │   └── main.cpp
+│   ├── .gitignore
 │   ├── DRIVER_PROVENANCE.md
 │   ├── LICENSE
 │   ├── platformio.ini
@@ -45,7 +46,17 @@ Tools/
 │   ├── include/
 │   │   ├── atm_core.h
 │   │   ├── transformer_analysis.h
+│   │   ├── transformer_oled.h
 │   │   └── version.h
+│   ├── lib/
+│   │   └── GyverOLED/
+│   │       ├── src/
+│   │       │   ├── charMap.h
+│   │       │   ├── GyverOLED.h
+│   │       │   ├── icons_7x7.h
+│   │       │   └── icons_8x8.h
+│   │       ├── library.properties
+│   │       └── LICENSE
 │   ├── PC/
 │   │   ├── _version.py
 │   │   ├── analyze_waveform.py
@@ -65,14 +76,13 @@ Tools/
 │   ├── src/
 │   │   └── transformer_compare.cpp
 │   ├── tests/
-│   │   ├── fixtures/
-│   │   │   └── native-protocol.log
 │   │   ├── stubs/
 │   │   │   ├── Arduino.h
 │   │   │   └── atm_core.h
 │   │   ├── test_restore_settings.py
-│   │   ├── test_transformer_reference.py
-│   │   └── test_transformer.cpp
+│   │   ├── test_transformer.cpp
+│   │   └── test_transformer_reference.py
+│   ├── .gitignore
 │   ├── LICENSE
 │   ├── PACKAGE_MANIFEST.json
 │   ├── platformio.ini

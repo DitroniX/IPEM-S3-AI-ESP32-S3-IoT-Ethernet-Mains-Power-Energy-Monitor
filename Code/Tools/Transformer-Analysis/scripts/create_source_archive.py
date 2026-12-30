@@ -1,5 +1,5 @@
 # Dave Williams, DitroniX 2019-2026 | https://ditronix.net
-# Transformer Analysis utility 0.1.6 | repository LICENSE applies.
+# Transformer Analysis utility 0.1.7-dev.1 | repository LICENSE applies.
 """Create the standalone source download; excludes builds and measurements."""
 import hashlib
 import json
@@ -12,7 +12,7 @@ def main():
     root=Path(__file__).resolve().parents[1]
     destination=root.parent/'IPEM-S3AI-Transformer-Analysis.zip'
     ignored={'.git','.pio','.venv','__pycache__','captures','plots','validation'}
-    types={'.md','.py','.cpp','.h','.ini','.txt','.json'}
+    types={'.md','.py','.cpp','.h','.ini','.txt','.json','.properties'}
     files=[]
     for file in root.rglob('*'):
         relative=file.relative_to(root)
@@ -23,7 +23,7 @@ def main():
         if relative.name=='PACKAGE_MANIFEST.json':continue
         files.append(file)
     files.sort(key=lambda p:p.relative_to(root).as_posix())
-    manifest={'package_version':'0.1.6','status':'RELEASE SOURCE',
+    manifest={'package_version':'0.1.7-dev.1','status':'DEVELOPMENT SOURCE; RECORDED PMA BENCH CHECKS',
               'files':{f.relative_to(root).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() for f in files}}
     manifest_path=root/'PACKAGE_MANIFEST.json'
     manifest_path.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')

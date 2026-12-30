@@ -1,5 +1,5 @@
 # Dave Williams, DitroniX 2019-2026 | https://ditronix.net
-# IPEM S3-AI Transformer Analysis utility | package 0.1.6
+# IPEM S3-AI Transformer Analysis utility | package 0.1.7-dev.1
 # Purpose: transformer comparison/calibration; SPI readings + DMA waveforms.
 # Analysis: https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis
 # Guide: https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Transformer-Comparison
@@ -42,7 +42,7 @@ def main():
         for command in ['version','rw','registers',f'profile {args.name}',
             'channels shared3',f'pga {args.pga}',f'input_checked {args.adc_max_mv:.9g}','maxline 245','prepare 50','registers','arm_removed']:
             board.command(command)
-        # Firmware >=0.1.6 keeps transport integrity checks while allowing noise
+        # Firmware >=0.1.7-dev.1 keeps transport integrity checks while allowing noise
         # export. This command explicitly leaves calibration eligibility false.
         board.command('raw_wave')
         save_waveform(args.out)

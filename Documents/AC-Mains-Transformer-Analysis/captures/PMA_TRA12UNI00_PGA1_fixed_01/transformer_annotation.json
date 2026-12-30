@@ -1,0 +1,9 @@
+{
+  "display_name": "PMA TRA12UNI00",
+  "basis": "User-provided unit label; supplier photograph retained separately",
+  "nominal_primary_V": 240,
+  "nominal_secondary_V": 12,
+  "rated_VA": 3,
+  "rating_basis": "Visible label in the user-supplied RS supplier image; actual unit label should be checked before publication",
+  "source_image": "https://media.rs-online.com/f_auto,q_auto/F2500142-01.jpg"
+}

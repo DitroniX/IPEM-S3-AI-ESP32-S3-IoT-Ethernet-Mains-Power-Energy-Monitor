@@ -1,4 +1,36 @@
-# Transformer Analysis utility — version and status
+# Transformer Analysis utility - version and status
+
+**0.1.7-dev.1 - optional OLED and recorded PMA bench test.**
+
+- Added optional SSD1306 128x32 status pages for reference/V1, requested or
+  prepared PGA, UgainA, reference difference, calibration progress and V1 THD.
+- Display updates occur before DMA or in the command loop, never from a receive
+  callback or concurrent display task. Missing values are shown as `--`.
+- The board `oled` command reports acknowledgement and displays test status.
+- The user-provided bench photograph confirms the physical panel showing the
+  recorded THD. The known panel type remains an explicit configuration.
+- Production IPEM S3-AI 104 / COM11 completes the PMA voltage-only calibration
+  and two waveform checks with zero padding/short-frame errors and SPI restored.
+  PGA is 1x; V1 THD(2-15) is 3.75554%. A fixed measured 243.32 V reference is
+  used, with 14.03 V secondary. Convergence is not independent accuracy.
+- Calibration, waveform analysis, input checks and restoration functions are
+  unchanged from the 0.1.6 basis apart from display-state calls. The receive and
+  maths headers are unchanged apart from version comments.
+- Clarified board-serial commands versus Python options in PC terminals.
+- Exact settings and raw data are in the linked Documents sample folder.
+
+This remains a development example, not calibrated/revenue-grade equipment.
+Long-term display compatibility, independent ADC continuity and metrology
+validation are not established. An address ACK is not display-model detection.
+
+The bench compiler is GCC 8.4.0 with Arduino ESP32 core 2.0.17. Image/upload
+tooling uses an already installed esptool 5.6.0 after the old registry archive
+returns a download error locally. The distributed configuration retains the
+original espressif32 6.9.0 pin; no machine-specific tool path is included.
+
+## Earlier release
+
+
 
 **0.1.6 — calibration register and multiplier reporting.**
 

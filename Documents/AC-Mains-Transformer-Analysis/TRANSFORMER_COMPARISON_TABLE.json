@@ -2,6 +2,28 @@
   "status": "UNPUBLISHED LOCAL DRAFT",
   "rows": [
     {
+      "transformer_test": "PMA TRA12UNI00",
+      "tap_marking": "12 V",
+      "reported_secondary_V_AC": 14.03,
+      "voltage_PGA": 1,
+      "UgainA": 53645,
+      "UgainB": 53988,
+      "UgainC": 53952,
+      "V1_THD_2_15_pct": 3.75554,
+      "status": "Calibrated; lowest recorded THD estimate; preferred tested DMA example",
+      "capture": "PMA_TRA12UNI00_PGA1_fixed_01",
+      "source_hashes": {
+        "serial.log": "936175a3169c402e0091b7b96e8d10298016ae4883f87bca7a985bdeb876061e",
+        "registers.json": "150e19aaaa446ac1dea66baaa0e9b6f0f253e56c227fe74f0f16aad7945aee49"
+      },
+      "voltage_basis": "Measured secondary RMS at the board input in the retained USB-powered sensing bench setup",
+      "reference_mode": "Fixed user DMM display",
+      "reference_V": 243.32,
+      "max_calibration_residual_pct": 0.056614,
+      "gain_A_relative_to_default_52800": 1.016003787878788,
+      "range_note": "Within annotated RMS interval; physical ADC peaks not independently probed"
+    },
+    {
       "transformer_test": "DAT01A CAL baseline",
       "tap_marking": "12 V",
       "reported_secondary_V_AC": 18.6,

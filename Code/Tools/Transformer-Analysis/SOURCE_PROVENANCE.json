@@ -1,8 +1,8 @@
 {
-  "package_version": "0.1.6",
-  "status": "RELEASE SOURCE PROVENANCE",
+  "package_version": "0.1.7-dev.1",
+  "status": "DEVELOPMENT SOURCE WITH RECORDED BENCH CHECKS",
   "hardware_predecessor_version": "0.1.5-wip.1",
-  "hardware_logic": "Bench-tested controller/receive logic retained; comments, package identifier and paths updated. New package has not been uploaded.",
+  "hardware_logic": "PMA calibration and DMA checks physically pass with optional OLED; original measurement functions retained; see linked raw sample and photographed display.",
   "source_sha256": {
     "bench-controller-and-pc/transformer_compare.cpp": "fbcd3986aedea0b048ecf179477837ffd26663c626b23de1f0185c38efccfe80",
     "bench-controller-and-pc/transformer_analysis.h": "0993728b0c11d3ba987dcfaae289381d561be1eaf7ee131616d46d2abf6bbfc1",
@@ -21,5 +21,10 @@
     "native-stubs/Arduino.h": "01dae2e3f33ccba9a03d820ca9fb166c0ef1e20f4095bbbf4c6a1c0ae2eff008",
     "native-stubs/atm_core.h": "9dd982a5f7ed29071b3972042e8c44226904e4a9b66d7c9a60db615bd8abfa1c"
   },
-  "source_license": "LICENSE copied unchanged from the S3-AI repository"
+  "source_license": "LICENSE copied unchanged from the S3-AI repository",
+  "hardware_current_version": "0.1.7-dev.1",
+  "bench_capture": "Documents/AC-Mains-Transformer-Analysis/captures/PMA_TRA12UNI00_PGA1_fixed_01",
+  "bench_measurement_sources": {
+    "src\\transformer_compare.cpp": "8c79612896e40e3486b6d11c8c803d041f1970e40a502b31ea80eea7aaae6b10"
+  }
 }

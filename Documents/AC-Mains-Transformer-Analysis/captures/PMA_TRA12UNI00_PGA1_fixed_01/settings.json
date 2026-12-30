@@ -1,0 +1,600 @@
+{
+  "name": "PMA_TRA12UNI00",
+  "tool_version": "0.1.7-dev.1",
+  "requested_options": {
+    "reference": 243.32,
+    "owon_port": null,
+    "probe_owon": false,
+    "port": "COM11",
+    "name": "PMA_TRA12UNI00",
+    "adc_max_mv": 160.0,
+    "max_mains": 253.0,
+    "frequency": 50,
+    "channels": "shared3",
+    "voltage_pga": 1,
+    "secondary_v": 14.03,
+    "secondary_test_ceiling_v": null,
+    "hardware_checked": true,
+    "dmm_normal_reading_confirmed": false,
+    "calibrate": true,
+    "out": "DMA\\local-session\\transformer-compare\\PMA_TRA12UNI00\\PGA1_fixed_01"
+  },
+  "observed_firmware_versions": [
+    "0.1.7-dev.1"
+  ],
+  "voltage_channels": {
+    "V1": {
+      "selected_for_this_run": true,
+      "pga_multiplier": 1,
+      "ugain_register": "UgainA",
+      "ugain_code_hex": "0xD18D",
+      "ugain_code_dec": 53645,
+      "ugain_relative_to_datasheet_default": 1.016003787878788
+    },
+    "V2": {
+      "selected_for_this_run": true,
+      "pga_multiplier": 1,
+      "ugain_register": "UgainB",
+      "ugain_code_hex": "0xD2E4",
+      "ugain_code_dec": 53988,
+      "ugain_relative_to_datasheet_default": 1.0225
+    },
+    "V3": {
+      "selected_for_this_run": true,
+      "pga_multiplier": 1,
+      "ugain_register": "UgainC",
+      "ugain_code_hex": "0xD2C0",
+      "ugain_code_dec": 53952,
+      "ugain_relative_to_datasheet_default": 1.0218181818181817
+    }
+  },
+  "MMode1_readback_hex": "0x0000",
+  "reference_statistics_V": {
+    "minimum": 243.32,
+    "mean": 243.32,
+    "maximum": 243.32,
+    "readings": 1
+  },
+  "register_snapshots": [
+    {
+      "ConfigStart": {
+        "address": "0x0030",
+        "power_on_default": "0x6886",
+        "value": "0x6886"
+      },
+      "MMode0": {
+        "address": "0x0033",
+        "power_on_default": "0x0087",
+        "value": "0x0087"
+      },
+      "MMode1": {
+        "address": "0x0034",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "CS0": {
+        "address": "0x003B",
+        "power_on_default": "0x421C",
+        "value": "0x421C"
+      },
+      "AdjStart": {
+        "address": "0x0060",
+        "power_on_default": "0x6886",
+        "value": "0x6886"
+      },
+      "UgainA": {
+        "address": "0x0061",
+        "power_on_default": "0xCE40",
+        "value": "0xCE40"
+      },
+      "UoffsetA": {
+        "address": "0x0063",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "UgainB": {
+        "address": "0x0065",
+        "power_on_default": "0xCE40",
+        "value": "0xCE40"
+      },
+      "UoffsetB": {
+        "address": "0x0067",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "UgainC": {
+        "address": "0x0069",
+        "power_on_default": "0xCE40",
+        "value": "0xCE40"
+      },
+      "UoffsetC": {
+        "address": "0x006B",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "CS3": {
+        "address": "0x006F",
+        "power_on_default": "0x8EBE",
+        "value": "0x8EBE"
+      }
+    },
+    {
+      "ConfigStart": {
+        "address": "0x0030",
+        "power_on_default": "0x6886",
+        "value": "0x8765"
+      },
+      "MMode0": {
+        "address": "0x0033",
+        "power_on_default": "0x0087",
+        "value": "0x0087"
+      },
+      "MMode1": {
+        "address": "0x0034",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "CS0": {
+        "address": "0x003B",
+        "power_on_default": "0x421C",
+        "value": "0x421C"
+      },
+      "AdjStart": {
+        "address": "0x0060",
+        "power_on_default": "0x6886",
+        "value": "0x8765"
+      },
+      "UgainA": {
+        "address": "0x0061",
+        "power_on_default": "0xCE40",
+        "value": "0xCE40"
+      },
+      "UoffsetA": {
+        "address": "0x0063",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "UgainB": {
+        "address": "0x0065",
+        "power_on_default": "0xCE40",
+        "value": "0xCE40"
+      },
+      "UoffsetB": {
+        "address": "0x0067",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "UgainC": {
+        "address": "0x0069",
+        "power_on_default": "0xCE40",
+        "value": "0xCE40"
+      },
+      "UoffsetC": {
+        "address": "0x006B",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "CS3": {
+        "address": "0x006F",
+        "power_on_default": "0x8EBE",
+        "value": "0x8EBE"
+      }
+    },
+    {
+      "ConfigStart": {
+        "address": "0x0030",
+        "power_on_default": "0x6886",
+        "value": "0x8765"
+      },
+      "MMode0": {
+        "address": "0x0033",
+        "power_on_default": "0x0087",
+        "value": "0x0087"
+      },
+      "MMode1": {
+        "address": "0x0034",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "CS0": {
+        "address": "0x003B",
+        "power_on_default": "0x421C",
+        "value": "0x421C"
+      },
+      "AdjStart": {
+        "address": "0x0060",
+        "power_on_default": "0x6886",
+        "value": "0x8765"
+      },
+      "UgainA": {
+        "address": "0x0061",
+        "power_on_default": "0xCE40",
+        "value": "0xD18D"
+      },
+      "UoffsetA": {
+        "address": "0x0063",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "UgainB": {
+        "address": "0x0065",
+        "power_on_default": "0xCE40",
+        "value": "0xD2E4"
+      },
+      "UoffsetB": {
+        "address": "0x0067",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "UgainC": {
+        "address": "0x0069",
+        "power_on_default": "0xCE40",
+        "value": "0xD2C0"
+      },
+      "UoffsetC": {
+        "address": "0x006B",
+        "power_on_default": "0x0000",
+        "value": "0x0000"
+      },
+      "CS3": {
+        "address": "0x006F",
+        "power_on_default": "0x8EBE",
+        "value": "0x783A"
+      }
+    }
+  ],
+  "calibration_windows": [
+    {
+      "channel": "V1",
+      "measured_V": 239.489219,
+      "reference_V": 243.32,
+      "error_pct": -1.57438,
+      "Ugain": 52800,
+      "updates": 0
+    },
+    {
+      "channel": "V2",
+      "measured_V": 237.964053,
+      "reference_V": 243.32,
+      "error_pct": -2.201195,
+      "Ugain": 52800,
+      "updates": 0
+    },
+    {
+      "channel": "V3",
+      "measured_V": 238.126582,
+      "reference_V": 243.32,
+      "error_pct": -2.134398,
+      "Ugain": 52800,
+      "updates": 0
+    },
+    {
+      "channel": "V1",
+      "measured_V": 243.456123,
+      "reference_V": 243.32,
+      "error_pct": 0.055944,
+      "Ugain": 53645,
+      "updates": 1
+    },
+    {
+      "channel": "V2",
+      "measured_V": 243.444805,
+      "reference_V": 243.32,
+      "error_pct": 0.051292,
+      "Ugain": 53988,
+      "updates": 1
+    },
+    {
+      "channel": "V3",
+      "measured_V": 243.457754,
+      "reference_V": 243.32,
+      "error_pct": 0.056614,
+      "Ugain": 53952,
+      "updates": 1
+    }
+  ],
+  "stability_windows": [
+    {
+      "channel": "REF",
+      "mean_V": 243.32,
+      "min_V": 243.32,
+      "max_V": 243.32,
+      "readings": 8
+    },
+    {
+      "channel": "V1",
+      "mean_V": 239.489219,
+      "min_V": 239.241953,
+      "max_V": 239.627422,
+      "readings": 8
+    },
+    {
+      "channel": "V2",
+      "mean_V": 237.964053,
+      "min_V": 237.710703,
+      "max_V": 238.109141,
+      "readings": 8
+    },
+    {
+      "channel": "V3",
+      "mean_V": 238.126582,
+      "min_V": 237.881953,
+      "max_V": 238.265781,
+      "readings": 8
+    },
+    {
+      "channel": "REF",
+      "mean_V": 243.32,
+      "min_V": 243.32,
+      "max_V": 243.32,
+      "readings": 8
+    },
+    {
+      "channel": "V1",
+      "mean_V": 243.456123,
+      "min_V": 243.276875,
+      "max_V": 243.622656,
+      "readings": 8
+    },
+    {
+      "channel": "V2",
+      "mean_V": 243.444805,
+      "min_V": 243.266094,
+      "max_V": 243.61,
+      "readings": 8
+    },
+    {
+      "channel": "V3",
+      "mean_V": 243.457754,
+      "min_V": 243.278906,
+      "max_V": 243.624687,
+      "readings": 8
+    }
+  ],
+  "waveform_checks": [
+    {
+      "channel": "V1",
+      "rms_counts": 1532385.074,
+      "min": -2103654,
+      "max": 2102248,
+      "crest": 1.3731,
+      "frequency_hz": 49.95495,
+      "THD_2_15_pct": 3.69562,
+      "full_code_use_pct": 25.086
+    },
+    {
+      "channel": "V2",
+      "rms_counts": 1522576.72,
+      "min": -2090251,
+      "max": 2088893,
+      "crest": 1.37316,
+      "frequency_hz": 49.95495,
+      "THD_2_15_pct": 3.6928,
+      "full_code_use_pct": 24.925
+    },
+    {
+      "channel": "V3",
+      "rms_counts": 1523676.527,
+      "min": -2091679,
+      "max": 2090469,
+      "crest": 1.3732,
+      "frequency_hz": 49.95496,
+      "THD_2_15_pct": 3.69235,
+      "full_code_use_pct": 24.942
+    },
+    {
+      "channel": "V1",
+      "rms_counts": 1558325.708,
+      "min": -2138415,
+      "max": 2138090,
+      "crest": 1.37363,
+      "frequency_hz": 49.94169,
+      "THD_2_15_pct": 3.75554,
+      "full_code_use_pct": 25.504
+    },
+    {
+      "channel": "V2",
+      "rms_counts": 1558309.161,
+      "min": -2138361,
+      "max": 2137498,
+      "crest": 1.37326,
+      "frequency_hz": 49.94186,
+      "THD_2_15_pct": 3.75271,
+      "full_code_use_pct": 25.505
+    },
+    {
+      "channel": "V3",
+      "rms_counts": 1558366.272,
+      "min": -2138502,
+      "max": 2137639,
+      "crest": 1.37331,
+      "frequency_hz": 49.94162,
+      "THD_2_15_pct": 3.7521,
+      "full_code_use_pct": 25.504
+    }
+  ],
+  "run_success": true,
+  "calibration_requested": true,
+  "stabilization_windows": [
+    {
+      "channel": "REF",
+      "mains_variation_pct": 0.0,
+      "live_reference": 0
+    },
+    {
+      "channel": "V1",
+      "voltage_variation_pct": 0.160955,
+      "ratio_variation_pct": 0.160955,
+      "ratio_mean": 0.984256201
+    },
+    {
+      "channel": "V2",
+      "voltage_variation_pct": 0.167436,
+      "ratio_variation_pct": 0.167436,
+      "ratio_mean": 0.977988052
+    },
+    {
+      "channel": "V3",
+      "voltage_variation_pct": 0.161187,
+      "ratio_variation_pct": 0.161187,
+      "ratio_mean": 0.978656017
+    },
+    {
+      "channel": "REF",
+      "mains_variation_pct": 0.0,
+      "live_reference": 0
+    },
+    {
+      "channel": "V1",
+      "voltage_variation_pct": 0.14203,
+      "ratio_variation_pct": 0.14203,
+      "ratio_mean": 1.00055944
+    },
+    {
+      "channel": "V2",
+      "voltage_variation_pct": 0.141267,
+      "ratio_variation_pct": 0.141267,
+      "ratio_mean": 1.000512924
+    },
+    {
+      "channel": "V3",
+      "voltage_variation_pct": 0.142029,
+      "ratio_variation_pct": 0.142029,
+      "ratio_mean": 1.000566143
+    }
+  ],
+  "firmware_limits": [
+    {
+      "convergence_error_pct": 0.1,
+      "ratio_range_limit_pct": 0.5,
+      "fixed_voltage_range_limit_pct": 0.5,
+      "window_readings": 8,
+      "sample_interval_ms": 400,
+      "max_gain_updates": 3,
+      "max_quality_retries": 3,
+      "calibration_timeout_ms": 30000,
+      "live_ttl_ms": 3000,
+      "digital_code_use_limit_pct": 80,
+      "declared_adc_rms_reserve_pct": 20
+    }
+  ],
+  "prepared_MMode1_hex": "0x0000",
+  "last_register_snapshot_is_not_necessarily_final_calibration": false,
+  "margin_diagnostics": [
+    {
+      "channel": "V1",
+      "declared_analog_rms_margin_pct": 77.778,
+      "digital_code_margin_pct": 74.914,
+      "not_input_protection": 1
+    },
+    {
+      "channel": "V2",
+      "declared_analog_rms_margin_pct": 77.778,
+      "digital_code_margin_pct": 75.075,
+      "not_input_protection": 1
+    },
+    {
+      "channel": "V3",
+      "declared_analog_rms_margin_pct": 77.778,
+      "digital_code_margin_pct": 75.058,
+      "not_input_protection": 1
+    },
+    {
+      "channel": "V1",
+      "declared_analog_rms_margin_pct": 77.778,
+      "digital_code_margin_pct": 74.496,
+      "not_input_protection": 1
+    },
+    {
+      "channel": "V2",
+      "declared_analog_rms_margin_pct": 77.778,
+      "digital_code_margin_pct": 74.495,
+      "not_input_protection": 1
+    },
+    {
+      "channel": "V3",
+      "declared_analog_rms_margin_pct": 77.778,
+      "digital_code_margin_pct": 74.496,
+      "not_input_protection": 1
+    }
+  ],
+  "capture_statistics": [
+    {
+      "profile": "voltage",
+      "divider": "4",
+      "requested_sclk_Hz": "1638400",
+      "slot_bits": "32",
+      "channel_mask": "21",
+      "frames": "8012",
+      "expected": "8011",
+      "short_frames": "0",
+      "padding_errors": "0",
+      "frames_per_s": "8000.687",
+      "payload_kbit_s": "768.066",
+      "payload_bytes": "96144",
+      "udp_sent": "0",
+      "queue_drops": "0",
+      "send_errors": "0",
+      "format_ok": "1",
+      "spi_restored": "1"
+    },
+    {
+      "profile": "voltage",
+      "divider": "4",
+      "requested_sclk_Hz": "1638400",
+      "slot_bits": "32",
+      "channel_mask": "21",
+      "frames": "8012",
+      "expected": "8011",
+      "short_frames": "0",
+      "padding_errors": "0",
+      "frames_per_s": "8000.959",
+      "payload_kbit_s": "768.092",
+      "payload_bytes": "96144",
+      "udp_sent": "0",
+      "queue_drops": "0",
+      "send_errors": "0",
+      "format_ok": "1",
+      "spi_restored": "1"
+    }
+  ],
+  "raw_reference_scales": [
+    {
+      "channel": "V1",
+      "V_per_count": 0.000156141940556,
+      "reference_at_capture_V": 243.32,
+      "reference_not_synchronized": 1
+    },
+    {
+      "channel": "V2",
+      "V_per_count": 0.000156143598532,
+      "reference_at_capture_V": 243.32,
+      "reference_not_synchronized": 1
+    },
+    {
+      "channel": "V3",
+      "V_per_count": 0.000156137876214,
+      "reference_at_capture_V": 243.32,
+      "reference_not_synchronized": 1
+    }
+  ],
+  "capture_pc_source_sha256": {
+    "transformer_compare.py": "fd4422f71e3c06e83d116c8a30afc0b2a51b5d8417fd5dbcff47adf8d9ac3cda",
+    "transformer_reference.py": "937b524a95ff06502872c145dfb61c9dd8bcb77afcc50f40e2db36823b067f45",
+    "transformer_record.py": "f8a0510354b4f2a6dce6ca2d716d789d6b10fb7a6e77198396aad86a35b23138"
+  },
+  "record_generation_pc_source_sha256": {
+    "transformer_compare.py": "fd4422f71e3c06e83d116c8a30afc0b2a51b5d8417fd5dbcff47adf8d9ac3cda",
+    "transformer_reference.py": "937b524a95ff06502872c145dfb61c9dd8bcb77afcc50f40e2db36823b067f45",
+    "transformer_record.py": "f8a0510354b4f2a6dce6ca2d716d789d6b10fb7a6e77198396aad86a35b23138",
+    "plot_transformers.py": "b63ce30867774ac898f628ae68ba79843d21c1a9d881534408e12324eb99182e"
+  },
+  "interpretation": [
+    "PGA multiplier is decoded from actual MMode1 readback.",
+    "Ugain relative-to-default is a register-code ratio, not an assumed analogue multiplier.",
+    "DMA code margin is affected by gain settings; it does not prove analogue headroom.",
+    "Physical ADC declaration, divider tolerance, peaks and pin limits require separate verification.",
+    "Reference statistics include the whole run; calibration windows retain their own means.",
+    "Captures are sequential and nominally timed; no simultaneous reference waveform was acquired."
+  ]
+}

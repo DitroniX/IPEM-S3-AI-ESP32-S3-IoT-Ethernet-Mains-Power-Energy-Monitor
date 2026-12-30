@@ -1,4 +1,4 @@
-# Software validation — Transformer Analysis 0.1.6
+# Software validation — Transformer Analysis 0.1.7-dev.1
 
 These checks do not use physical COM ports. They verify packaging, controller logic, parsing and restoration evidence. Hardware tests belong in the separate analysis records.
 
@@ -17,7 +17,7 @@ This compiles only. Do not add an upload target when performing a software-only 
 A host C++17 compiler is required for the fake-meter controller test. For example, with `g++` available:
 
 ```powershell
-g++ -std=c++17 -I tests/stubs -I include -I src tests/test_transformer.cpp -o tests/test_transformer.exe
+g++ -std=c++17 -DENABLE_TRANSFORMER_OLED=0 -I tests/stubs -I include -I src tests/test_transformer.cpp -o tests/test_transformer.exe
 tests/test_transformer.exe tests/native-protocol.log
 ```
 
@@ -43,7 +43,7 @@ The native test creates `tests/native-protocol.log` for the actual-controller pa
 ## What remains separate
 
 - A build/test PASS is not an upload, hardware continuity test or certified accuracy result.
-- The original bench captures identify firmware 0.1.5-wip.1. This packaged 0.1.6 build has not been physically run during packaging.
+- Earlier bench captures identify firmware 0.1.5-wip.1. The PMA run uses 0.1.7-dev.1, physically tested on revision 1.2612.104 with the optional OLED, two passing DMA format checks and verified restoration of the original E36 settings. The native controller test disables the display; it does not emulate I2C hardware.
 - Keep measured reference modes, ADC pin limits, transformer ratings and capture provenance with each future hardware run.
 
 DitroniX.net

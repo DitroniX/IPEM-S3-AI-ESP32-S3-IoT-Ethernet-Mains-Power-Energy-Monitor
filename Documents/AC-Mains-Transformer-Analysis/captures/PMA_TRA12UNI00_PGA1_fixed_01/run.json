@@ -1,0 +1,30 @@
+{
+  "tool_version": "0.1.7-dev.1",
+  "name": "PMA_TRA12UNI00",
+  "calibration_requested": true,
+  "hardware_test_status": "completed",
+  "arguments": {
+    "reference": 243.32,
+    "owon_port": null,
+    "probe_owon": false,
+    "port": "COM11",
+    "name": "PMA_TRA12UNI00",
+    "adc_max_mv": 160.0,
+    "max_mains": 253.0,
+    "frequency": 50,
+    "channels": "shared3",
+    "voltage_pga": 1,
+    "secondary_v": 14.03,
+    "secondary_test_ceiling_v": null,
+    "hardware_checked": true,
+    "dmm_normal_reading_confirmed": false,
+    "calibrate": true,
+    "out": "DMA\\local-session\\transformer-compare\\PMA_TRA12UNI00\\PGA1_fixed_01"
+  },
+  "capture_pc_source_sha256": {
+    "transformer_compare.py": "fd4422f71e3c06e83d116c8a30afc0b2a51b5d8417fd5dbcff47adf8d9ac3cda",
+    "transformer_reference.py": "937b524a95ff06502872c145dfb61c9dd8bcb77afcc50f40e2db36823b067f45",
+    "transformer_record.py": "f8a0510354b4f2a6dce6ca2d716d789d6b10fb7a6e77198396aad86a35b23138"
+  },
+  "success": true
+}

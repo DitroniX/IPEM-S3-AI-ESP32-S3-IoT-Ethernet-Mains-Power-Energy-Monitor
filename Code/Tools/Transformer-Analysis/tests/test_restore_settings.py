@@ -1,5 +1,5 @@
 # Dave Williams, DitroniX 2019-2026 | https://ditronix.net
-# Transformer Analysis utility 0.1.6 | see LICENSE.
+# Transformer Analysis utility 0.1.7-dev.1 | see LICENSE.
 """Verify restoration evidence checks with a fake board; never opens serial ports."""
 import json
 from pathlib import Path

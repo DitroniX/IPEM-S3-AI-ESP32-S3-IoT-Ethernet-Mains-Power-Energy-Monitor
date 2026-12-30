@@ -1,6 +1,6 @@
 # AC Mains Transformer Analysis — test data and settings
 
-**Dataset 0.1.1 — transformer test samples and settings.** I keep my test results here in Documents, separately from the firmware and utilities in Code/Tools.
+**Dataset 0.1.2 — transformer test samples and settings.** I keep my test results here in Documents, separately from the firmware and utilities in Code/Tools.
 
 - [Analysis page](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) explains the setup, observations, THD estimates and application limits.
 - [Complete results ZIP](IPEM-S3AI-Transformer-Analysis-Results.zip) contains the samples, settings, reference records and offline plot helpers.
@@ -11,6 +11,10 @@
 Captured metadata retains its original versions, names and local-draft status as a historical record; these files are not instructions to reuse an out-of-range configuration.
 
 Each capture folder includes its own README, test conditions and plot previews, with a link to its full results section. Group comparisons can include several labelled captures; individual-capture views are distinguished.
+
+## Latest result - PMA TRA12UNI00
+
+The [new 240/12 V, 3 VA PMA capture](captures/PMA_TRA12UNI00_PGA1_fixed_01/) gives **3.76%** estimated THD, the lowest recorded result so far. I use **243.32 V** as a fixed mains reference and measure **14.03 V** secondary, with **1x** voltage PGA. Its README includes both plots and the exact gain codes. The 110 V TRA12UNI11 reference is not tested and has no captured results.
 
 ## What the files contain
 
@@ -24,7 +28,7 @@ Each capture folder includes its own README, test conditions and plot previews, 
 - `serial.log`: the saved controller transcript. Original version identifiers and measurements are retained.
 - `transformer_annotation.json`, where present: later identification or tap corrections, without rewriting the captured records.
 
-I include 24 distinct saved capture folders, including the selected CAL baseline. Captured files are copied byte for byte; the manifest records their source hashes. I keep photographs and executable firmware builds outside this data download.
+I include 25 distinct saved capture folders, including the selected CAL baseline. Captured files are copied byte for byte; the manifest records their source hashes. I keep photographs and executable firmware builds outside this data download.
 
 ## Read the qualifications first
 

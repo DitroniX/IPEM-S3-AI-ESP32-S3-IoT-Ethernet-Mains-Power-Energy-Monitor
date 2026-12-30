@@ -1,4 +1,4 @@
-# Board compatibility — Transformer Analysis 0.1.6
+# Board compatibility — Transformer Analysis 0.1.7-dev.1
 
 ## Other IPEM and EPEM monitors
 

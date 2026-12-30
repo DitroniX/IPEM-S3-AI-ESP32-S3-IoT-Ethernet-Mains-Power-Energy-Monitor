@@ -1,5 +1,5 @@
 # Dave Williams, DitroniX 2019-2026 | https://ditronix.net
-# Transformer Analysis utility 0.1.6 | GPL: see ../LICENSE.
+# Transformer Analysis utility 0.1.7-dev.1 | GPL: see ../LICENSE.
 # Restore the prepared board snapshot and verify it against the saved run.
 # Analysis: https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis
 """Explicit restoration after a successful capture; no capture or calibration.

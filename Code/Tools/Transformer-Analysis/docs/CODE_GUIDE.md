@@ -1,4 +1,4 @@
-# Code guide — Transformer Analysis 0.1.6
+# Code guide — Transformer Analysis 0.1.7-dev.1
 
 ## Start with the data flow
 
@@ -45,5 +45,10 @@ The transformer's actual secondary output and the board's analogue input conditi
 ## Further reading
 
 [Analysis and results](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) is the measured companion. [DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) explains the bus roles and visual jumper setup.
+
+`include/transformer_oled.h` owns the optional display. `updateDisplay()` runs
+from the normal command loop, using cached calibration-window readings during
+calibration. The blocking DMA receive operation cannot overlap that loop's I2C
+updates. No display result feeds back into gain calculations or qualification.
 
 DitroniX.net

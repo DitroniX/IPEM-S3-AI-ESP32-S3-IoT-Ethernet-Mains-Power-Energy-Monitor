@@ -1,0 +1,4 @@
+name,channel,selected_for_run,PGA_multiplier,Ugain_hex,Ugain_decimal,Ugain_vs_default_ratio,MMode1_hex,reference_mean_V,secondary_reported_V,proposed_secondary_ceiling_V
+PMA_TRA12UNI00,V1,True,1,0xD18D,53645,1.016003787878788,0x0000,243.32,14.03,
+PMA_TRA12UNI00,V2,True,1,0xD2E4,53988,1.0225,0x0000,243.32,14.03,
+PMA_TRA12UNI00,V3,True,1,0xD2C0,53952,1.0218181818181817,0x0000,243.32,14.03,

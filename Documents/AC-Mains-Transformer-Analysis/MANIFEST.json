@@ -1,7 +1,7 @@
 {
-  "dataset_version": "0.1.1",
+  "dataset_version": "0.1.2",
   "status": "publication approved",
-  "capture_folders": 24,
+  "capture_folders": 25,
   "captured_files_copied_unchanged": {
     "captures/BL_12v1000_12V_PGA1_live_01/before_waveform_metadata.json": "e1926bf3ac05c618eca0d4955889794b0dc9446acf982bf876c9bae21bd0682e",
     "captures/BL_12v1000_12V_PGA1_live_01/before_waveforms.csv": "82babe06b5975b2fecaf859788ae769e4af659036f6827060919cfb102773038",
@@ -1284,6 +1284,66 @@
       "bytes": 40082,
       "sha256": "c9375da56b2f4a6a6d0aa5ae50fd6679cbfe6647637a738716d263b4b9dcc1c2"
     },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/before_waveform_metadata.json": {
+      "bytes": 257,
+      "sha256": "e1926bf3ac05c618eca0d4955889794b0dc9446acf982bf876c9bae21bd0682e"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/before_waveforms.csv": {
+      "bytes": 60555,
+      "sha256": "0e9fddd318ad312ca9f538a68a3cc715ba5e2920200c5932d11bac72b3c8f995"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/README.md": {
+      "bytes": 2343,
+      "sha256": "e505286158b13cc8bb830bbffb697dc3e9d6ae45af826114d2f8650465329d42"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/reference.json": {
+      "bytes": 49,
+      "sha256": "6bd354b29f6cec27ab8d0e342b18c777b9334fdfd614aed5dd5ec0ae99612647"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/registers.csv": {
+      "bytes": 598,
+      "sha256": "3f6fc94e648b357384e2e363c177360a0de750c7cbaaa36b9925f0b0109a58a7"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/registers.json": {
+      "bytes": 4194,
+      "sha256": "150e19aaaa446ac1dea66baaa0e9b6f0f253e56c227fe74f0f16aad7945aee49"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/results-comparison.png": {
+      "bytes": 215757,
+      "sha256": "5f24099cf2ad34838357134d31b595fdaf8b198a20b369aa5fbffe83cce07480"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/results-voltage-channels.png": {
+      "bytes": 188399,
+      "sha256": "644f1016eabe291f8dc08705fd94be1e4d129f6b7606814e1bac695caa7524cc"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/run.json": {
+      "bytes": 1023,
+      "sha256": "ecce5d67ca7eaf87e2f2cba1e5d71e63aed2555165a89f2e978855ea00d89acc"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/serial.log": {
+      "bytes": 118884,
+      "sha256": "936175a3169c402e0091b7b96e8d10298016ae4883f87bca7a985bdeb876061e"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/settings.csv": {
+      "bytes": 395,
+      "sha256": "24e2973c343c5b1d12a660a6e1babe19f45fb201d2cdc85a3143035a4c665f78"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/settings.json": {
+      "bytes": 15633,
+      "sha256": "dd53d2bc990fc1e56e69f4e8cff2ba5ce7ea97066c51923be526a7b0aa492b62"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/transformer_annotation.json": {
+      "bytes": 411,
+      "sha256": "d4b2b67d0f8fcd9d34e06c5aef6656d0be3062571cfad45dd15a4c26e5d420fa"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/waveform_metadata.json": {
+      "bytes": 257,
+      "sha256": "e1926bf3ac05c618eca0d4955889794b0dc9446acf982bf876c9bae21bd0682e"
+    },
+    "captures/PMA_TRA12UNI00_PGA1_fixed_01/waveforms.csv": {
+      "bytes": 60614,
+      "sha256": "ba328d6e8a51a663516ec8d661fc5c12f5e2c15d496d8f293a2eea18b3b25139"
+    },
     "captures/UNBRANDED_12V_60mA_PGA1_live_02/before_waveform_metadata.json": {
       "bytes": 257,
       "sha256": "e1926bf3ac05c618eca0d4955889794b0dc9446acf982bf876c9bae21bd0682e"
@@ -1509,8 +1569,8 @@
       "sha256": "c1c53c1b5f0cd7b9bfbf1fa25f9fd73299bfa72137fddea512d130dc9d21f23a"
     },
     "README.md": {
-      "bytes": 19286,
-      "sha256": "1c0d4037fd2007ddc270f3570c8277c7fc8bc2516fa5960ced19716d199e547d"
+      "bytes": 19706,
+      "sha256": "5d3d76226f7323781749b58692caa838fbd02d495cd440f55033324dced75b24"
     },
     "reproduction/analyze_waveform.py": {
       "bytes": 8278,
@@ -1541,20 +1601,21 @@
       "sha256": "9c24fc22b0d1f1d83bdba02ad0de0f3d5223e606561eba8ce326a9e37f49f7b6"
     },
     "TRANSFORMER_COMPARISON_TABLE.csv": {
-      "bytes": 5946,
-      "sha256": "d751b74d610223566b6145094f121adba22b1e04a0b3cf469777cd9ebf9f96ba"
+      "bytes": 6192,
+      "sha256": "28b4f0d72433b8600c61f45c92acaa4c61806e3da9209a35db1aa21683606681"
     },
     "TRANSFORMER_COMPARISON_TABLE.json": {
-      "bytes": 19487,
-      "sha256": "780229e0bb283d1cfb474b85d952a8714d16fd571e71a64ef0c98df7311d7e74"
+      "bytes": 20521,
+      "sha256": "693addd435584de56260c8e20d2b480c5dfd7f39c349fccd4665b08bc0e621dc"
     },
     "TRANSFORMER_REVIEW.json": {
-      "bytes": 16665,
-      "sha256": "1783ff8e8102b192419af4215e8a612d52d7a27b6b4409e018bb6d4a3f907b75"
+      "bytes": 17739,
+      "sha256": "032460466a29e8ad1158a3173b830531b38fdf6c5aef5e2b729ceccf886a3bf6"
     },
     "FILES.md": {
-      "bytes": 38405,
-      "sha256": "109736f55b1ba6977fd1797f8a32fb2616ab7a22b9cdc79f50e723bd882a3361"
+      "bytes": 40173,
+      "sha256": "69ae3111b3d0968aff88028884a4c011416eadeedad7d094be105a4bebd40fb1"
     }
-  }
+  },
+  "sample_folders": 25
 }

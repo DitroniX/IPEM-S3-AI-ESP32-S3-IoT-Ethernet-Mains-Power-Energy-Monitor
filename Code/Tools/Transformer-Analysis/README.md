@@ -1,6 +1,13 @@
 # IPEM S3-AI Transformer Analysis utility
 
-**Package 0.1.6 — source package.** Firmware and PC tools carry the same utility version. This folder is self-contained and has no dependency on `Code/DMA/WIP`.
+**Package 0.1.7-dev.1 — source package.** Firmware and PC tools carry the same utility version. This folder is self-contained and has no dependency on `Code/DMA/WIP`.
+
+| Package | Current version | Contents and download |
+| --- | --- | --- |
+| Firmware and PC tools | **0.1.7-dev.1** | Optional OLED, reference entry, calibration and capture tools. [Source ZIP](../IPEM-S3AI-Transformer-Analysis.zip) · [Revision notes](VERSION.md). |
+| Recorded results and raw data | **0.1.2** | 25 capture folders, including PMA, with settings, sample READMEs and reproduction plots. [Results and file list](../../../Documents/AC-Mains-Transformer-Analysis/) · [Results ZIP](../../../Documents/AC-Mains-Transformer-Analysis/IPEM-S3AI-Transformer-Analysis-Results.zip). |
+
+The two packages are versioned separately. Earlier captures retain the firmware version actually used; publishing a new utility does not change their original measurements or logs.
 
 This utility helps compare the **transformers**, their output levels, calibration settings and recorded waveforms. It uses the board's SPI and DMA facilities to perform that investigation. It is not primarily a DMA example or a general-purpose power-monitoring application.
 
@@ -9,6 +16,47 @@ This utility helps compare the **transformers**, their output levels, calibratio
 - [DMA setup graphic](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) and [computer setup guide](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Computer-Setup).
 - [Version, provenance and test status](VERSION.md) · [Code guide](docs/CODE_GUIDE.md) · [Serial commands](docs/SERIAL_COMMANDS.md) · [Tools index](../README.md).
 - [Self-contained source ZIP](../IPEM-S3AI-Transformer-Analysis.zip), provided with this package. It contains no credentials, captured bench data or build directories.
+
+## Optional OLED and reference entry
+
+The optional SSD1306 **128x32** display panel uses the expansion-port I2C bus,
+**SDA GPIO8 / SCL GPIO9**, at address 0x3C or 0x3D. The address probe detects an
+acknowledgement, not the display model. Leave the panel disconnected or compile
+with `-DENABLE_TRANSFORMER_OLED=0` if another device occupies those addresses.
+The bundled GyverOLED dependency retains its MIT licence.
+
+Pages rotate approximately every four seconds:
+
+- **Status, reference and V1:** reference and register RMS voltage are in
+  mains-equivalent volts after calibration, not the secondary's 14.03 V.
+- **PGA, UgainA and Diff:** Diff is the percentage difference between the shown
+  V1 reading and reference. It is not a firmware error indicator. Before test
+  preparation, PGA is labelled as the requested value.
+- **THD and calibration status:** V1 THD is the waveform estimate for harmonics
+  2-15. Missing or unqualified values show `--`. Applied gains remain volatile.
+
+The command loop services the display. One synchronous status update occurs
+before DMA capture; no display task or display callback runs during reception.
+The PMA bench run verifies capture/calibration with the panel connected, and
+the setup photograph records the displayed 3.76% result.
+
+**Two places to enter commands:**
+
+| Interface | Enter here | Example |
+| --- | --- | --- |
+| Board serial command | Serial terminal at 115200 baud | `reference 243.32` |
+| PC tool option | Python command in PowerShell or Terminal | `--reference 243.32` or `--owon-port COM5` |
+
+The reference is the measured **primary/mains** voltage. Entering a reference
+does not start calibration. The user settings in `src/transformer_compare.cpp`
+include `DEFAULT_REFERENCE_V`: zero requires explicit entry. A manually entered
+value does not track subsequent mains changes. The live PC tool reads the OWON
+and forwards fresh values to the board; close competing serial monitors first.
+Use a new run folder when changing source. The full worked commands below
+include the separate physical-input declarations and preparation checks.
+
+Send `oled` through the board serial terminal to report the optional panel's
+acknowledgement and show the current status. This does not start a measurement.
 
 ## Example outputs and test data
 
@@ -270,7 +318,17 @@ Transformer-Analysis/
 ├── include/
 │   ├── atm_core.h
 │   ├── transformer_analysis.h
+│   ├── transformer_oled.h
 │   └── version.h
+├── lib/
+│   └── GyverOLED/
+│       ├── src/
+│       │   ├── charMap.h
+│       │   ├── GyverOLED.h
+│       │   ├── icons_7x7.h
+│       │   └── icons_8x8.h
+│       ├── library.properties
+│       └── LICENSE
 ├── PC/
 │   ├── _version.py
 │   ├── analyze_waveform.py
@@ -317,6 +375,6 @@ Transformer-Analysis/
 
 ## Licence and status
 
-The repository's [GPL licence](LICENSE) is included unchanged. Package 0.1.6 has been prepared from the bench-tested `0.1.5-wip.1` controller; it is not yet published or flashed as a new build. See [VERSION.md](VERSION.md) for the exact checks and remaining limits.
+The repository's [GPL licence](LICENSE) is included unchanged. Package **0.1.7-dev.1** retains the earlier controller's calibration and capture logic and adds optional OLED status pages. I have flashed and bench-tested it on IPEM S3-AI revision 1.2612.104, including the PMA capture and restoration of the original E36 settings. See [VERSION.md](VERSION.md) for the checks and remaining limits.
 
 DitroniX.net
