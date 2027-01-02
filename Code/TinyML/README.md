@@ -1,6 +1,6 @@
 # TinyML Code & Tools - IPEM S3-AI
 
-[![TensorFlow](assets/TensorFlow-Official-Logo.svg)](https://www.tensorflow.org/lite/microcontrollers)
+](https://www.tensorflow.org/lite/microcontrollers)
 
 Start with [TinyML Getting Started](Getting-Started/). It explains the terms, installation, upload, serial commands and example results from a small model.
 
@@ -35,7 +35,7 @@ TinyML/
 │   ├── BRAND_SOURCES.json
 │   ├── ILLUSTRATIONS.json
 │   ├── README.md
-│   ├── TensorFlow-Official-Logo.svg
+│   ├── TensorFlow-Official-Logo.png
 │   ├── TinyML-Code-and-Tools-Prompt.md
 │   └── TinyML-Code-and-Tools.png
 ├── Getting-Started/

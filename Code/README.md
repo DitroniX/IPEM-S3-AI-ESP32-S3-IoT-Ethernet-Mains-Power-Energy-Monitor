@@ -39,7 +39,7 @@ These are Arduino IDE sketches with optional pinned PlatformIO configurations in
 
 ![TinyML Code and Tools workshop](TinyML/assets/TinyML-Code-and-Tools.png)
 
-[![TensorFlow](TinyML/assets/TensorFlow-Official-Logo.svg)](https://www.tensorflow.org/lite/microcontrollers)
+](https://www.tensorflow.org/lite/microcontrollers)
 
 Explore [TinyML Code & Tools](TinyML/), beginning with [the standalone model](TinyML/Getting-Started/) and progressing to [real E36 measurements](TinyML/Power-Analysis/).
 
@@ -413,7 +413,7 @@ Code/
 │   │   ├── BRAND_SOURCES.json
 │   │   ├── ILLUSTRATIONS.json
 │   │   ├── README.md
-│   │   ├── TensorFlow-Official-Logo.svg
+│   │   ├── TensorFlow-Official-Logo.png
 │   │   ├── TinyML-Code-and-Tools-Prompt.md
 │   │   └── TinyML-Code-and-Tools.png
 │   ├── Getting-Started/
